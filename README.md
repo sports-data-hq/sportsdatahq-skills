@@ -25,6 +25,14 @@ Any agent (Claude Code, Cursor, Codex, Gemini CLI and others), one line:
 npx skills add sports-data-hq/sportsdatahq-skills
 ```
 
+**Which setup?**
+
+| You want | Do this | Free each month |
+|---|---|---|
+| One sport | Install its plugin below; it signs you in on the first call | 500 credits |
+| Several sports, one key | A [SportsDataHQ key](https://app.sportsdatahq.com/signup?utm_source=github&utm_medium=skills&utm_campaign=core), with each sport pointed at `https://mcp.sportsdatahq.com/mcp/<sport>` | 1,000 credits |
+| Data to build your own model | [A free season of CSVs per sport](https://sportsdatahq.com/data?utm_source=github&utm_medium=skills&utm_campaign=free-data), each with a Colab notebook. No key | unlimited |
+
 Or in Claude Code, add the marketplace once, then install the sports you want:
 
 ```
@@ -45,14 +53,6 @@ Or in Claude Code, add the marketplace once, then install the sports you want:
 | `mma-data` | UFC, PFL, Bellator | FighterAPI |
 | `cricket-data` | Cricket (Tests, ODIs, T20s, IPL, BBL and more) | YorkerAPI |
 | `sports-analytics-core` | Any sport: modeling, backtesting, calibration, Elo, charts | (uses the sport's server) |
-
-**Which setup?**
-
-| You want | Do this | Free each month |
-|---|---|---|
-| One sport | Install its plugin below; it signs you in on the first call | 500 credits |
-| Several sports, one key | A [SportsDataHQ key](https://app.sportsdatahq.com/signup?utm_source=github&utm_medium=skills&utm_campaign=core), with each sport pointed at `https://mcp.sportsdatahq.com/mcp/<sport>` | 1,000 credits |
-| Data to build your own model | [A free season of CSVs per sport](https://sportsdatahq.com/data?utm_source=github&utm_medium=skills&utm_campaign=free-data), each with a Colab notebook. No key | unlimited |
 
 **Keys (free, no card):** each sport plugin connects that sport's API and signs you in on the first call, with 500 free credits a month; nothing to set up first. Prices from $19 a month: [sportsdatahq.com/pricing](https://sportsdatahq.com/pricing). Or create the account first: [PuckAPI](https://puckapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=nhl-data), [EndzoneAPI](https://endzoneapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=nfl-data), [DunkAPI](https://dunkapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=nba-data), [FastballAPI](https://fastballapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=mlb-data), [StrikerAPI](https://strikerapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=soccer-data), [AcesAPI](https://acesapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=tennis-data), [BirdieAPI](https://birdieapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=golf-data), [FighterAPI](https://fighterapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=mma-data), [YorkerAPI](https://yorkerapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=cricket-data).
 
