@@ -1,57 +1,34 @@
 # Preview Chiefs at Bills this week
 
-> Asked in Claude Code on 2026-11-25 with the EndzoneAPI MCP server connected. Skill: `nfl-game-preview`. Tool calls: `get_schedule`, `get_standings`, `get_game_detail`, `get_injuries`, `get_game_probabilities`, `get_team_stats`. Credits: about 33. Answers change as games are played; run it yourself for today's numbers.
+> Asked in Claude Code on 2026-12-01 with the EndzoneAPI MCP server connected. Skill: `nfl-game-preview`. Tool calls: `get_schedule`, `get_standings`, `get_head_to_head`, `get_injuries`. Credits: about 22. Answers change as games are played; run it yourself for today's numbers.
 
-**Chiefs (8-2) at Bills (9-1)** | Thu Nov 26, 8:20 PM ET (kickoff 2026-11-27 01:20Z) | Highmark Stadium, outdoors, artificial turf. Weather is not posted yet.
-Week 12, 2026 season. Both teams are on 4 days' rest.
+**There's no Chiefs at Bills game this week.** They already played in Week 12, and Buffalo won 13–10 at Highmark on Thanksgiving night (Nov 26). Neither schedule lists a rematch in the next 30 days. So this is a recap of that game plus what each team actually plays this week.
 
-**Line:** Bills -3 (-2.5 at some books), total 46.5. Moneyline BUF -150 / KC +127. The total opened at 50.5 at most books and is now 45.5–46.5 (`get_game_detail`).
-**Market view:** no-margin win probability is BUF 57.8% and KC 42.2%, from 8 books (`get_game_probabilities`). That is the market's number, not a prediction.
+**Last meeting: KC 10, BUF 13** (Week 12, 2026-11-26; `get_head_to_head`)
+- The closing line was Bills -3 (spread_line 3 from the home side), with a total of 46.5. The game finished at 23 total points.
+- Both teams were on 4 days' rest. Mahomes and Allen started.
+- Before that, Buffalo also won 28–21 in Week 9 of 2025. The Chiefs won the 2025-01-26 AFC title game 32–29.
+- Head-to-head since 2008 is BUF 13, KC 11 (24 games, `get_head_to_head`). That's a weak predictor, so I'd treat it as background only.
 
-**Form** (`get_standings`)
-- **BUF:** 9-1, streak W6, 5-0 on the road, 4-1 at home. Points 313 for / 208 against, +105.
-- **KC:** 8-2, streak W3, 5-0 at home, 3-2 on the road. Points 271 for / 163 against, +108.
-- The tools returned no per-game scores, so I can't list the last 5 results. Only the streaks above are available.
+**Records after Week 12** (`get_standings`, 11 games each)
+- **BUF 10-1:** W7 streak, 5-0 away, point differential +108 (326 PF, 218 PA). They're the AFC's #1 seed.
+- **KC 8-3:** L1 (the loss to Buffalo), 5-0 at home, point differential +105 (281 PF, 176 PA). They're the AFC's #5 seed, second in the AFC West.
 
-**Efficiency, season to date over 10 games each** (`get_team_stats`)
-Only offensive EPA/play came back. Defensive EPA allowed and success rate were not available, and the game file's team stats were empty.
+**This week's real games** (`get_schedule`)
+- **KC at LA Rams**, Thu Dec 3, 8:15 PM ET, SoFi Stadium (dome).
+  - The line is KC -1.5 with a total of 43.5 (moneyline KC -118, LA +100).
+  - Our Elo model gives the Rams 64.9%, which is far from the market's near pick'em price. The Elo model doesn't use betting lines. I didn't pull the no-margin market probability, so I can't put the two side by side.
+  - The Rams are 7-4 on a 5-game win streak.
+- **BUF at NE**, Sun Dec 6, 4:25 PM ET, Gillette Stadium.
+  - The line is BUF -10 with a total of 42.5 (moneyline BUF -513, NE +392).
+  - Elo gives Buffalo 63.8%, again well below the market's price.
+  - The Patriots are 6-5 and lead the AFC East's 3-0 division record.
 
-| | KC | BUF |
-|---|---|---|
-| Pass EPA/play | 0.183 | 0.166 |
-| Rush EPA/play | 0.054 | 0.094 |
-| Yards per attempt | 8.01 | 8.44 |
-| Yards per carry | 4.88 | 4.59 |
-| TDs (pass / rush) | 22 / 11 | 14 / 21 |
-| INTs thrown | 4 | 9 |
-| Fumbles lost | 3 | 7 |
-| Sacks taken | 13 | 21 |
-| Sacks / QB hits made | 19 / 52 | 23 / 84 |
+**Injuries** (`get_injuries`, latest report is Week 12, so it predates this week's practices)
+- **KC:** T Jaylon Moore (ankle), RB Kenneth Walker III (groin) and DT Omarr Norman-Lott (knee) were Out. TE Noah Gray and DT Peter Woods were Questionable.
+- **BUF:** CB Christian Benford, TE Dalton Kincaid, LB Dorian Williams, G O'Cyrus Torrence and DE T.J. Sanders were all Questionable and limited.
+- These are a week old, so check the Week 13 report before relying on them.
 
-**Injuries that matter** (`get_injuries`, week 12)
-No game statuses (Out, Doubtful, Questionable) are posted yet. These are practice participation only.
-- **KC:**
-  - Mahomes (QB, knee): full.
-  - Rashee Rice (WR, knee): full.
-  - Trey Smith (G, concussion): full.
-  - Jaylon Moore (T, ankle): did not participate.
-  - Kenneth Walker III (RB, groin): limited.
-  - Omarr Norman-Lott (DT, knee): limited.
-- **BUF:**
-  - Christian Benford (CB, groin): limited.
-  - O'Cyrus Torrence (G, ankle): limited.
-  - Dalton Kincaid (TE, thumb): limited.
-  - Dorian Williams (LB, calf): limited.
-  - T.J. Sanders (DE, shoulder): limited.
-  - Spencer Brown (T), Connor McGovern (C), Greg Rousseau and Ed Oliver: full.
-  - Josh Allen is not on the report.
+**Data:** `get_schedule` (KC, BUF), `get_standings`, `get_head_to_head`, `get_injuries` | season 2026, weeks 12–13.
 
-**What to watch**
-- **Pass rush:** BUF has 84 QB hits to KC's 52, and KC has taken 13 sacks to BUF's 21. Moore, KC's tackle, did not practice, which matters against that rush.
-- **Ball security:** BUF has thrown 9 INTs and lost 7 fumbles, against KC's 4 and 3. Turnovers are the likeliest source of a swing.
-- **Run game:** BUF has 21 rushing TDs on 320 carries and leads in rush EPA/play. KC's rush EPA/play is only 0.054, and the passing game carries its offense.
-- **Total:** the 4-point drop from the opening number is worth tracking once weather is posted. It is outdoors in late November.
-
-**Not covered:** head-to-head history, and depth-chart checks on the limited players. Say if you want either.
-
-Data: get_schedule, get_game_detail, get_standings, get_injuries (KC, BUF), get_game_probabilities, get_team_stats (KC, BUF) | season 2026, week 12. Early-season noise isn't a concern at 10 games, but EPA excludes penalties, kneels and spikes.
+I skipped efficiency (EPA/success rate) and the market win probability, since there's no upcoming KC-BUF game to preview. If you want a full preview of KC at the Rams or Bills at the Patriots, I can run the whole workflow on either.

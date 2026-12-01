@@ -1,22 +1,23 @@
 # How has Virat Kohli done against Mitchell Starc?
 
-> Asked in Claude Code on 2026-11-25 with the YorkerAPI MCP server connected. Skill: `cricket-batter-vs-bowler`. Tool calls: `search_players`, `get_matchup`, `get_player_stats`. Credits: about 17. Answers change as games are played; run it yourself for today's numbers.
+> Asked in Claude Code on 2026-12-01 with the YorkerAPI MCP server connected. Skill: `cricket-batter-vs-bowler`. Tool calls: `search_players`, `get_matchup`, `get_player_stats`. Credits: about 12. Answers change as games are played; run it yourself for today's numbers.
 
-Kohli has done well against Starc overall. Starc has dismissed him 8 times in 694 balls, and Kohli has scored at about his usual rate against him in each format.
+Kohli has done well against Starc overall: 514 runs from 694 balls, 8 dismissals, an average of 64.25 and a strike rate of 74.06. He's been out once every 86.8 balls. The numbers come from `get_matchup`, and I computed the comparisons with his career rates from `get_player_stats`.
 
-**Kohli vs Starc, all formats (694 balls, 42 matches, 50 innings)**
-- He has scored 514 runs, averaging 64.25 at a strike rate of 74.06.
-- He has hit 56 fours and 8 sixes.
-- 436 of the 694 balls were dots (62.8%).
-- Starc gets him out about once every 86.8 balls.
-
-| Format | Balls | Runs | Outs | Avg | SR | Kohli's overall SR in format |
+| Format | Balls | Runs | Outs | Avg | SR | Kohli's career SR |
 |---|---|---|---|---|---|---|
-| Test | 477 | 278 | 6 | 46.33 | 58.28 | 55.58 |
-| ODI | 168 | 162 | 2 | 81.0 | 96.43 | 94.31 |
-| T20 | 49 | 74 | 0 | n/a | 151.02 | 135.14 |
+| Tests | 477 | 278 | 6 | 46.33 | 58.28 | 55.58 |
+| ODIs | 168 | 162 | 2 | 81.00 | 96.43 | 94.31 |
+| T20s | 49 | 74 | 0 | n/a | 151.02 | 135.14 |
+| **All** | **694** | **514** | **8** | **64.25** | **74.06** | n/a |
 
-**Dismissals** (in the order the tool returns them):
+**Tests (477 balls).** This is the only format where Starc has had real success, with 6 of the 8 dismissals, five of them caught. Kohli's average here (46.33) is almost the same as his career Test average (46.85), and his strike rate is slightly above his career rate. Starc's 6 wickets look like a slightly higher rate of dismissal than usual, but the sample is too small to call him a bogey bowler. 345 of the 477 balls were dots (72%), so Kohli scores slowly against him, as he does generally.
+
+**ODIs (168 balls).** Kohli has been dismissed twice, once lbw in March 2023 and once caught in October 2025. His average of 81 and strike rate of 96 are at or above his career numbers (58.54 average, 94.31 strike rate).
+
+**T20s (49 balls).** This is under the 30-ball-per-claim rule's comfortable range, so I'd treat it as a record only. He hasn't been dismissed and scored at 151, but 49 balls says little about who has the edge.
+
+**Dismissals** (in the order the tool returned them):
 - 2015-01-06, Test: caught
 - 2017-02-23, Test: caught
 - 2018-12-26, Test: caught
@@ -26,12 +27,6 @@ Kohli has done well against Starc overall. Starc has dismissed him 8 times in 69
 - 2024-12-26, Test: caught
 - 2025-10-19, ODI: caught
 
-**How to read it**
-- **Tests:** This is the biggest sample, and Starc's stronger side. Kohli averages 46.33 against him, almost the same as his career Test average of 46.85, and his strike rate is a little above his career 55.58. Starc does keep him quiet, though. 72% of the balls were dots, and six of the eight dismissals came in Tests, all caught. Starc's career Test bowling average is 25.97, so Kohli has done better against him than most batters.
-- **ODIs:** Kohli averages 81 and scores at 96.43, slightly above his career rate. There were only 2 dismissals in 168 balls, so I wouldn't say much about who has the edge.
-- **T20s:** Kohli hasn't been dismissed and scored at 151 off 49 balls. That is a small sample, so treat it as tentative.
-- **Overall:** Nothing here shows Starc has a hold over Kohli. Eight dismissals over 11 years is a small number of events. The only pattern is that Kohli is caught every time except once, and the dot-ball rate in Tests shows Starc can tie him down.
+Starc has dismissed Kohli in three of the last four Tests, in the 2024 series and the 2023 WTC final. Eight dismissals is still a small count, so I wouldn't read it as a trend.
 
-I computed the dot-ball percentage myself, and the strike rates and averages come straight from the tool.
-
-Data: search_players, get_matchup, get_player_stats (by format). Cricsheet ball-by-ball data. Coverage of the early part of Kohli's career may be partial.
+Data: `search_players`, `get_matchup` (all formats), `get_player_stats` (by format). Strike rates and balls per dismissal come from the tool. The "once every 86.8 balls" and dot-ball percentage are from its fields. I didn't have Starc's overall economy, so I haven't compared his figures with his career numbers.

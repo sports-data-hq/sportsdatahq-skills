@@ -1,54 +1,50 @@
 # Preview South Africa vs Bangladesh
 
-> Asked in Claude Code on 2026-11-25 with the YorkerAPI MCP server connected. Skill: `cricket-match-preview`. Tool calls: `list_teams`, `get_schedule`, `get_matches`, `get_ratings`, `get_venue`, `get_odds`. Credits: about 17. Answers change as games are played; run it yourself for today's numbers.
+> Asked in Claude Code on 2026-12-01 with the YorkerAPI MCP server connected. Skill: `cricket-match-preview`. Tool calls: `list_teams`, `get_schedule`, `get_matches`, `get_ratings`, `get_venue`, `get_odds`. Credits: about 24. Answers change as games are played; run it yourself for today's numbers.
 
-I'm putting together a preview of the next South Africa vs Bangladesh match, the 1st ODI on Dec 1. I have the ratings, venue, form, head to head and odds, so I'm writing it up now.
+Preview of the 1st ODI is below. I skipped the optional player phase and matchup calls, and I flag that where it matters.
 
-**South Africa vs Bangladesh | 1st ODI (D/N), Bangladesh tour of South Africa | Buffalo Park, KuGompo City | Dec 1, 2026, 13:30 local | XI not announced**
+**South Africa vs Bangladesh | 1st ODI, Bangladesh tour of South Africa | Buffalo Park, KuGompo City | Dec 1, 2026, 10:00 local | XI not announced**
 
-A Test in this series is live right now. In the 2nd Test at Centurion, Bangladesh trail by 315 runs, and the market makes South Africa about 1.01 favourites. I've previewed the next white-ball match instead, since our model serves win probability for ODIs but not Tests.
+**Ratings (men's ODI):** South Africa 1685 (5th), Bangladesh 1570 (8th). Our pregame win probability is 63.8% South Africa and 36.2% Bangladesh.
 
-**Ratings (men's ODI):** South Africa 1685 (5th) vs Bangladesh 1570 (8th).
-**Our pregame win probability:** South Africa 64.5% / Bangladesh 35.5%. South Africa also have home advantage.
-**Market:** no ODI prices are posted yet, so there's no market comparison or gap to our model.
+**Market (no-margin, 6 books at the close):** South Africa about 83.9%, Bangladesh about 16.1%. The market opened at about 77.7% South Africa. The books are Pinnacle, DraftKings, Paddy Power, Sportsbet and the two Betfair exchanges, which carry identical prices. The gap to our model is about -20 points, with the market much higher on South Africa. That is well past the 8-point flag. It is information only.
 
-**Venue (Buffalo Park, 15 ODIs since 2003, last one Dec 2025):**
-- Par is 239 for the first innings and 178 for the second. The second-innings average is pulled down by chases that fell short.
-- Batting first won 9 of 15 (64.3%). The standard error is about 12 points, so that isn't a real edge.
-- Toss winners won 64.3%, and 5 of 15 captains chose to field. The sample is small, so I wouldn't call the toss a factor.
-- This is the all-time view. I didn't pull a recent-era split.
+**Venue (Buffalo Park, ODI, 15 matches since 2003):**
+- Average first innings is 239 and average second innings is 178. The second-innings figure is dragged down by chases that ended in heavy defeats.
+- The side batting first won 9 of 15 (64.3%, standard error about 12 points). That is inside the noise band, so it is not an edge.
+- Toss winners also won 64.3%, and only 5 of 15 captains chose to field. The toss is not a proven factor.
+- The venue lookup returned two ground ids (East London and KuGompo City, the same ground). The 15 matches may combine both.
+- Our model expects about 293 if South Africa bat first and about 257 if Bangladesh bat first.
 
 **Form (newest first):**
 - **South Africa:**
-  - W vs Australia, Sep 30, by 45 runs (D/L)? The tool lists this as an Australia win, so it was a loss for South Africa.
-  - W vs Australia, Sep 27, by 32 runs
-  - W vs Australia, Sep 24, by 67 runs
-  - W vs Namibia, Sep 13, by 9 wickets
-  - W vs Namibia, Sep 11, by 157 runs
-  - Corrected record: L, W, W, W, W.
+  - L Sep 30 vs Australia (D/L, by 45 runs)
+  - W Sep 27 vs Australia (by 32 runs)
+  - W Sep 24 vs Australia (by 67 runs)
+  - W Sep 13 vs Namibia (9 wickets)
+  - W Sep 11 vs Namibia (by 157 runs)
 - **Bangladesh:**
-  - L vs Zimbabwe, Oct 17, by 99 runs (Abu Dhabi)
-  - W vs Zimbabwe, Jul 11, by 7 wickets
-  - L vs Zimbabwe, Jul 9, by 13 runs
-  - L vs Zimbabwe, Jul 6, by 25 runs
-  - L vs Australia, Jun 14, by 1 wicket
+  - L Oct 17 vs Zimbabwe (by 99 runs)
+  - W Jul 11 vs Zimbabwe (7 wickets)
+  - L Jul 9 vs Zimbabwe (by 13 runs)
+  - L Jul 6 vs Zimbabwe (by 25 runs)
+  - L Jun 14 vs Australia (1 wicket)
 
-**Head to head (all formats, newest first; the list lags and doesn't include the 1st Test of this series):**
-- South Africa won the Test in Chattogram, Oct 29, 2024, by an innings and 273 runs.
-- South Africa won the Test in Mirpur, Oct 21, 2024, by 7 wickets.
-- South Africa won the T20I at the 2024 T20 World Cup, Jun 10, 2024, by 4 runs.
-- South Africa won the ODI at the 2023 World Cup, Oct 24, 2023, by 149 runs (382/5 to 233).
-- South Africa won the T20I at the 2022 T20 World Cup, Oct 27, 2022, by 104 runs.
+**Head to head in ODIs (newest first):**
+- South Africa won on Oct 24, 2023, at the World Cup in Mumbai, by 149 runs.
+- Bangladesh won on Mar 23, 2022, in Centurion, by 9 wickets.
+- South Africa won on Mar 20, 2022, in Johannesburg, by 7 wickets.
+- Bangladesh won on Mar 18, 2022, in Centurion, by 38 runs.
+- Bangladesh won on Jun 2, 2019, at The Oval, by 21 runs.
 
-These are five wins from five, but only one is an ODI.
+In Tests on this tour, South Africa won both, in Johannesburg by 9 wickets (Nov 15–19) and in Centurion by an innings and 219 runs (Nov 23–25).
 
 **What to watch:**
-- The rating gap is 115 points. That gives roughly 66% before adjustments, close to the served 64.5%.
-- Bangladesh's recent ODI form is poor, with four losses in five, including three to a side rated 1415.
-- South Africa's batting depth has been scoring heavily: 365, 335 and 297 in their last five ODIs. Buffalo Park's par of 239 is lower than that.
+- **Model against market:** both favour South Africa, but the market is far more confident. Bangladesh's ODI form is poor, with one win in their last five. Our rating gap is 115 points.
+- **Toss and batting first:** the 15-match sample is too small to call either one an edge. Expect chasing to be the habit, since most captains elect to bat.
+- **Bangladesh's record in South Africa:** they beat South Africa twice in 2022, in Centurion, so an upset isn't unprecedented. South Africa's run against Australia (two wins and a D/L loss) is the stronger recent form.
 
-**Not covered:** player phase splits and matchups (I didn't pull them, so I can't name key batters or bowlers), and ODI odds (none posted).
+**Missing sections:** the player phase strengths and matchups. I didn't make those calls, because the XIs aren't announced and the preview didn't need them.
 
-Data: get_schedule, get_ratings, get_venue, get_matches, get_odds | ODI, 2026/27
-
-I can also preview the live 2nd Test or the T20Is that start Dec 10.
+Data: get_schedule, get_ratings, get_venue, get_matches, get_odds | ODI, 2026/27. The other fixtures on this tour are the 2nd ODI (Dec 4), the 3rd ODI (Dec 7) and three T20Is (Dec 10–13). I can preview any of them.
