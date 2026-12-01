@@ -12,7 +12,7 @@ Cricket analysis skills on YorkerAPI: game previews, player and team research, a
 
 ## Data it sends
 
-The skills call the YorkerAPI MCP server at `mcp.yorkerapi.com`. Each call sends the tool name and its inputs (teams, players, dates, seasons) with your YorkerAPI API key, and returns data. Nothing from your files or conversation is sent beyond what a tool call needs. Calls use credits on your YorkerAPI account; a free key at https://yorkerapi.com/signup includes monthly credits.
+The skills call the YorkerAPI MCP server at `mcp.yorkerapi.com`. Each call sends the tool name and its inputs (teams, players, dates, seasons) with your YorkerAPI API key, and returns data. Nothing from your files or conversation is sent beyond what a tool call needs. Calls use credits on your YorkerAPI account; a free key at https://yorkerapi.com/signup?utm_source=github&utm_medium=plugin-readme&utm_campaign=cricket-data includes monthly credits.
 
 Privacy policy: https://yorkerapi.com/privacy
 
