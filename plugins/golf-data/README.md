@@ -12,7 +12,7 @@ Golf analysis skills on BirdieAPI: game previews, player and team research, and 
 
 ## Data it sends
 
-The skills call the BirdieAPI MCP server at `mcp.birdieapi.com`. Each call sends the tool name and its inputs (teams, players, dates, seasons) with your BirdieAPI API key, and returns data. Nothing from your files or conversation is sent beyond what a tool call needs. Calls use credits on your BirdieAPI account; a free key at https://birdieapi.com/signup includes monthly credits.
+The skills call the BirdieAPI MCP server at `mcp.birdieapi.com`. Each call sends the tool name and its inputs (teams, players, dates, seasons) with your BirdieAPI API key, and returns data. Nothing from your files or conversation is sent beyond what a tool call needs. Calls use credits on your BirdieAPI account; a free key at https://birdieapi.com/signup?utm_source=github&utm_medium=plugin-readme&utm_campaign=golf-data includes monthly credits.
 
 Privacy policy: https://birdieapi.com/privacy
 

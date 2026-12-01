@@ -11,7 +11,7 @@ UFC and MMA analysis skills on FighterAPI: game previews, player and team resear
 
 ## Data it sends
 
-The skills call the FighterAPI MCP server at `mcp.fighterapi.com`. Each call sends the tool name and its inputs (teams, players, dates, seasons) with your FighterAPI API key, and returns data. Nothing from your files or conversation is sent beyond what a tool call needs. Calls use credits on your FighterAPI account; a free key at https://fighterapi.com/signup includes monthly credits.
+The skills call the FighterAPI MCP server at `mcp.fighterapi.com`. Each call sends the tool name and its inputs (teams, players, dates, seasons) with your FighterAPI API key, and returns data. Nothing from your files or conversation is sent beyond what a tool call needs. Calls use credits on your FighterAPI account; a free key at https://fighterapi.com/signup?utm_source=github&utm_medium=plugin-readme&utm_campaign=mma-data includes monthly credits.
 
 Privacy policy: https://fighterapi.com/privacy
 
