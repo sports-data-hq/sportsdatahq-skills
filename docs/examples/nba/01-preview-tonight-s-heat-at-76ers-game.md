@@ -1,37 +1,38 @@
 # Preview tonight's Heat at 76ers game
 
-> Asked in Claude Code on 2026-11-25 with the DunkAPI MCP server connected. Skill: `nba-game-preview`. Tool calls: `get_schedule`, `get_team_stats`, `get_ratings`, `get_standings`, `get_injuries`, `list_games`. Credits: about 26. Answers change as games are played; run it yourself for today's numbers.
+> Asked in Claude Code on 2026-12-01 with the DunkAPI MCP server connected. Skill: `nba-game-preview`. Tool calls: `get_schedule`, `get_team_stats`, `get_ratings`, `get_standings`, `get_injuries`. Credits: about 22. Answers change as games are played; run it yourself for today's numbers.
 
-This isn't a preview anymore. The Heat–76ers game is already final. It was a 22:00 UTC tip (5 pm ET) at Xfinity Mobile Arena on 2026-11-25.
+**Heat vs. 76ers isn't on the schedule tonight, or at any point in the next 30 days.** Miami hosts Atlanta tonight, and Philadelphia hosts Memphis. Below is the Heat–76ers matchup on ratings only, which is hypothetical. It isn't a game preview.
 
-**Final: 76ers 111, Heat 104** (`list_games`, game id 401909317)
+**MIA (12-7) vs PHI (16-5), hypothetical matchup, 2026-27 season**
 
-Neither team has a game on the schedule tonight. Their next games are on Nov 27: MIA at NY and PHI at IND. They don't meet again in the next 30 days.
-
-**How the teams came in** (`get_standings`, which already counts today's game; `get_team_stats`, which is one game behind for both teams, so these are pre-game figures)
-
-| | PHI | MIA |
+| | MIA | PHI |
 |---|---|---|
-| Record before today | 14-4 | 10-6 |
-| Pace | 101.4 | 104.9 |
-| Offensive rating | 113.7 | 115.1 |
-| Defensive rating | 111.9 | 113.9 |
-| Net rating | +1.8 | +1.2 |
-| eFG% | .535 | .558 |
-| Turnover % | 11.8 | 13.7 |
-| Offensive rebound % | 22.5 | 24.6 |
-| Three-point rate | .389 | .457 |
+| Elo | 1566.9 (11th) | 1563.2 (12th) |
+| Pace | 104.3 | 100.9 |
+| Off / Def / Net rating | 114.4 / 113.3 / +1.1 | 112.8 / 111.5 / +1.3 |
+| eFG% | .554 | .535 |
+| TOV% | 13.8 | 12.0 |
+| OREB% | 25.0 | 22.2 |
+| FT rate | .326 | .290 |
+| 3-point rate | .451 | .392 |
+| Games played | 19 | 21 |
 
-- Net ratings are over 18 games for PHI and 16 for MIA, so they are still fairly noisy.
-- **Elo** (`get_ratings`): PHI is 10th at 1559.7 and MIA is 12th at 1551.4, so the ratings had them close.
-- **Standings after the game** (`get_standings`): PHI is 15-4 and MIA is 10-7.
-- **Injuries** (`get_injuries`, current report, not necessarily as of tip):
-  - MIA: Giannis Antetokounmpo is day-to-day with a groin injury, listed to return Nov 25. I can't tell from this whether he played.
-  - PHI: Joel Embiid is day-to-day with an illness, listed to return Nov 27. Ariel Hukporti is out with an Achilles injury.
-  - Whether Embiid played is not something I can confirm, and it matters for reading the 7-point result.
+- **Even matchup:** Elo is 3.7 points apart, and net rating is +1.1 for Miami and +1.3 for Philadelphia. Both samples are past the early-season noise window.
+- **Heat style:** They play faster, shoot better, crash the offensive glass and get to the line more. They also allow a .560 opponent eFG%, the worse mark of the two teams.
+- **76ers style:** They take better care of the ball and hold opponents to a .539 eFG%.
+- **Records vs. ratings:** Philadelphia's 16-5 record is well ahead of its +1.2 average margin. Miami is 9-1 over its last 10.
+- **Injuries (get_injuries, report dated 2026-11-30):**
+  - **Heat:** None listed.
+  - **76ers:** Joel Embiid (plantar fasciitis), Jaylen Brown (hamstring), LeBron James (back), Dean Wade (hamstring) and Dominick Barlow (back) are all day-to-day with a return date of 2026-12-01. Ariel Hukporti is out after Achilles surgery until 2027-10-01.
+  - **Report oddity:** The report lists James and Brown under PHI. I'm showing it as the tool returned it.
 
-There was no posted line or market probability for this game in the schedule data, so I have no market view to show.
+**What's on tonight and next:**
+- **Tonight:** ATL at MIA, 7:30 PM ET. The Heat are -2.5 with a total of 235.5 (8 books), and our model gives Miami 52.5%.
+- **Tonight:** MEM at PHI. The 76ers are -5.5 with a total of 226.5.
+- **Next for Miami:** vs. WSH on Dec 3.
+- **Next for Philadelphia:** vs. DEN on Dec 2.
 
-I haven't pulled the box score yet. `get_game` for 401909317 (5 credits) would show who played, the shooting splits and the closing lines. I can run that next.
+I can run the full Heat–Hawks preview, which needs Atlanta's stats and injuries and the market probabilities.
 
-Data: get_schedule, list_games, get_team_stats, get_ratings, get_standings, get_injuries | season 2027 (2026-27)
+Data: get_schedule, get_team_stats, get_ratings, get_standings, get_injuries | season 2027. I didn't call get_game_probabilities, because there is no Heat–76ers game to price.

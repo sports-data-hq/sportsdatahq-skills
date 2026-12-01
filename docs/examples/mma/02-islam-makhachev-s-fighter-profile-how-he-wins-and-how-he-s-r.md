@@ -1,58 +1,33 @@
 # Islam Makhachev's fighter profile: how he wins and how he's rated
 
-> Asked in Claude Code on 2026-11-25 with the FighterAPI MCP server connected. Skill: `ufc-fighter-profile, ufc-finish-profile`. Tool calls: `search_fighters`, `get_fighter`, `get_fighter_fights`, `get_ratings`. Credits: about 13. Answers change as games are played; run it yourself for today's numbers.
+> Asked in Claude Code on 2026-12-01 with the FighterAPI MCP server connected. Skill: `ufc-fighter-profile`. Tool calls: `search_fighters`, `get_fighter`, `get_fighter_fights`, `get_ratings`. Credits: about 13. Answers change as games are played; run it yourself for today's numbers.
 
-# Islam Makhachev: how he wins and how he's rated
+**Islam Makhachev** | Welterweight (previously Lightweight) | age 35, height 70 in, reach 70.5 in, southpaw | record 18-1-0 in the UFC (19 UFC fights) | Eagles MMA
 
-**Islam Makhachev | Welterweight | age 39, 70.5" reach, southpaw (Eagles MMA) | UFC record 18-1-0 (19 UFC fights)**
+**How he wins** (counted from the fight rows)
+- **Wins by method:** KO/TKO 3, submission 8, decision 7, so 11 of 18 wins are finishes (61%). Submissions are the largest group.
+- **Round of finish:** 6 wins in round 1, 2 in round 2, and 3 later (round 3, 4 and 5). The other 7 wins went to the judges.
+- **Loss:** 1 loss, a first-round KO/TKO to Adriano Martins at UFC 192 in October 2015. That makes 1 of 1 losses a finish (computed). It is a single fight, so it says little about durability.
+- **Striking per 15 minutes:** 34.06 landed against 21.23 absorbed, a differential of about +12.8. Accuracy is 58% and defense 61.5%. He has 5 knockdowns.
+- **Grappling per 15 minutes:** 3.22 takedowns at 54.5% accuracy, with 91.3% takedown defense. He attempts 0.87 submissions and holds control for 41.1% of fight time.
+- **Style:** The rates back a grappling-led profile. His takedown volume is high, he has 8 submission wins, and he rarely gives up takedowns. He also out-lands what he absorbs on the feet.
+- **Sample size:** The rates are built from 223 minutes of stat-sheet fight time.
 
-His age is computed from a 1991-10-27 date of birth against today's date, 2026-11-25. Height is 70".
+**Last 5 fights** (newest first, as returned)
+1. 2026-08-15, Ian Machado Garry, won by unanimous decision in round 5 (UFC 330, welterweight title fight)
+2. 2025-11-15, Jack Della Maddalena, won by unanimous decision in round 5 (UFC 322, welterweight title fight)
+3. 2025-01-18, Renato Moicano, won by submission in round 1 (UFC 311, lightweight title fight)
+4. 2024-06-01, Dustin Poirier, won by submission in round 5 (UFC 302, lightweight title fight)
+5. 2023-10-21, Alexander Volkanovski, won by KO/TKO in round 1 (UFC 294, lightweight title fight)
 
-- **Wins by method (18 wins):** KO/TKO 3, submission 8, decision 7. That is a finish rate of 11 of 18 wins (61%), computed from the fight rows.
-- **Losses (1):** KO/TKO 1, submission 0, decision 0. The one loss was a round-1 KO to Adriano Martins at UFC 192 on 2015-10-03. It was his 2nd UFC fight, and he has won 17 straight since.
-- **Round of finish (11 finishes, computed):** round 1: 6, round 2: 2, later rounds: 3 (Dober R3, Moisés R4, Poirier R5). Poirier is the latest finish at 4:42 into round 5.
+**How he's rated** (our Elo, built from UFC results only)
+- **Rating:** Current 1736, which is also his peak. He started at 1500 in 2015.
+- **Welterweight rank:** He is #1 of the top 15 welterweights active since 2025. #2 Kamaru Usman is at 1667, a gap of 69 points. #3 Carlos Prates is at 1648, and Machado Garry (#5) is at 1640 after losing to him.
+- **Opposition:** Every fight since 2021 was against a ranked-caliber opponent. The rating gains from those fights are small, about 9 to 15 points each. This is because the pre-fight ratings already expected him to win.
 
-## How he wins
+**Read**
+- Over his last 6 fights (since the Volkanovski rematch), 3 wins went the distance and 3 were finishes. The early-career finishes came against lower-rated opposition. Against top names he has tended to win by decision or late submission.
+- His last two wins were decisions, with 29 and 22 significant strikes landed in those fights. The Machado Garry fight is his only recent fight where he absorbed more than he landed, 29 to 22, though he landed 7 takedowns.
+- Because his rating is one pool across divisions, the welterweight rank mixes his lightweight results with two fights at 170. Two welterweight fights is a small sample.
 
-- **Grappling is the engine** (career rates per 15 minutes, 223 minutes fought):
-  - 3.22 takedowns per 15, landing 54.5% of attempts.
-  - 91.3% takedown defense.
-  - 0.87 submission attempts per 15.
-  - 41.1% control share.
-  - Submissions are his most common win method (8 of 18), and four of the five fights that went past round 2 ended in a submission. The exception is the UFC 330 decision.
-- **Striking is a positive differential, not just a setup:** he lands 34.06 significant strikes per 15 and absorbs 21.23, a +12.8 gap. His accuracy is 58% and his defense is 61.5%. He has 5 knockdowns in the UFC.
-- **His 3 KO/TKO wins are all in round 1:**
-  - Tibau, 2018.
-  - Green, 2022.
-  - Volkanovski 2, 2023.
-- **Five-round decisions are less dominant than the submissions.**
-  - UFC 284 vs Volkanovski: 57 landed and 70 absorbed, 4 takedowns, 48-47 48-47 49-46.
-  - UFC 330 vs Machado Garry: 22 landed and 29 absorbed, 7 takedowns, 48-47 49-46 49-46.
-  - Both were wins on takedowns despite being out-landed in significant strikes.
-
-## Recent fights (tool order, newest first)
-
-| Date | Opponent | Result | Method |
-|---|---|---|---|
-| 2026-08-15 | Ian Machado Garry (UFC 330, title) | Win | Decision, unanimous, R5 |
-| 2025-11-15 | Jack Della Maddalena (UFC 322, title) | Win | Decision, unanimous, R5 |
-| 2025-01-18 | Renato Moicano (UFC 311, title) | Win | Submission, R1 4:05 |
-| 2024-06-01 | Dustin Poirier (UFC 302, title) | Win | Submission, R5 2:42 |
-| 2023-10-21 | Alexander Volkanovski (UFC 294, title) | Win | KO/TKO, R1 3:06 |
-
-- He moved up from lightweight to welterweight with the 2025-11-15 fight against Della Maddalena.
-- The tool returns only current ratings, not ratings at the time of each fight. Machado Garry is currently 1640 and Della Maddalena 1632.
-- The rating history shows no loss on his run, but I can't give his opponents' ratings at the time for the older fights.
-
-## How he's rated (our Elo, UFC results only)
-
-- **Current and peak rating are both 1736.** He climbed steadily from 1500 at his debut. The only drop was the 2015 loss, from 1523 to 1502.
-- **He is #1 of the top 15 welterweights active since 2025:** Kamaru Usman is second at 1667, Carlos Prates third at 1648, and Machado Garry fifth at 1640. The gap over Usman is 69 points.
-- **Market view:** his median closing moneyline was -342 against Machado Garry and -290 against Della Maddalena. That is market information only.
-
-## Caveats
-
-- Rates cover 19 UFC fights and 223 minutes, including several early fights against weaker opposition. The bigger title-fight sample (the last 7 fights) is less dominant than the career averages suggest.
-- These ratings are Elo from UFC results alone and pool the lightweight and welterweight results. They aren't an official ranking.
-
-Data: search_fighters, get_fighter, get_fighter_fights, get_ratings (welterweight, active since 2025) | UFC | 13 credits. I didn't call get_leaders, so I can't rank his finish rate within the division.
+Data: search_fighters, get_fighter, get_fighter_fights, get_ratings | UFC. Round and method splits were computed from the fight rows. I did not run a class finish-rate comparison because you didn't ask for one.

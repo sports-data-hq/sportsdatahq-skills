@@ -21,6 +21,7 @@ Real answers from the skills, run on live data. Each page shows the request, the
 - [Preview tonight's Heat at 76ers game](nba/01-preview-tonight-s-heat-at-76ers-game.md)
 - [How often does Tyrese Maxey go over his points line?](nba/02-how-often-does-tyrese-maxey-go-over-his-points-line.md)
 - [How good are the Knicks' shots this season, by expected points per shot and zone?](nba/03-how-good-are-the-knicks-shots-this-season-by-expected-points.md)
+- [Whose shot quality is best this season, by expected points per shot?](nba/03-whose-shot-quality-is-best-this-season-by-expected-points-pe.md)
 - [Which players should I stream this week in fantasy basketball? I need guards](nba/04-which-players-should-i-stream-this-week-in-fantasy-basketbal.md)
 
 ## FastballAPI
@@ -34,6 +35,7 @@ Real answers from the skills, run on live data. Each page shows the request, the
 - [Cole Palmer anytime scorer price and his record](soccer/02-cole-palmer-anytime-scorer-price-and-his-record.md)
 - [Which Premier League teams are over- or under-performing their xG this season?](soccer/03-which-premier-league-teams-are-over-or-under-performing-thei.md)
 - [FPL captain this gameweek: Haaland, Salah, Palmer or Saka? Default scoring.](soccer/04-fpl-captain-this-gameweek-haaland-salah-palmer-or-saka-defau.md)
+- [Who should I captain in FPL this gameweek?](soccer/04-who-should-i-captain-in-fpl-this-gameweek.md)
 
 ## AcesAPI
 

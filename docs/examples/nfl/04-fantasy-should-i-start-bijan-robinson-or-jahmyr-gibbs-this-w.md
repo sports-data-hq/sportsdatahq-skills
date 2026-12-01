@@ -1,38 +1,33 @@
 # Fantasy: should I start Bijan Robinson or Jahmyr Gibbs this week in PPR?
 
-> Asked in Claude Code on 2026-11-25 with the EndzoneAPI MCP server connected. Skill: `nfl-fantasy-start-sit`. Tool calls: `search_players`, `get_schedule`, `get_prop_probabilities`, `get_injuries`, `get_player_stats`. Credits: about 38. Answers change as games are played; run it yourself for today's numbers.
+> Asked in Claude Code on 2026-12-01 with the EndzoneAPI MCP server connected. Skill: `nfl-fantasy-start-sit`. Tool calls: `search_players`, `get_schedule`, `get_player_props`, `get_injuries`, `get_player_stats`, `get_prop_probabilities`, `get_snap_counts`. Credits: about 26. Answers change as games are played; run it yourself for today's numbers.
 
-**Start Gibbs.** The market projects him about 7 points ahead of Robinson in PPR, which is a clear gap. I assumed full PPR because you didn't give your scoring.
+**Start Gibbs.** It isn't close.
 
-**Week 12 start/sit (full PPR)**
+The week 13 prop lines aren't posted yet (they appear about 30 hours before kickoff). This ranking comes from usage and recent production, not the market's projection. Check again closer to kickoff.
 
-| | Gibbs (DET vs CHI) | Robinson (ATL at MIN) |
+**Week 13 start/sit (full PPR, my default since you didn't say)**
+Both play in the same game: DET at ATL, Sunday 12/6, 1:00 PM ET. Detroit is favored by 4.5 and the total is 51.5 (`get_schedule`).
+
+| | Gibbs (DET) | Bijan (ATL) |
 |---|---|---|
-| Game | Thu Nov 26, total 55.5, CHI -1.5 | Sun Nov 29, total 41.5, MIN favored by 7 |
-| Rush yards | 92.5 | 75.5 |
-| Receiving yards | 35.5 | 19.5 |
-| Receptions | 4.5 | 2.5 |
-| Anytime-TD probability | 0.665 (fair) | no fair price, 0.57 (implied, margin in) |
-| Projection | about 23.9 pts | about 16.4–17.1 pts |
+| 2026 PPR points per game | 329.4 / 11 = **29.9** | 224 / 11 = **20.4** |
+| Last 3 games (PPR) | 44.2, 27.8, 48.2 (wks 10–12) → **40.1** avg | 26.7, 17.7, 26.3 (wks 9, 10, 12) → **23.6** avg |
+| Last 5 games floor–ceiling | 13.4–48.2 (wks 8–12) | 7.6–26.7 (wks 7–10, 12) |
+| Touchdowns this season | 16 rush, 2 rec | 7 rush, 1 rec |
+| Receptions / targets | 50 / 63 | 37 / 47 |
+| Offensive snap share, last 3 games | 75%, 74%, 69% | 82%, 71%, 82% |
 
-- **Formula:** 0.1 × rush yards + 0.1 × receiving yards + 1 × receptions + 6 × expected TDs, where expected TDs = -ln(1 - p).
-- **Gibbs:** 9.25 + 3.55 + 4.5 + 6 × 1.09 = about 23.9.
-- **Robinson's touchdown number is weaker.** Books don't post both sides of his anytime-TD market, so there's no margin-free probability. The implied 0.57 gives the 17.1 end. Discounting it by the margin Gibbs's market carried gives the 16.4 end. Either way he's well behind.
-- **The two numbers are rough.** Prop medians run slightly low for everyone, so don't read them as exact forecasts.
+- **Margin:** Gibbs leads by about 9.5 PPR points per game over the season and about 16 over the last three games. That is a clear gap.
+- **Floor:** Even Gibbs's worst recent game (13.4) is above Bijan's 5-game average. Bijan's last five games run from 7.6 to 26.7, and Gibbs's from 13.4 to 48.2.
+- **Role:** Bijan's snap share is slightly higher, so he isn't being squeezed. Gibbs just scores more per touch, with most of the gap coming from touchdowns (16 vs. 8).
+- **Game script:** Detroit is the favorite in a high-total game, which helps Gibbs more than Bijan.
 
-**Last 5 games (PPR points, in the order the tool returned them):**
-- **Gibbs:** Wk 7: 17.3, Wk 8: 24.8, Wk 9: 13.4, Wk 10: 44.2, Wk 11: 27.8. Range 13.4–44.2.
-- **Robinson:** Wk 6: 7.3, Wk 7: 17.2, Wk 8: 7.6, Wk 9: 26.7, Wk 10: 17.7. Range 7.3–26.7.
-- Gibbs has the higher floor and ceiling. His 13.4-point low is above Robinson's 7.3-point low.
-- Gibbs has scored 13 TDs in 10 games this season. Robinson has scored 7.
+**Caveats**
+- The injury report for both teams isn't out yet. Check it before kickoff, and if either back is Questionable, check inactives.
+- Gibbs's touchdown total (16 in 11 games) is a lot to sustain, and his 48.2-point game inflates his recent average. Even without that game, his last four games average 28.6 (24.8, 13.4, 44.2, 27.8, with the 48.2 left out), still above Bijan's.
+- Neither projection is a forecast of an exact score.
 
-**Health:**
-- **Gibbs:** he's not on Detroit's Week 12 report. It lists no one at RB.
-- **Robinson:** Atlanta's Week 12 report isn't out yet. Check it before Sunday.
-- **Timing:** Gibbs plays Thursday, so check Detroit's inactives before kickoff.
+Data: `get_schedule`, `get_player_stats`, `get_snap_counts`, `get_injuries` (empty, not yet filed), `get_prop_probabilities` (empty, not yet posted) | season 2026, week 13
 
-**What I didn't pull:** snap share. I skipped `get_snap_counts`, so I'm not claiming a trend either way. It wouldn't change the call at this margin.
-
-Data: `get_schedule`, `get_prop_probabilities`, `get_injuries`, `get_player_stats` | season 2026, week 12.
-
-If you're on half PPR or standard, the gap shrinks a little because Gibbs's edge includes more receptions. He'd still be ahead.
+If you tell me your scoring if it isn't full PPR, I'll rerun it. I can also pull the market lines once they post.

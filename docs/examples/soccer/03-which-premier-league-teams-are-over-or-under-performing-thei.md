@@ -1,47 +1,49 @@
 # Which Premier League teams are over- or under-performing their xG this season?
 
-> Asked in Claude Code on 2026-11-25 with the StrikerAPI MCP server connected. Skill: `soccer-xg-breakdown`. Tool calls: `get_team_stats`, `get_standings`. Credits: about 7. Answers change as games are played; run it yourself for today's numbers.
+> Asked in Claude Code on 2026-12-01 with the StrikerAPI MCP server connected. Skill: `soccer-xg-breakdown`. Tool calls: `get_team_stats`, `get_standings`. Credits: about 7. Answers change as games are played; run it yourself for today's numbers.
 
-**Over the first 11 matches, Brighton, Hull and Brentford are beating their xG. Nottingham Forest, Sunderland and Manchester United are well below theirs.** This uses our xG, which is a location-only model. It doesn't see defenders, the pass or the keeper. I took the per-match averages from `get_team_stats` and multiplied by 11 to get season totals, so they are rounded. I took the table from `get_standings`.
+Through 12 matches each in the 2026-27 Premier League, Brentford, Brighton and Hull City are scoring and conceding better than their xG suggests. Manchester United, Nottingham Forest and Sunderland are doing worse.
 
-**Overperforming: goal difference above xG difference**
+I compared each club's actual goals with our xG per match, scaled to season totals. Our xG is a location-only model. It doesn't see defenders, the pass or the keeper. Net is (goals for − xG for) + (xG against − goals against), so positive means better results than the chances warrant.
 
-| Team | Goals for vs xG for | Goals against vs xG against | Net gap |
+**Overperforming (net, over 12 matches)**
+
+| Club | Goals vs xG | Goals against vs xGA | Net |
 |---|---|---|---|
-| Brighton | 26 vs 23.0 | 9 vs 16.3 | about **+10** |
-| Hull | 13 vs 12.2 | 11 vs 17.7 | about **+7.5** |
-| Brentford | 20 vs 18.5 | 11 vs 15.6 | about **+6** |
-| Chelsea | 20 vs 15.1 | 20 vs 17.9 | about **+3** |
-| Arsenal | 17 vs 18.9 | 7 vs 12.2 | about **+3** |
+| Brentford | 24 vs 19.1 | 11 vs 17.6 | about +11.5 |
+| Brighton | 26 vs 24.1 | 10 vs 16.7 | about +8.6 |
+| Hull City | 16 vs 12.8 | 13 vs 17.5 | about +7.7 |
+| Newcastle | 16 vs 15.5 | 18 vs 21.5 | about +4 |
+| Leeds | 17 vs 19.4 | 9 vs 14.4 | about +3 |
+| Arsenal | 19 vs 19.9 | 9 vs 12.7 | about +2.8 |
 
-- Brighton's gap is mostly defence. They have conceded 9 goals from about 16 xG against, and they are also scoring about 3 more than their chances suggest.
-- Hull's gap is also mostly defence. They concede 1.61 xG per match, the third-highest in the league, but have conceded only 1.0 goals per match.
-- Chelsea's gap comes from attack. They have scored about 5 more than their xG, while their xG against is poor (1.63 per match).
-- Arsenal are slightly under on attack (17 goals from about 19 xG). Their defence is outperforming by about 5 goals, so their top spot looks a little flattered by luck at the back.
+- **Brentford:** both ends are running hot. They score more than their chances warrant and concede about 6.6 fewer than expected.
+- **Brighton:** the finishing is only slightly ahead of xG. Almost all of the gap is defensive, with about 6.7 fewer goals conceded than expected.
+- **Hull:** they have 0.9 xG per game fewer than they concede (1.07 for, 1.46 against), but they sit 9th on points.
+- **Arsenal:** the gap is mostly in defence. They are essentially on xG in attack.
+- **Chelsea:** they are the biggest attacking overperformers at about +6 goals (22 from 15.8 xG), but they concede 4.3 more than expected, so the net is only about +2.
 
-**Underperforming: goal difference below xG difference**
+**Underperforming (net)**
 
-| Team | Goals for vs xG for | Goals against vs xG against | Net gap |
+| Club | Goals vs xG | Goals against vs xGA | Net |
 |---|---|---|---|
-| Nottingham Forest | 9 vs 19.5 | 15 vs 14.0 | about **-11.5** |
-| Sunderland | 8 vs 16.4 | 17 vs 16.4 | about **-9** |
-| Manchester United | 14 vs 18.9 | 23 vs 20.9 | about **-7** |
-| Crystal Palace | 12 vs 16.2 | 27 vs 27.0 | about **-4** |
-| Fulham | 11 vs 17.4 | 13 vs 15.8 | about **-3.5** |
-| Tottenham | 12 vs 18.2 | 11 vs 14.7 | about **-2.5** |
+| Manchester United | 14 vs 20.9 | 27 vs 21.8 | about −12 |
+| Nottingham Forest | 12 vs 20.3 | 17 vs 14.5 | about −11 |
+| Sunderland | 8 vs 16.4 | 19 vs 17.2 | about −10 |
+| Crystal Palace | 14 vs 16.4 | 30 vs 26.9 | about −5.5 |
+| Fulham | 12 vs 18.6 | 15 vs 17.2 | about −4 |
+| Tottenham | 14 vs 18.4 | 11 vs 14.3 | about −1 |
 
-- Forest are the biggest outlier. They average 16.5 shots per match but have scored only 0.82 goals per match, and they have failed to score in 6 of 11. They sit 17th in the table with an xG profile (1.77 for, 1.27 against) that looks like a top-half side.
-- Sunderland have scored 8 goals from about 16 xG.
-- Manchester United rank first in the league for shots (18.5 per match) but are 19th in the table. They are underperforming at both ends, though the defensive part is small.
-- Crystal Palace's xG against is 2.45 per match, the worst in the league, and they have conceded exactly that. They are bottom because of the chances they allow, not bad luck.
-- Tottenham and Fulham are under on attack by 6 or more goals each, but their defences are running somewhat hot or are about neutral.
+- **Manchester United:** they take the most shots in the league (19 per game), yet they are 19th and have scored 6.9 fewer than expected. They also concede about 5 more than expected.
+- **Nottingham Forest:** the finishing gap is the biggest in the league. They are about 8 goals under xG and have failed to score in 6 of 12.
+- **Sunderland:** also about 8 goals short on attack, and failed to score in 6 of 12.
+- **Tottenham:** they are about 4 goals short on attack, which a better defence offsets.
 
-**How much of this is luck**
-- Eleven matches is a small sample. A single team's gap of 5 to 10 goals can come from luck alone. Over this stretch, Forest's and Sunderland's attacking gaps (about 10 and 8 goals) are the largest, but I haven't computed a z-score for either, because I don't have shot counts per team.
-- Defensive overperformance, such as Brighton's, Hull's and Arsenal's, tends to be less persistent than good chance creation. Chance quality is the steadier signal. Treat these gaps as "results ahead of or behind the chances", not as a lasting skill.
-- Manchester City, Bournemouth, Newcastle, Coventry and Liverpool are within about 3 goals of their xG in total, so they are roughly in line.
-- The data covers every final match in the season. Played counts of 11 match the table, so these should all be league games.
+**Caveats**
+- Twelve matches is a small sample. A club's goals total has a standard deviation of roughly 4 over this span. Only the largest gaps (Brentford, Brighton, United, Forest, Sunderland) are around 2 SD or beyond, and even those could be luck.
+- The numbers include penalties, which I didn't separate. I'd treat anything under about ±5 as noise.
+- Overperformance in defence, like Brentford's and Brighton's, often comes from goalkeeper or shot-quality effects that a location model can't see. Those gaps tend to shrink over a season.
 
-Data: `get_team_stats`, `get_standings` | Premier League, season 2026.
+Data: `get_team_stats` and `get_standings`, Premier League 2026-27.
 
-I can pull `get_shot_map` for Forest or Brighton to see whether the gap comes from shot location, finishing or goalkeeping. Each call costs 10 credits.
+I can break down any one club's finishing, such as Forest or United, by shot location and player.

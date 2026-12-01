@@ -1,35 +1,35 @@
 # Who has the best course history at Augusta among active players?
 
-> Asked in Claude Code on 2026-11-25 with the BirdieAPI MCP server connected. Skill: `golf-course-history`. Tool calls: `list_tournaments`, `get_ratings`, `get_course_history`, `search_players`. Credits: about 44. Answers change as games are played; run it yourself for today's numbers.
+> Asked in Claude Code on 2026-12-01 with the BirdieAPI MCP server connected. Skill: `golf-course-history`. Tool calls: `list_tournaments`, `get_ratings`, `get_course_history`, `search_players`. Credits: about 54. Answers change as games are played; run it yourself for today's numbers.
 
-I checked a shortlist of 9 active players' Masters records and Scottie Scheffler has the best Augusta history. The shortlist was the top of our ratings plus the well-known Augusta names. I didn't pull the whole field, so Koepka, Scott, Fleetwood, Schauffele, Åberg and Woods aren't covered.
+I'm wrapping up the Augusta comparison. I pulled Masters records for 10 players, and Scheffler has the best one.
 
-**Scheffler at the Masters** (2020 to 2026, 7 starts, 28 rounds)
-- Finishes, newest first: 2 (2026), 4 (2025), 1 (2024), T10 (2023), 1 (2022), T18 (2021), T19 (Nov 2020).
-- He has 2 wins, 5 top 10s and 7 cuts made in 7 starts.
-- His average finish is 7.9.
-- He gains +2.78 strokes per round on the field at Augusta. His overall rating is +3.31, so Augusta is slightly below his usual level, not above it.
+**Scottie Scheffler** (Masters, 2020 to 2026)
+- **Starts and finishes:** 7 starts, 28 rounds. He made every cut and won twice (2022, 2024). He has 5 top 10s and an average finish of 7.9. His 2026 finish was 2nd.
+- **Strokes versus the field:** +2.78 per round here, from `get_course_history`.
+- **Current form:** his rating is +3.31 per round over 133 weighted rounds (`get_ratings`). His Augusta number is a bit below his general level, so the course isn't making him better than usual. He's just very good everywhere.
 
-**How the others compare**
+**The others I checked** (all from `get_course_history`):
 
-| Player | Starts | Wins / top 10s | Missed cuts | Avg finish | Strokes vs field per round |
-|---|---|---|---|---|---|
-| Scheffler | 7 | 2 / 5 | 0 | 7.9 | +2.78 |
-| Spieth | 13 | 1 / 6 | 2 | 10.8 | +1.73 |
-| Rahm | 10 | 1 / 5 | 0 | 17.7 | +1.73 |
-| McIlroy | 18 | 2 / 9 | 3 | 12.4 | +1.42 |
-| Matsuyama | 15 | 1 / 3 | 1 | 19.3 | +1.25 |
-| Reed | 13 | 1 / 5 | 2 | 17.5 | +1.14 |
-| Cantlay | 10 | 0 / 1 | 2 | 24.5 | +0.42 |
-| DeChambeau | 10 | 0 / 2 | 3 | 25.6 | +0.02 |
+| Player | Starts | Wins | Top 10s | Cuts made | Avg finish | vs field per round |
+|---|---|---|---|---|---|---|
+| Scheffler | 7 | 2 | 5 | 7/7 | 7.9 | +2.78 |
+| Spieth | 13 | 1 | 6 | 11/13 | 10.8 | +1.73 |
+| Rahm | 10 | 1 | 5 | 10/10 | 17.7 | +1.73 |
+| Schauffele | 9 | 0 | 6 | 8/9 | 13.4 | +1.43 |
+| McIlroy | 18 | 2 | 9 | 15/18 | 12.4 | +1.42 |
+| Matsuyama | 15 | 1 | 3 | 14/15 | 19.3 | +1.25 |
+| Reed | 13 | 1 | 5 | 11/13 | 17.5 | +1.14 |
+| Cantlay | 10 | 0 | 1 | 8/10 | 24.5 | +0.42 |
+| Conners | 9 | 0 | 4 | 7/9 | 23.6 | +0.32 |
+| DeChambeau | 10 | 0 | 2 | 7/10 | 25.6 | +0.02 |
 
-- **Spieth** is the best of the rest by average finish. His 2015 win was 18 under (+4.82 strokes per round), and he has 3 other top-3 finishes.
-- **McIlroy** won in both 2025 and 2026, at +3.43 and +3.55 strokes per round. His 18-start record is weaker (+1.42), since 3 of his 4 worst Masters came before 2022.
-- **Rahm** has the same +1.73 as Spieth, but his last three starts were T14, T45 and T38.
-- **Cantlay and DeChambeau** have poor Augusta records for how good they are in general.
+- **Spieth** has the best long-run record behind Scheffler. He won in 2015 (+4.82), was runner-up in 2014 and 2016, and finished 3rd in 2018 and T3 in 2021. His recent results are weaker (T12 in 2026, a cut in 2024), and his general rating isn't in the top 40.
+- **McIlroy** has won the last two Masters (2025 and 2026), but he has also missed 3 cuts and his overall rate is lower. Most of his best Augusta rounds are recent.
+- **Schauffele** is the most consistent of the rest, with 6 top 10s in 9 starts. He has never won.
 
 **Caveats**
-- Scheffler's 28 rounds are a smaller sample than McIlroy's or Spieth's.
-- Course history carries less weight than current form. On current form Scheffler is also first, at +3.31, ahead of McIlroy at +2.39.
+- I only checked 10 players, not the whole field. I didn't pull Morikawa, Fleetwood, Åberg, Fitzpatrick, Hovland, Scott or others, so someone outside this list could rank higher.
+- Seven starts is a small sample, but he was strong in the editions that carry the most weight (two wins and a runner-up in the last five). Course fit is a small effect next to current form, and Scheffler leads on form too.
 
-Data: get_course_history for the Masters (tournament 401811941), get_ratings, search_players, list_tournaments | PGA Tour, 2009 to 2026. The November 2020 Masters is filed under the 2021 season.
+Data: `get_course_history` (Masters, tournament 401811941, 2009 to 2026), `get_ratings` (as of 2026-11-23), `list_tournaments` | PGA Tour.

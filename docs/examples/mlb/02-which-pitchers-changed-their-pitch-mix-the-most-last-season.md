@@ -1,33 +1,29 @@
 # Which pitchers changed their pitch mix the most last season?
 
-> Asked in Claude Code on 2026-11-25 with the FastballAPI MCP server connected. Skill: `mlb-pitcher-skill-change`. Tool calls: `get_leaders`, `get_pitch_mix`. Credits: about 85. Answers change as games are played; run it yourself for today's numbers.
+> Asked in Claude Code on 2026-12-01 with the FastballAPI MCP server connected. Skill: `mlb-pitcher-skill-change`. Tool calls: `get_leaders`, `get_pitch_mix`. Credits: about 55. Answers change as games are played; run it yourself for today's numbers.
 
-Among the eight 2026 strikeout leaders, Cam Schlittler changed his pitch mix the most. I can't rank the whole league, because the tools only pull one pitcher at a time. I checked the 8 qualified pitchers with the most strikeouts, comparing regular-season 2026 with 2025. The measure is the total usage points moved from some pitches to others.
+I can't answer this league-wide. The tools only give one pitcher's arsenal at a time (`get_pitch_mix`, 5 credits per pitcher-season), and there's no league scan. I checked 5 of the top 15 in strikeouts for 2026, the season that just ended, against 2025 (regular season). Treat the ranking below as a sample, not the league's biggest changers.
 
-| Pitcher | Usage moved | What changed (2025 → 2026 usage) |
-|---|---|---|
-| Cam Schlittler, NYY | **24.9 pts** | Cutter 13.2% → 26.0%, sinker 7.2% → 19.2%, four-seam 54.8% → 44.2%, slider 7.8% → 0.7% |
-| Gavin Williams, CLE | 18.4 | Four-seam 37.4% → 27.2%, cutter 14.0% → 5.8%, sinker 6.6% → 15.2%, sweeper 19.7% → 28.4% |
-| Jacob Misiorowski, MIL | 17.9 | Cutter 0% → 9.7%, four-seam 55.2% → 63.3%, slider 24.3% → 15.5%, changeup 5.9% → 1.1% |
-| Logan Gilbert, SEA | 17.6 | Slider 34.9% → 24.9%, changeup 0% → 7.3%, cutter 0% → 5.1%, splitter 20.0% → 15.1% |
-| Jesus Luzardo, PHI | 15.6 | Sinker 10.3% → 17.5%, sweeper 30.7% → 38.2%, four-seam 33.8% → 26.2%, slider 7.9% → 0% |
-| Dylan Cease, TOR | 15.1 | Slider 41.0% → 30.1%, changeup 1.1% → 11.5%, four-seam 41.1% → 37.0% |
-| Reid Detmers, LAA | about 12 | Curve 21.1% → 11.0%, changeup 0.2% → 9.2% |
-| Cristopher Sanchez, PHI | about 2 | Essentially unchanged |
+I scored each pitcher's total usage shift as half the sum of the absolute changes in usage across pitch types. That's roughly the share of his pitches that moved to a different type.
 
-**Schlittler** is the clearest case. He moved from a four-seam fastball with a curve to a heavier mix of cutter and sinker. His four-seam velocity held at about 97.5 mph both years, and his curve whiff rate went from 21.8% to 44.2%. His 2026 ERA was 1.95.
+| Pitcher | Shift | What changed (2025 → 2026 usage) | Pitches |
+|---|---|---|---|
+| Cam Schlittler, NYY | ~25% | Four-seam 54.8 → 44.2%. Cutter 13.2 → 26.0%. Sinker 7.2 → 19.2%. Slider 7.8 → 0.7%. Curve 14.9 → 9.7%. | 1,253 → 3,042 |
+| Gavin Williams, CLE | ~18% | Four-seam 37.4 → 27.2%. Sweeper 19.7 → 28.4%. Sinker 6.6 → 15.2%. Cutter 14.0 → 5.8%. | 2,925 → 2,991 |
+| Jacob Misiorowski, MIL | ~18% | Cutter 0 → 9.7%. Four-seam 55.2 → 63.3%. Slider 24.3 → 15.5%. Changeup 5.9 → 1.1%. | 1,164 → 2,647 |
+| Dylan Cease, TOR | ~15% | Changeup 1.1 → 11.5%. Slider 41.0 → 30.1%. Four-seam 41.1 → 37.0%. | 3,044 → 2,896 |
+| Cristopher Sanchez, PHI | ~2% | Basically unchanged: sinker, changeup and slider. | 2,897 → 3,157 |
 
-**Misiorowski** went to a bigger fastball share and added a cutter. His four-seam averaged 100.1 mph in 2026 against 98.8 in 2025, and its whiff rate rose from 32.7% to 40.5%.
+- **Schlittler** moved the most. He nearly dropped his slider and shifted toward cutter and sinker. His 2025 sample is small, since he threw 1,253 pitches. His 2026 ERA was 1.95, with 239 strikeouts in 193.2 IP (`get_leaders`).
+- **Williams** moved from four-seam and cutter to sweeper and sinker. His sweeper whiff rate stayed about 44% on 850 pitches in 2026.
+- **Misiorowski** added a cutter (256 pitches). His four-seam whiff rate rose from 32.7% to 40.5%, and his average velocity rose from 98.8 to 100.1 mph.
+- **Cease** went from almost no changeup (34 pitches) to 332, and it drew a 48.4% whiff rate.
+- **Sanchez** is a useful control: he barely changed.
 
-**Cease** is the one where the ranking could mislead. His 2026 changeup averaged 81 mph, against 76.9 in 2025. That is a big jump in speed for the same pitch.
+- **What the data can't say:** it doesn't show whether any of these shifts were deliberate or whether they held across starts. I didn't pull game-by-game data for that.
+- **Velocity:** the tool's velocities run about 0.5 mph under the published figures.
+- **Whiff rates:** these are per swing, and I didn't check swing counts. The small-sample pitches (Misiorowski's changeup, Schlittler's slider) are unstable.
 
-Caveats:
-- **Sample:** this covers 8 pitchers, so it isn't a league-wide ranking. Someone outside the strikeout top 8 could have changed more, such as a mid-rotation starter or a reliever.
-- **Small samples:** Schlittler (1,253 pitches) and Misiorowski (1,164) threw far fewer pitches in 2025 than in 2026 (about 3,000 and 2,650). Detmers had 1,083 in 2025. Their 2025 usage figures are less stable than the others.
-- **Rare pitches:** whiff rates on pitches thrown fewer than about 100 times are unreliable. That includes Schlittler's slider and Misiorowski's changeup.
-- **Velocity:** the tool cuts velocities down instead of rounding, so they run about 0.5 mph under published figures. Comparisons within this data are fine.
-- **Causes:** the data has no spin, movement or release point. I can show that the mix changed, but not why.
+I can check the other 10 pitchers from the strikeout list (about 100 credits) or look at specific names. Tell me which you'd prefer.
 
-If you want a different group, I can check another set, such as the strikeout leaders ranked 9–25 or specific pitchers you name. Each pitcher-season costs 5 credits, and this run used 85.
-
-Data: get_leaders (so, 2026), get_pitch_mix | seasons 2025, 2026 regular season
+Data: get_leaders, get_pitch_mix | seasons 2025, 2026

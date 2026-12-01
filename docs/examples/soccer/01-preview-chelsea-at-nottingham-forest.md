@@ -1,42 +1,38 @@
 # Preview Chelsea at Nottingham Forest
 
-> Asked in Claude Code on 2026-11-25 with the StrikerAPI MCP server connected. Skill: `soccer-match-preview`. Tool calls: `get_schedule`, `get_standings`, `get_ratings`, `get_team_stats`, `get_head_to_head`, `get_game_probabilities`. Credits: about 23. Answers change as games are played; run it yourself for today's numbers.
+> Asked in Claude Code on 2026-12-01 with the StrikerAPI MCP server connected. Skill: `soccer-match-preview`. Tool calls: `get_schedule`, `get_standings`, `get_ratings`, `get_team_stats`, `get_head_to_head`, `get_availability`, `get_game`. Credits: about 33. Answers change as games are played; run it yourself for today's numbers.
 
-**Nottingham Forest (17th, 9 pts) vs Chelsea (8th, 16 pts) | Premier League 2026-27 | Fri 27 Nov, 20:00 UTC (3pm EST), The City Ground**
+**Chelsea at Nottingham Forest was played on 27 Nov 2026, so there is no upcoming match to preview.** Forest won 3-2 at the City Ground. The next 30 days of Chelsea's schedule are Crystal Palace (2 Dec), Liverpool (5 Dec), Man City (12 Dec), Aston Villa, Coventry and Ipswich. The return fixture isn't in that window. Below is a review of the match that was played, with each side's position going into their next games.
 
-**Line (median of 10 books):** home +155 / draw +242 / away +169, total 2.5. Implied: 39.2% / 29.3% / 37.2%.
-**Market (no-margin):** Forest 37.4% / draw 27.6% / Chelsea 35.0%.
-Our Elo-based pregame model has Forest 41.2% / draw 27.9% / Chelsea 30.9%.
+**Forest 3-2 Chelsea | Premier League | Fri 27 Nov, City Ground**
 
-**Elo:** Forest 1485.4 vs Chelsea 1509.3. Chelsea are 24 points ahead, and Forest's home advantage in the ratings is 60 points. That is why both the model and the market lean slightly to Forest despite the table.
+| | Forest | Chelsea |
+|---|---|---|
+| Table (12 played) | 14th, 12 pts (3W 3D 6L, GD -5) | 11th, 16 pts (5W 1D 6L, GD -1) |
+| Form (latest first) | WLWLD | LLLWL |
+| Elo | 1494.4 (14th) | 1500.3 (13th) |
+| Season xG for / against per match | 1.69 / 1.21 | 1.32 / 1.56 |
+| Season actual goals for / against per match | 1.00 / 1.42 | 1.83 / 1.92 |
 
-**Table and form** (latest first, as the table returns it)
-- **Forest:** P11, 2W 3D 6L, GF 9, GA 15, GD -6. Form LWLDL. Home 1-1-3, away 1-2-3.
-- **Chelsea:** P11, 5W 1D 5L, GF 20, GA 20, GD 0. Form LLWLW. Home 3-1-2, away 2-0-3.
+- **Elo:** the 6-point gap is effectively even. Forest's home advantage is worth about 60 Elo points.
+- **Market close:** Forest were about +140 to +152 and Chelsea about +175 to +200, with the draw around +240 to +276. That makes it close to even with a slight home lean. The closing totals were 2.5 to 2.75.
 
-**Per match this season (11 games each)**
-
-| | Goals for | Goals against | xG for | xG against | Shots for / against | Possession |
-|---|---|---|---|---|---|---|
-| Forest | 0.82 | 1.36 | 1.77 | 1.27 | 16.5 / 10.9 | 45.4% |
-| Chelsea | 1.82 | 1.82 | 1.37 | 1.63 | 13.5 / 13.0 | 50.5% |
-
-- Forest have scored about 0.95 per match fewer than our xG says they should. They have failed to score in 6 of 11 and kept 1 clean sheet.
-- Chelsea have scored about 0.45 per match more than our xG, and conceded about 0.19 more than our xG against. Our xG doesn't see defenders, so treat it as a rough guide.
-
-**Head to head** (8 meetings in our data since 2023): Forest 2 wins, Chelsea 3, 3 draws. Goals were 10 for Forest and 12 for Chelsea. This is weak evidence. The most recent results, newest first:
-- 2026-05-04: Chelsea 1–3 Forest
-- 2025-10-18: Forest 0–3 Chelsea
-- 2025-05-25: Forest 0–1 Chelsea
-- 2024-10-06: Chelsea 1–1 Forest
-- 2024-05-11: Forest 2–3 Chelsea
-
-**Lineups:** not announced yet. Team sheets usually come out about an hour before kickoff, so I didn't call `get_lineups`.
+**How the match went**
+- Forest scored first through Igor Jesus (5'). Gibbs-White added a penalty (51') and a second goal (72'), assisted by Schlager.
+- Emegha scored all of Chelsea's goals: 54', and 89' with a header from Pedro Neto's assist. He came on at half-time for Welbeck.
+- Our xG was Forest 1.69 and Chelsea 1.30. Forest had 10 shots (7 on target) to Chelsea's 9 (3 on target).
+- Chelsea had 64.8% possession and 582 passes. Forest had 35.2% and sent 61 long balls.
+- Chelsea picked up three yellow cards and Forest two.
 
 **What to watch**
-- **Forest's finishing against their chances:** Forest create more than they score from (1.77 xG vs 0.82 goals). If that gap closes, they are better than 17th. Eleven matches is a small sample, though.
-- **Chelsea's defence:** they concede 1.82 a match and 13 shots, with 5.5 on target. Forest's shot volume of 16.5 a match tests that.
-- **Goals:** the 2.5 line is a lean to the over, at 54% over / 46% under after removing the margin. Chelsea's goals for and against both average 1.82. Forest's goals are low, at 0.82 for and 1.36 against.
-- **Form:** Forest are winless in their last four, and Chelsea have lost three of their last five.
+- **Forest's goals against their xG:** across the season they average 1.69 xG but only 1.00 goals per match, and they have failed to score in 6 of 12. This match was the exception. A large part of the gap may be finishing rather than chance creation, but 12 matches is a small sample.
+- **Chelsea's defence:** they concede 1.92 goals per match against 1.56 xG against. They have lost 5 of their last 6 in the league (form LLLWL), and they have 2 clean sheets all season.
+- **Chelsea's absentees:** João Pedro (last played 17 Oct), Reece James (12 Sep), Jorrel Hato and Maxence Lacroix (both 24 Oct) have all missed the last 4 or 5 matchday squads. Aaron Anselmino and Teddy Sharman-Lowe have missed the last 2. The data can't separate injury from suspension or selection. Forest's only extended absentee is Nicolás Domínguez (last played 18 Oct).
+- **Head to head:** Forest lead the 9 meetings in our data (since 2023) 3-3-3 on wins, with 14 goals for Chelsea and 13 for Forest. Forest won 3-1 at Stamford Bridge in May 2026 and Chelsea won 3-0 at the City Ground in Oct 2025. I'd treat that as weak evidence.
+- **Next game:** Chelsea host Crystal Palace on 2 Dec. Our model gives Chelsea about 58.5%, a draw 21.7% and Palace 19.7%, and the market line implies 63.6% / 22.2% / 19.4%.
 
-**Data:** get_schedule, get_standings, get_ratings, get_team_stats (both clubs), get_head_to_head, get_game_probabilities | Premier League, season 2026
+I skipped lineups and market probabilities for this one, since the match is finished. Both teams' standings and team-stats figures are as of 29 Nov.
+
+Data: get_schedule, get_standings, get_ratings, get_team_stats, get_head_to_head, get_availability, get_game | Premier League, season 2026-27
+
+If you meant a different fixture, such as the return game at Stamford Bridge, tell me and I'll check for it.
