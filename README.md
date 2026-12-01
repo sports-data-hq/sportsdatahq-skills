@@ -19,7 +19,13 @@ Claude: [nfl-game-preview] records and form, EPA and success rate, injuries,
 
 ## Install
 
-In Claude Code, add the marketplace once, then install the sports you want:
+Any agent (Claude Code, Cursor, Codex, Gemini CLI and others), one line:
+
+```
+npx skills add sports-data-hq/sportsdatahq-skills
+```
+
+Or in Claude Code, add the marketplace once, then install the sports you want:
 
 ```
 /plugin marketplace add sports-data-hq/sportsdatahq-skills
