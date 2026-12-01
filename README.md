@@ -4,7 +4,7 @@
 
 **Claude skills for nine sports.** Game previews, player and team research, and each sport's standard metrics, with every number pulled live from the SportsDataHQ APIs.
 
-Hockey · Football · Basketball · Baseball · Soccer · Tennis · Golf · UFC · Cricket
+Soccer · Basketball · Football · Baseball · Hockey · Tennis · Golf · UFC · Cricket
 
 [Install](#install) · [Skills](#skills) · [How it works](#how-it-works) · [Rules](#rules-every-skill-follows) · [Other tools](#codex-cursor-gemini)
 
@@ -35,11 +35,11 @@ Or in Claude Code, add the marketplace once, then install the sports you want:
 
 | Plugin | Sport | Data API (MCP server) |
 |---|---|---|
-| `nhl-data` | Hockey (NHL, PWHL, junior and minor leagues) | PuckAPI |
-| `nfl-data` | Football (NFL, college, FCS) | EndzoneAPI |
-| `nba-data` | Basketball (NBA, WNBA, college, NBL) | DunkAPI |
-| `mlb-data` | Baseball (MLB, college) | FastballAPI |
 | `soccer-data` | Soccer (17 leagues and cups) | StrikerAPI |
+| `nba-data` | Basketball (NBA, WNBA, college, NBL) | DunkAPI |
+| `nfl-data` | Football (NFL, college, FCS) | EndzoneAPI |
+| `mlb-data` | Baseball (MLB, college) | FastballAPI |
+| `nhl-data` | Hockey (NHL, PWHL, junior and minor leagues) | PuckAPI |
 | `tennis-data` | Tennis (ATP, WTA) | AcesAPI |
 | `golf-data` | Golf (PGA Tour, LPGA, LIV, DP World, Korn Ferry) | BirdieAPI |
 | `mma-data` | UFC, PFL, Bellator | FighterAPI |
@@ -70,17 +70,17 @@ Just one skill: `npx skills add sports-data-hq/sportsdatahq-skills --skill nfl-g
 
 | Sport | Skills |
 |---|---|
-| Hockey | `nhl-game-preview`, `nhl-player-props-research`, `nhl-daily-slate`, `nhl-advanced-stats`, `nhl-xg-model`, `nhl-war-gar`, `nhl-player-scouting`, `nhl-playoff-simulation`, `nhl-totals-model`, `nhl-odds-explorer`, `nhl-puckapi-tools`, `nhl-research-workflow`, `nhl-goalie-gsax-report`, `nhl-xg-report` |
-| Football | `nfl-game-preview`, `nfl-player-props-research`, `nfl-weekly-usage-report`, `nfl-fourth-down-review`, `nfl-epa-leaderboards`, `nfl-qb-efficiency`, `nfl-injury-impact` |
-| Basketball | `nba-game-preview`, `nba-player-props-research`, `nba-minutes-usage-redistribution`, `nba-shot-quality`, `nba-pace-efficiency-matchup` |
-| Baseball | `mlb-game-preview`, `mlb-regression-candidates`, `mlb-pitcher-skill-change`, `mlb-streaming-planner`, `mlb-batter-spray-profile`, `mlb-win-prob-swings` |
 | Soccer | `soccer-match-preview`, `soccer-xg-breakdown`, `soccer-season-simulation`, `soccer-team-style-profile`, `soccer-set-pieces` |
+| Basketball | `nba-game-preview`, `nba-player-props-research`, `nba-minutes-usage-redistribution`, `nba-shot-quality`, `nba-pace-efficiency-matchup` |
+| Football | `nfl-game-preview`, `nfl-player-props-research`, `nfl-weekly-usage-report`, `nfl-fourth-down-review`, `nfl-epa-leaderboards`, `nfl-qb-efficiency`, `nfl-injury-impact` |
+| Baseball | `mlb-game-preview`, `mlb-regression-candidates`, `mlb-pitcher-skill-change`, `mlb-streaming-planner`, `mlb-batter-spray-profile`, `mlb-win-prob-swings` |
+| Hockey | `nhl-game-preview`, `nhl-player-props-research`, `nhl-daily-slate`, `nhl-advanced-stats`, `nhl-xg-model`, `nhl-war-gar`, `nhl-player-scouting`, `nhl-playoff-simulation`, `nhl-totals-model`, `nhl-odds-explorer`, `nhl-puckapi-tools`, `nhl-research-workflow`, `nhl-goalie-gsax-report`, `nhl-xg-report` |
 | Tennis | `tennis-match-preview`, `tennis-head-to-head`, `tennis-tournament-simulation`, `tennis-surface-form` |
 | Golf | `golf-tournament-preview`, `golf-strokes-vs-field`, `golf-course-history`, `golf-finish-simulation`, `golf-leaderboard-story` |
 | UFC | `ufc-fight-preview`, `ufc-elo-baseline`, `ufc-fighter-profile` |
 | Cricket | `cricket-match-preview`, `cricket-phase-analysis`, `cricket-chase-win-probability`, `cricket-venue-effects`, `cricket-batter-vs-bowler` |
 
-More are on the way for every sport: fourth-down and EPA work, xG and GSAx reports, regression screens, simulations. `catalog.json` lists every skill with its plugin and flags (all read-only; none move money).
+`catalog.json` lists every skill with its plugin and flags (all read-only; none move money).
 
 ## How it works
 
