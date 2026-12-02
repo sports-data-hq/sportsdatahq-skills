@@ -11,7 +11,7 @@ metadata:
 A fighter's profile is his record, how he wins and loses, and the rates that describe how he fights, against the opponents he met. This skill assembles that from FighterAPI.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the FighterAPI MCP server (`https://mcp.fighterapi.com/mcp`). Call them; never fill in a number from memory.
 - Rates are per 15 minutes of fight time; accuracy and defense are fractions. Round-by-round stats exist for UFC cards (not Contender Series). The UFC is the default; pass `league` for pfl or bellator. Ids from `search_fighters(query)` (1 cr).
 - Career rates (significant strikes landed and absorbed, accuracy, defense, takedowns, takedown accuracy and defense, submission attempts, control share) are UFC only and are computed from stat sheets; fights with no sheet are missing from them. Say how many UFC fights the rates cover.

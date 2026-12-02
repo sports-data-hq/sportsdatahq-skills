@@ -2,6 +2,17 @@
 
 What changed in the SportsDataHQ skills, newest first. Every sport's own repo carries the same skills, synced from here.
 
+## 2.3.0 (2026-12-01)
+
+Fewer, sharper skills: 89 down to 85, so overlapping skills stop competing for the same questions.
+
+- `odds-market-analysis` is now the "Odds math" part of `market-vs-model` (conversion, margin removal, the no-margin line).
+- `walk-forward-validation` is now the "Walk-forward fold design" part of `backtesting`.
+- `sports-data-preflight` is now the "Data checks" part of `data-pipeline`; every sport skill points there.
+- `nhl-research-workflow` is removed.
+- `visualization` now makes one clean chart card per point: a headline that states the finding, one accent colour, direct labels instead of a legend, and a source line with sample size. It no longer adds a footer of ours.
+- Clearer descriptions for `ufc-fight-preview` (one bout) and `ufc-card-preview` (the whole card), `prediction-tracker`, `nhl-daily-slate`, `soccer-team-style-profile`, `backtesting`, `market-vs-model` and `data-pipeline`, so each loads on the questions it was written for.
+
 ## 2.2.5 (2026-11-27)
 
 The `visualization` skill still adds its small "Built with SportsDataHQ Skills" footer, but now says so in its reply and leaves it off when asked. The core plugin's description and README say where the footer goes.

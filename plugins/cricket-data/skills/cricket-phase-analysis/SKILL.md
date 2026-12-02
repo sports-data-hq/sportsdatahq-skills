@@ -11,7 +11,7 @@ metadata:
 Cricket innings have phases with different jobs. This skill computes a player's or team's numbers in each phase from ball-by-ball data, so a strike rate can be read against its phase and sample.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the YorkerAPI MCP server (`https://mcp.yorkerapi.com/mcp`). Call them; never fill in a number from memory.
 - Seasons are a year (2024) or a split season (2024/25). Competitions by key (ipl, bbl, psl, test, odi, t20i and so on) from `list_competitions` (1 cr). Ratings and probabilities are per format.
 - Phases are defined by the format, and you state them: in T20 the powerplay is overs 1-6, the middle overs 7-15 and the death 16-20; in an ODI the first powerplay is overs 1-10, the middle 11-40 and the final overs 41-50. Tests have no standard phases; use sessions or stated over bands and say so.

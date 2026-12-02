@@ -11,7 +11,7 @@ metadata:
 An injury matters through the player's role and who replaces him. This skill finds the status, the replacement and what the team's efficiency looked like with and without the player, and says plainly when the sample cannot answer.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the EndzoneAPI MCP server (`https://mcp.endzoneapi.com/mcp`). Call them; never fill in a number from memory.
 - `season` is the year the regular season starts (2025 = the 2025-26 season). Team codes are standard abbreviations (LA, WAS, LV, LAC, JAX); `list_teams` (1 cr) if unsure.
 - The injury report gives game status (Out, Doubtful, Questionable) and practice participation by team and week; it defaults to the latest reported week. It is not a forecast of who plays.

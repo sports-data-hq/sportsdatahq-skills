@@ -11,7 +11,7 @@ metadata:
 Final scores hide where a tournament turned. This skill reads the leaderboard and scorecards from BirdieAPI and tells it round by round and hole by hole, with strokes versus the field.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the BirdieAPI MCP server (`https://mcp.birdieapi.com/mcp`). Call them; never fill in a number from memory.
 - Seasons are tour season years; PGA Tour seasons from 2014 to 2024 began the previous October. Pass `league` for the LPGA, LIV, DP World Tour or Korn Ferry Tour. Find the id with `list_tournaments(season)` (1 cr) or `get_schedule` (1 cr).
 - `get_leaderboard(tournament_id)` (2 cr) returns every player's position, status, score to par, strokes, each round's score and strokes versus the field, and any playoff.

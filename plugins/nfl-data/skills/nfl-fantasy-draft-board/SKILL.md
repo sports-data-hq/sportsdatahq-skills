@@ -11,7 +11,7 @@ metadata:
 A draft board is tiers plus a value-over-replacement number, set against where the room is taking players. This skill builds the first two from the data and asks for the ADP, which is not in the data.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the EndzoneAPI MCP server. `season` is the year the season starts; `week` is the NFL week. Player ids are GSIS ids from `search_players`; snap counts use the PFR id that `search_players` also returns.
 - ADP, rookie projections and contract news are not in the data. Ask the user to paste ADP (rank, name) from the site they draft on; without it, give tiers and value only and say where ADP would change the call.
 - Ask for league size, starters (QB, RB, WR, TE, FLEX, superflex) and scoring; default 12 teams, 1 QB, 2 RB, 2 WR, 1 TE, 1 FLEX, PPR, and say so.

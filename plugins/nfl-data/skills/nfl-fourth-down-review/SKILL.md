@@ -11,7 +11,7 @@ metadata:
 Fourth-down decisions are easy to argue about and easy to measure. This skill lays out the decision context for each play and what happened, from EndzoneAPI play-by-play. It reports the numbers the API returns; it does not grade a coach beyond them.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the EndzoneAPI MCP server (`https://mcp.endzoneapi.com/mcp`). Call them; never fill in a number from memory.
 - `season` is the year the regular season starts (2025 = the 2025-26 season). Team codes are standard abbreviations (LA, WAS, LV, LAC, JAX); `list_teams` (1 cr) if unsure.
 - `get_plays` filters are `season`, `week`, `posteam`, `defteam`, `down`, `quarter`, `min_wp`/`max_wp` (pre-play win probability for the offense), `red_zone`, `play_type` and `game_id`. Each call also returns a per-query EPA and success-rate summary. Paginate with `offset` (up to 1,000 plays a page).

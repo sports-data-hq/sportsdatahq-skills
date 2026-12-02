@@ -11,7 +11,7 @@ metadata:
 A start/sit call is a ranking of your own players for one week. The best single input is the market's projection of each player's yards, receptions and touchdowns, because it already prices the matchup, the game script and the injury news. This skill turns those medians into fantasy points with a stated formula, checks role and health, and ranks.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the EndzoneAPI MCP server. `season` is the year the season starts; `week` is the NFL week. Player ids are GSIS ids from `search_players`; snap counts use the PFR id that `search_players` also returns.
 - The league's scoring (PPR, half PPR, standard, 6-point or 4-point passing TDs) comes from the user; if unstated, use full PPR and say so.
 - Props are posted close to game day. Earlier in the week some players have no line yet.

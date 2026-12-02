@@ -11,7 +11,7 @@ metadata:
 A rating is a compact summary of a fighter's results against the opponents he faced. This skill turns two ratings into a baseline expectation and says how much to trust it. It uses only what was known before the bell.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the FighterAPI MCP server (`https://mcp.fighterapi.com/mcp`). Call them; never fill in a number from memory.
 - Rates are per 15 minutes of fight time; accuracy and defense are fractions. Round-by-round stats exist for UFC cards (not Contender Series). The UFC is the default; pass `league` for pfl or bellator. Ids from `search_fighters(query)` (1 cr).
 - Our ratings are an Elo built from the promotion's own results (the UFC since 2000). They do not see fights outside the promotion, so a fighter back from another organisation is under-rated or unrated.

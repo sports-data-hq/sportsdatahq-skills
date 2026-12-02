@@ -11,7 +11,7 @@ metadata:
 A one-page preview of one match from live YorkerAPI calls, in any format (Test, ODI, T20 and franchise leagues). It answers what a captain's analyst would ask: what is par here, does the toss matter, who is strong in which phase, and how much of our model's view is already in the market's price.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the YorkerAPI MCP server (`https://mcp.yorkerapi.com/mcp`). Call them; never recall a score.
 - Seasons are a year (2024) or a split season (2024/25). Competitions by key (ipl, bbl, psl, blast, hundred, test, odi, t20i, smat...): `list_competitions` (1 cr).
 - Our pregame win probability (`win_prob`, model elo-cricket-pregame v1) is served for T20 and international ODIs only. Tests and first-class have draws; domestic one-day ratings are too weak. Ratings are per format and per gender: `get_ratings` mixes men's and women's unless you pass `gender`, so always pass it.

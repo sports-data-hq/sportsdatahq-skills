@@ -11,7 +11,7 @@ metadata:
 Strokes versus the field is the field's average score on the same course that round minus the player's score; positive is better. It is the best single measure of how someone is scoring. This skill reports it and its parts, from BirdieAPI.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the BirdieAPI MCP server (`https://mcp.birdieapi.com/mcp`). Call them; never fill in a number from memory.
 - Player ids from `search_players(query)` (1 cr); ids are the same on every tour. The PGA Tour is the default; pass `league` for lpga, liv, dpwt or kornferry. PGA Tour seasons from 2014 to 2024 began the October before (the 2015 season opened in October 2014).
 - `vs_field` is raw; `adj_vs_field` also accounts for how strong the field was. Our rating is the same number decay-weighted over recent rounds.
