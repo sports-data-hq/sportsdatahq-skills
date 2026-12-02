@@ -2,6 +2,10 @@
 
 What changed in the SportsDataHQ skills, newest first. Every sport's own repo carries the same skills, synced from here.
 
+## 2.3.3 (2026-12-02)
+
+`tennis-head-to-head` takes every meeting and "won N of the last M" from the head-to-head list it fetched, never from memory. `ufc-card-preview` keeps to its default budget (two fighter profiles, at most one line-movement call) unless asked to go deeper.
+
 ## 2.3.2 (2026-12-01)
 
 `tennis-head-to-head`, `golf-finish-simulation`, `golf-strokes-vs-field` and `nhl-totals-model` now load on short follow-ups with no player, event or game named, then ask which one, instead of answering without the skill.

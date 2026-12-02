@@ -2,7 +2,7 @@
 name: ufc-card-preview
 description: "Use when the user wants a whole UFC event or several bouts at once rather than one fight: 'preview UFC 325', 'break down this weekend's card', 'who's favoured on the main card', 'which fights on Saturday are closest', 'give me the card with records and ratings', 'fight night lineup and odds', 'every fight this weekend at a glance'. Use this whenever an event number, 'the card', 'fight night' or more than one bout is the subject. Lists every bout with both fighters' records, our Elo, the market's no-margin probability and how close each fight is, then flags the biggest gaps between rating and market as information. Never says who to bet on. Not for one named bout or the main event alone in depth (see ufc-fight-preview) or one fighter's history or finishing (see ufc-fighter-profile)."
 metadata:
-  version: 2.2.0
+  version: 2.2.1
   author: SportsDataHQ
 ---
 
@@ -17,6 +17,7 @@ A card is ten to fourteen fights; most people want the whole thing on one page b
 - Prices are American odds. The market numbers here are information about the market, never a pick.
 
 ## Default path (about 36 credits for a card with a main event and co-main deep dive)
+Stay near that budget: `get_fighter` for the main event and co-main only, `get_line_movement` for at most one bout, and no per-bout `get_odds` when the card-wide call answered. Ask before going deeper on more fights.
 1. **Find the card.** `get_schedule(days)` (2 cr) for upcoming events (default 30 days, max 180), or `list_events(season)` (1 cr) for a past one. Note `event_id`, date, venue.
 2. **The bouts.** `get_event(event_id)` (2 cr): every posted bout with weight class, scheduled rounds, title flag and both fighters. Count the bouts. Under 10 means the card is still being built; say so.
 3. **Prices for the whole card.** `get_odds(event_id)` (10 cr): opening, closing and current moneyline per book, plus `total_rounds` where posted. Do not substitute the lines inside `get_schedule`: they carry no opening price, so movement cannot be read from them. Use `get_odds(bout_id)` (5 cr) only for one bout.
