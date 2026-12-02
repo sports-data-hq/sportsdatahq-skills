@@ -2,6 +2,10 @@
 
 What changed in the SportsDataHQ skills, newest first. Every sport's own repo carries the same skills, synced from here.
 
+## 2.3.2 (2026-12-01)
+
+`tennis-head-to-head`, `golf-finish-simulation`, `golf-strokes-vs-field` and `nhl-totals-model` now load on short follow-ups with no player, event or game named, then ask which one, instead of answering without the skill.
+
 ## 2.3.1 (2026-12-01)
 
 40 skills now tell the agent to load them before calling any data tool, so questions reach the skill instead of going straight to the raw tools. `nhl-daily-slate` treats "the board" and "the full card" as hockey, and `ufc-fight-preview` loads on "who wins this fight" with no name given, then asks which bout.
