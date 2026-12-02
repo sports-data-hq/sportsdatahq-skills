@@ -11,7 +11,7 @@ metadata:
 Course history is the most overused number in golf talk. This skill reports a player's record at an event or course accurately, with rounds counted, and keeps it in its place beside recent form.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the BirdieAPI MCP server (`https://mcp.birdieapi.com/mcp`). Call them; never fill in a number from memory.
 - Player ids from `search_players(query)` (1 cr); ids are the same on every tour. The PGA Tour is the default; pass `league` for lpga, liv, dpwt or kornferry. PGA Tour seasons from 2014 to 2024 began the October before (the 2015 season opened in October 2014).
 - Course history can be pulled by tournament (any edition's id returns every edition) or by course (every tournament played there). A tournament on more than one course records which course each round was played on.

@@ -11,7 +11,7 @@ metadata:
 Good pickups are role changes the roster percentage has not caught up with. The signal is usage rising over the last 2 to 3 weeks (snap share, targets, carries, red-zone touches) or a vacated role on the depth chart. Whether a player is available in your league is not in the data, so the user supplies the pool or the names.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the EndzoneAPI MCP server. `season` is the year the season starts; `week` is the NFL week. Player ids are GSIS ids from `search_players`; snap counts use the PFR id that `search_players` also returns.
 - Roster percentage, FAAB budgets and who is available in the league are not in the data. Ask the user to paste their free-agent list or the names; otherwise report a league-wide usage-risers list and say availability is unchecked.
 - Never recommend a FAAB amount; that depends on the user's budget and league.

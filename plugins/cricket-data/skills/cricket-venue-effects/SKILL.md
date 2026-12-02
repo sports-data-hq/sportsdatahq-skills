@@ -11,7 +11,7 @@ metadata:
 Grounds differ: size, pitch and conditions change par scores and what the toss is worth. This skill reports what a ground has produced, from YorkerAPI venue and match data, with the sample size beside every figure.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the YorkerAPI MCP server (`https://mcp.yorkerapi.com/mcp`). Call them; never fill in a number from memory.
 - Seasons are a year (2024) or a split season (2024/25). Competitions by key (ipl, bbl, psl, test, odi, t20i and so on) from `list_competitions` (1 cr). Ratings and probabilities are per format.
 - `get_venue(venue, format)` returns the ground's profile: average first and second innings totals, how often the side batting first wins, toss wins and choices. Read the fields it returns before quoting.

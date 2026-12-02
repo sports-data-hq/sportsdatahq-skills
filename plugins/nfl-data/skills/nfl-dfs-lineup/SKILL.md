@@ -11,7 +11,7 @@ metadata:
 DFS lineup building is a salary-cap knapsack: maximize projected points under the cap given the roster slots. Salaries are not in the data, so the user pastes the slate file. Projections come from the market's median for each player's stats, turned into fantasy points with a stated formula.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the EndzoneAPI MCP server. `season` is the year the season starts; `week` is the NFL week. Player ids are GSIS ids from `search_players`; snap counts use the PFR id that `search_players` also returns.
 - Required from the user: the salary file (name, position, team, salary, and game if available), the cap, the roster slots and the scoring. DraftKings classic is usually QB, 2 RB, 3 WR, TE, FLEX, DST at 50,000 with full PPR and bonuses; FanDuel differs. Confirm what the user's site uses; never assume.
 - Ownership is not in the data; use it only if pasted.

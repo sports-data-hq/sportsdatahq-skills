@@ -11,7 +11,7 @@ metadata:
 A chase is a stream of small decisions, and a win probability curve shows where it turned. This skill reads our win probability for a match and explains the swings from the balls that caused them.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the YorkerAPI MCP server (`https://mcp.yorkerapi.com/mcp`). Call them; never fill in a number from memory.
 - Seasons are a year (2024) or a split season (2024/25). Competitions by key (ipl, bbl, psl, test, odi, t20i and so on) from `list_competitions` (1 cr). Ratings and probabilities are per format.
 - `get_win_probability` returns our model's win probability for a match through its course. Read the fields the tool returns (how it is indexed: by over, ball or innings stage) before quoting any; if the model is not served for a format or competition, say so. Our pregame probability is served for T20 and international ODIs; Tests and first-class cricket have draws and are not covered the same way.

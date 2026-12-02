@@ -11,7 +11,7 @@ metadata:
 A tournament preview from live BirdieAPI calls. The PGA Tour is the default; pass `league` for lpga, liv, dpwt or kornferry. It answers the questions a golf analyst asks first: how strong is the field, who is playing best by strokes gained against the field, what does this course reward, and how much does course history really add.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the BirdieAPI MCP server (`https://mcp.birdieapi.com/mcp`). Call them; never recall a ranking or result.
 - Strokes versus the field (vs_field) = the field's average score that round minus the player's: positive is better. `adj_vs_field` also accounts for how strong the field was. Our rating is that number decay-weighted over recent rounds; 2.0 means two strokes a round better than an average player in the same fields.
 - Seasons are tour season years; PGA Tour seasons from 2014 to 2024 began the October before. Winner prices exist only for the four men's majors; for other events say no prices are held.

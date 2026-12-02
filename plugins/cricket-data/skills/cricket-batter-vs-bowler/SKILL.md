@@ -11,7 +11,7 @@ metadata:
 Duel records are small and easy to over-read. This skill reports a batter's results against a bowler with the balls counted, and makes no claim under 30 balls.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the YorkerAPI MCP server (`https://mcp.yorkerapi.com/mcp`). Call them; never fill in a number from memory.
 - Seasons are a year (2024) or a split season (2024/25). Competitions by key (ipl, bbl, psl, test, odi, t20i and so on) from `list_competitions` (1 cr). Ratings and probabilities are per format; a duel record is per format too, so do not mix them without saying.
 - `get_matchup(batter_id, bowler_id, format)` (5 cr) is the duel record. Read the field names it returns before using them (balls, runs, dismissals, dot balls, boundaries); if a field is absent, say so.

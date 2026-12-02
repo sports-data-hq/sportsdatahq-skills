@@ -1,6 +1,6 @@
 ---
 name: ufc-fight-preview
-description: "Use when the user wants to know how a UFC, PFL or Bellator fight or card shapes up, in fan or analyst wording: 'Pimblett vs Gaethje', 'who wins Saturday', 'main event breakdown', 'UFC 300 preview', 'striker or grappler, who has the edge', 'is the favorite live', 'fight night preview', 'how does Makhachev match up with Tsarukyan', 'who takes this one', 'who is the pick on fight night', 'UFC preview, no boxing'. Use this whenever two fighters are named together or a card or bout is the subject. Also use it for bare follow-ups with no name given, and load it instead of answering from memory or going straight to the raw tools. Produces a one-page report: records by method, striking and grappling rates for and against, our Elo, recent opposition and the moneylines. Not for one fighter's profile or finishing (see ufc-fighter-profile), a ratings-only baseline (see ufc-elo-baseline), stat leaders (call get_leaders) or modeling."
+description: "Use when the user asks about one UFC, PFL or Bellator fight, in fan or analyst wording: 'Pimblett vs Gaethje', 'who wins this fight', 'UFC fight preview', 'PFL fight breakdown', 'break down the main event', 'striker or grappler, who has the edge', 'is the favorite justified', 'how does Makhachev match up with Tsarukyan'. Use this whenever two fighters are named together or a single bout is the subject, including bare follow-ups with no name given. Load this skill first, before calling any data tool; it says which tools to call. Produces a one-page report on that bout: records by method, striking and grappling rates for and against, our Elo, recent opposition and the moneylines as information. Not for a whole card or several bouts at once (see ufc-card-preview), one fighter's profile or finishing (see ufc-fighter-profile), a ratings-only baseline (see ufc-elo-baseline) or stat leaders (call get_leaders)."
 metadata:
   version: 2.2.0
   author: SportsDataHQ
@@ -11,7 +11,7 @@ metadata:
 A one-page preview of one fight from live FighterAPI calls. The UFC is the default; pass `league` for PFL or Bellator.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the FighterAPI MCP server (`https://mcp.fighterapi.com/mcp`). Call them; never recall a record.
 - Rates are per 15 minutes of fight time; accuracy and defense are fractions. Round-by-round stats exist for UFC cards (not Contender Series).
 - Our ratings are an Elo from the promotion's own results; they do not see fights outside it.

@@ -11,7 +11,7 @@ metadata:
 Passer rating hides most of what matters. This skill profiles one quarterback, or compares two, on EPA, success rate and the tracking-based fields EndzoneAPI carries.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the EndzoneAPI MCP server (`https://mcp.endzoneapi.com/mcp`). Call them; never fill in a number from memory.
 - `season` is the year the regular season starts (2025 = the 2025-26 season). Team codes are standard abbreviations (LA, WAS, LV, LAC, JAX); `list_teams` (1 cr) if unsure.
 - Player ids are GSIS ids from `search_players` (2 cr). Next Gen Stats start in 2016 and the Pro Football Reference advanced tables in 2018; check the season is covered.

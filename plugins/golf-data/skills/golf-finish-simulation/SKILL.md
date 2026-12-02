@@ -11,7 +11,7 @@ metadata:
 Probabilities from a simulation, not from memory. This skill simulates a tournament from our strokes-versus-field ratings and the round-to-round spread of results, runs the code, and reports win, top-5, top-10 and cut-making rates with their simulation error.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the BirdieAPI MCP server (`https://mcp.birdieapi.com/mcp`). Call them; never fill in a number from memory.
 - Seasons are tour season years; PGA Tour seasons from 2014 to 2024 began the previous October. Pass `league` for other tours. Players from `search_players` (1 cr); the field from `get_leaderboard(tournament_id)` (2 cr) once it is set, otherwise the user supplies the list.
 - Our rating (`get_ratings`, 2 cr) is strokes per round better than an average player in the same fields, adjusted for field strength and weighted to recent rounds: positive is better. Use it as each player's mean round score relative to the field.

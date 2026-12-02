@@ -132,7 +132,7 @@
   {
    "name": "mlb-player-props-research",
    "plugin": "mlb-data",
-   "description": "Use when the user asks about MLB player prop lines as information: 'Skenes strikeout line tonight', 'how often does Judge go over his total bases', 'compare hits lines across books', 'did his K prop move', 'what's the home run price for Ohtani', 'is the outs recorded line high for this starter'. Shows lines by sportsbook, the player's record against his line with sample size, the pitcher's or batter's recent workload and matchup context, and line movement. Covers strikeouts, outs, hits, home runs, total bases and RBI. Never says which side to take. Not for game previews (see mlb-game-preview), pitch-mix changes (see mlb-pitcher-skill-change) or general odds math (see odds-market-analysis).",
+   "description": "Use when the user asks about MLB player prop lines as information: 'Skenes strikeout line tonight', 'how often does Judge go over his total bases', 'compare hits lines across books', 'did his K prop move', 'what's the home run price for Ohtani', 'is the outs recorded line high for this starter'. Shows lines by sportsbook, the player's record against his line with sample size, the pitcher's or batter's recent workload and matchup context, and line movement. Covers strikeouts, outs, hits, home runs, total bases and RBI. Never says which side to take. Not for game previews (see mlb-game-preview), pitch-mix changes (see mlb-pitcher-skill-change) or general odds math (see market-vs-model).",
    "reads_live_data": true,
    "writes": false,
    "moves_money": false
@@ -164,7 +164,7 @@
   {
    "name": "ufc-card-preview",
    "plugin": "mma-data",
-   "description": "Use when the user wants a whole UFC card at a glance rather than one fight: 'preview UFC 325', 'break down this weekend's card', 'who's favoured on the main card', 'which fights on Saturday are closest', 'give me the card with records and ratings', 'what's the main event and co-main look like'. Lists every bout with both fighters' records, our Elo, the market's no-margin probability and how close each fight is, then flags the biggest gaps between rating and market as information. Never says who to bet on. Not for one fight in depth (see ufc-fight-preview), one fighter's history (see ufc-fighter-profile) or how fighters finish (see ufc-fighter-profile).",
+   "description": "Use when the user wants a whole UFC event or several bouts at once rather than one fight: 'preview UFC 325', 'break down this weekend's card', 'who's favoured on the main card', 'which fights on Saturday are closest', 'give me the card with records and ratings', 'fight night lineup and odds', 'every fight this weekend at a glance'. Use this whenever an event number, 'the card', 'fight night' or more than one bout is the subject. Lists every bout with both fighters' records, our Elo, the market's no-margin probability and how close each fight is, then flags the biggest gaps between rating and market as information. Never says who to bet on. Not for one named bout or the main event alone in depth (see ufc-fight-preview) or one fighter's history or finishing (see ufc-fighter-profile).",
    "reads_live_data": true,
    "writes": false,
    "moves_money": false
@@ -180,7 +180,7 @@
   {
    "name": "ufc-fight-preview",
    "plugin": "mma-data",
-   "description": "Use when the user wants to know how a UFC, PFL or Bellator fight or card shapes up, in fan or analyst wording: 'Pimblett vs Gaethje', 'who wins Saturday', 'main event breakdown', 'UFC 300 preview', 'striker or grappler, who has the edge', 'is the favorite live', 'fight night preview', 'how does Makhachev match up with Tsarukyan', 'who takes this one', 'who is the pick on fight night', 'UFC preview, no boxing'. Use this whenever two fighters are named together or a card or bout is the subject. Also use it for bare follow-ups with no name given, and load it instead of answering from memory or going straight to the raw tools. Produces a one-page report: records by method, striking and grappling rates for and against, our Elo, recent opposition and the moneylines. Not for one fighter's profile or finishing (see ufc-fighter-profile), a ratings-only baseline (see ufc-elo-baseline), stat leaders (call get_leaders) or modeling.",
+   "description": "Use when the user asks about one UFC, PFL or Bellator fight, in fan or analyst wording: 'Pimblett vs Gaethje', 'who wins this fight', 'UFC fight preview', 'PFL fight breakdown', 'break down the main event', 'striker or grappler, who has the edge', 'is the favorite justified', 'how does Makhachev match up with Tsarukyan'. Use this whenever two fighters are named together or a single bout is the subject, including bare follow-ups with no name given. Load this skill first, before calling any data tool; it says which tools to call. Produces a one-page report on that bout: records by method, striking and grappling rates for and against, our Elo, recent opposition and the moneylines as information. Not for a whole card or several bouts at once (see ufc-card-preview), one fighter's profile or finishing (see ufc-fighter-profile), a ratings-only baseline (see ufc-elo-baseline) or stat leaders (call get_leaders).",
    "reads_live_data": true,
    "writes": false,
    "moves_money": false
@@ -220,7 +220,7 @@
   {
    "name": "nba-line-movement",
    "plugin": "nba-data",
-   "description": "Use when the user asks how an NBA, WNBA or college basketball spread, total or moneyline moved, in fan wording: 'how did the Lakers line move', 'did the total drop', 'opening vs closing line for Celtics Knicks', 'which book moved first', 'what are the alt spreads', 'did the spread shift after the injury news', 'line history for tonight'. Lays out snapshots by sportsbook, opening against closing, the size and direction of each move, whether books moved together or one drifted alone, and the alt-line ladder. Explains moves as information about the market and never says which side to take or what it means for a bet. Not for player prop movement (see nba-player-props-research), game previews (see nba-game-preview) or odds math in general (see odds-market-analysis).",
+   "description": "Use when the user asks how an NBA, WNBA or college basketball spread, total or moneyline moved, in fan wording: 'how did the Lakers line move', 'did the total drop', 'opening vs closing line for Celtics Knicks', 'which book moved first', 'what are the alt spreads', 'did the spread shift after the injury news', 'line history for tonight'. Lays out snapshots by sportsbook, opening against closing, the size and direction of each move, whether books moved together or one drifted alone, and the alt-line ladder. Explains moves as information about the market and never says which side to take or what it means for a bet. Not for player prop movement (see nba-player-props-research), game previews (see nba-game-preview) or odds math in general (see market-vs-model).",
    "reads_live_data": true,
    "writes": false,
    "moves_money": false
@@ -388,7 +388,7 @@
   {
    "name": "nhl-advanced-stats",
    "plugin": "nhl-data",
-   "description": "Use when the user asks what a hockey advanced stat means or how to read it, in fan or analyst wording: 'what is PDO', 'explain Corsi', 'what does high danger mean', 'what is Fenwick', 'how do I read RAPM', 'what does zone entry data tell you', 'what is the difference between xG and Corsi', 'what is a good Corsi percentage', 'how stable is shooting percentage'. Use this whenever a metric name, its definition or how to interpret a number comes up. Load it for short fragments and follow-ups too, instead of answering from memory or going straight to the raw tools. Explains the metric, its limits and what it tells you, and pulls real numbers with sample sizes when asked. Not for whether a team is lucky or deserved a result, or got outshot but won (see nhl-xg-report), building an xG model (see nhl-xg-model), odds terms (see odds-market-analysis) or value decomposition (see nhl-war-gar).",
+   "description": "Use when the user asks what a hockey advanced stat means or how to read it, in fan or analyst wording: 'what is PDO', 'explain Corsi', 'what does high danger mean', 'what is Fenwick', 'how do I read RAPM', 'what does zone entry data tell you', 'what is the difference between xG and Corsi', 'what is a good Corsi percentage', 'how stable is shooting percentage'. Use this whenever a metric name, its definition or how to interpret a number comes up. Load it for short fragments and follow-ups too, instead of answering from memory or going straight to the raw tools. Explains the metric, its limits and what it tells you, and pulls real numbers with sample sizes when asked. Not for whether a team is lucky or deserved a result, or got outshot but won (see nhl-xg-report), building an xG model (see nhl-xg-model), odds terms (see market-vs-model) or value decomposition (see nhl-war-gar).",
    "reads_live_data": true,
    "writes": false,
    "moves_money": false
@@ -396,7 +396,7 @@
   {
    "name": "nhl-daily-slate",
    "plugin": "nhl-data",
-   "description": "Use when the user asks what is on tonight, wants the full NHL slate, every game today, a daily rundown, or which games the model sees differently from the market. Pulls the slate, each game's market (no-margin) probability and our model probability, and ranks games by the model vs market gap. Odds are information only: no stakes, picks or wagering advice. Not for one game in depth (use nhl-game-preview), a plain schedule or results lookup (call get_games or get_schedule), odds-only comparison (use nhl-odds-explorer) or historical testing (use backtesting).",
+   "description": "Use when the user wants every NHL game on a given day at once, in fan wording: 'what's on tonight', 'tonight's slate', 'anything interesting on the board', 'every game today', 'how many games Saturday and what the model thinks', 'all the matchups tomorrow with win chances', 'sort today's games by the gap to the market', 'morning rundown'. Use this whenever the question covers a day's games rather than one game, even with no team named. Load this skill first, before calling any data tool; it says which tools to call. Pulls the slate, each game's market (no-margin) probability and our model probability, and ranks games by the model vs market gap. Odds are information only: no stakes, picks or wagering advice. Not for one game in depth (use nhl-game-preview), a past score or plain schedule lookup (call get_games or get_schedule), one game's odds (use nhl-odds-explorer) or historical testing (use backtesting).",
    "reads_live_data": true,
    "writes": false,
    "moves_money": false
@@ -436,7 +436,7 @@
   {
    "name": "nhl-odds-explorer",
    "plugin": "nhl-data",
-   "description": "Use when the user asks what the NHL lines or prices are for a game, in fan or analyst wording: 'what are the books saying about Panthers tonight', 'who is the favorite and by how much', 'which book has the best number on the Oilers', 'did the line move today', 'what is the total on Sabres Bruins', 'how big is the juice here', 'alt puck lines', 'first period market'. Use this whenever a hockey game and its price, spread, total or market chance come up. Load it for short fragments and follow-ups too, instead of answering from memory or going straight to the raw tools. Compares moneylines, puck lines and totals across books with implied and no-margin probability and line movement. Odds are information only, no stakes or picks. Not for odds math in general (see odds-market-analysis), our model against the market (see market-vs-model), player props (see nhl-player-props-research) or results.",
+   "description": "Use when the user asks what the NHL lines or prices are for a game, in fan or analyst wording: 'what are the books saying about Panthers tonight', 'who is the favorite and by how much', 'which book has the best number on the Oilers', 'did the line move today', 'what is the total on Sabres Bruins', 'how big is the juice here', 'alt puck lines', 'first period market'. Use this whenever a hockey game and its price, spread, total or market chance come up. Load it for short fragments and follow-ups too, instead of answering from memory or going straight to the raw tools. Compares moneylines, puck lines and totals across books with implied and no-margin probability and line movement. Odds are information only, no stakes or picks. Not for odds math or our model against the market (see market-vs-model), player props (see nhl-player-props-research) or results.",
    "reads_live_data": true,
    "writes": false,
    "moves_money": false
@@ -469,14 +469,6 @@
    "name": "nhl-puckapi-tools",
    "plugin": "nhl-data",
    "description": "Use when any hockey skill needs data, or when the user asks which PuckAPI tool or endpoint to call, in developer wording: 'which tool gives me shifts', 'do you have a tool for power play time', 'where do I get standings data', 'how do I pull odds history', 'what does get_game_detail return', 'how many credits does this cost', 'cheapest way to get goalie stats', 'can the API do player props', 'what can this API do'. Use this whenever the question is about which tool exists, its inputs, outputs or credit costs. Routes a request to the right tool of the PuckAPI MCP server and tracks credit cost. Not for answering hockey questions with numbers (see the matching nhl skill), modeling (see model-building) or recommending wagers: prices are information only.",
-   "reads_live_data": true,
-   "writes": false,
-   "moves_money": false
-  },
-  {
-   "name": "nhl-research-workflow",
-   "plugin": "nhl-data",
-   "description": "Use when the user asks how to analyze hockey data with Claude, how to structure an analysis session, how to test a hunch about a team or player, how to improve a model that is stuck, or how to write up model performance. Teaches four patterns: exploration, hypothesis tests, model iteration and performance reports, on the PuckAPI MCP server. Not for one specific lookup (call get_games, get_schedule or the other tools directly). Not for the mechanics of building features or models (use feature-engineering or model-building).",
    "reads_live_data": true,
    "writes": false,
    "moves_money": false
@@ -540,7 +532,7 @@
   {
    "name": "soccer-player-props-research",
    "plugin": "soccer-data",
-   "description": "Use when the user asks about soccer player prop prices as information: 'Haaland anytime scorer odds', 'how often does Saka score when he's priced like this', 'Palmer shots on target line', 'who's most likely to score in Arsenal Chelsea according to the market', 'did the price move on Salah', 'is Isak worth looking at for first goalscorer'. Shows prices by sportsbook, the market's no-margin probability, the player's record against similar lines with minutes, and how the price moved. Covers anytime, first and last goalscorer, shots, shots on target, assists and cards where the league holds them, and checks whether the player is in the squad before reading a price. Never says which side to take. Not for match previews (see soccer-match-preview), expected goals stories (see soccer-xg-breakdown) or general odds math (see odds-market-analysis).",
+   "description": "Use when the user asks about soccer player prop prices as information: 'Haaland anytime scorer odds', 'how often does Saka score when he's priced like this', 'Palmer shots on target line', 'who's most likely to score in Arsenal Chelsea according to the market', 'did the price move on Salah', 'is Isak worth looking at for first goalscorer'. Shows prices by sportsbook, the market's no-margin probability, the player's record against similar lines with minutes, and how the price moved. Covers anytime, first and last goalscorer, shots, shots on target, assists and cards where the league holds them, and checks whether the player is in the squad before reading a price. Never says which side to take. Not for match previews (see soccer-match-preview), expected goals stories (see soccer-xg-breakdown) or general odds math (see market-vs-model).",
    "reads_live_data": true,
    "writes": false,
    "moves_money": false
@@ -564,7 +556,7 @@
   {
    "name": "soccer-team-style-profile",
    "plugin": "soccer-data",
-   "description": "Use when the user asks how a soccer club plays, in fan or analyst wording: 'how do Brighton play', 'do they press high', 'do they sit deep', 'who counter-attacks', 'long ball or short passing', 'does this team shoot from distance', 'tactical identity', 'Barca vs Real styles', 'attacking or defensive side'. Use this whenever a club's style, tactics or identity is the subject, even for one club with no opponent. Also use it for bare follow-ups with no name given, and load it instead of answering from memory or going straight to the raw tools. Profiles possession, shot volume and quality, set pieces, discipline and where shots come from, for and against, relative to the league; says plainly that pressing and passing-pattern data are not held. Not for one match's xG story (see soccer-xg-breakdown), match previews (see soccer-match-preview), finishing positions (see soccer-season-simulation) or set pieces alone (see soccer-set-pieces).",
+   "description": "Use when the user asks how a soccer club plays, in fan or analyst wording: 'how do Brighton play', 'do they press high', 'do they sit deep', 'who counter-attacks', 'long ball or short passing', 'is it a possession team', 'how direct are Villa', 'what's their shape', 'tactical identity', 'Barca vs Real styles', 'attacking or defensive side'. Use this whenever a club's style, tactics, formation or identity is the subject, even for one club with no opponent, and load it for bare follow-ups instead of answering from memory or going straight to the raw tools. Profiles possession, shot volume and distance, set pieces, discipline and lineups relative to the league; says plainly that pressing and passing-pattern data are not held. Not for whether results matched chances, xG for or against, or finishing (see soccer-xg-breakdown), match previews (see soccer-match-preview), finishing positions (see soccer-season-simulation) or set pieces alone (see soccer-set-pieces).",
    "reads_live_data": true,
    "writes": false,
    "moves_money": false
@@ -580,7 +572,7 @@
   {
    "name": "backtesting",
    "plugin": "sports-analytics-core",
-   "description": "Use when the user asks whether a sports model or system would have worked in the past, for any sport, in plain wording: 'does my model actually work', 'test it on the last three seasons', 'did it beat the closing line', 'is it still as accurate as it used to be', 'what is the confidence interval on my hit rate', 'how would this have done in 2023', 'run it against past odds', 'is this edge real or luck'. Use this whenever historical performance, sample size or an interval is the question. Load it for short fragments and follow-ups too, instead of answering from memory or going straight to the raw tools. Walk-forward only; refuses in-sample testing; reports sample size, an interval and a per-season breakdown. Not for logging live predictions (see prediction-tracker), today's market gap (see market-vs-model), training (see model-building) or fold design alone (see walk-forward-validation).",
+   "description": "Use when the user asks whether a sports model or system would have worked in the past, for any sport, in plain wording: 'does my model actually work', 'test it on the last three seasons', 'did it beat the closing line', 'is it still as accurate as it used to be', 'what is the confidence interval on my hit rate', 'how would this have done in 2023', 'run it against past odds', 'is this edge real or luck', 'how should I split seasons to test it'. Use this whenever historical performance, fold design, sample size or an interval is the question. Load this skill first, before calling any data tool; it says which tools to call. Walk-forward only; refuses k-fold and in-sample testing; reports sample size, an interval and a per-season breakdown. Not for logging live predictions as games finish (see prediction-tracker), tonight's gap to the market (see market-vs-model) or training (see model-building).",
    "reads_live_data": false,
    "writes": false,
    "moves_money": false
@@ -588,8 +580,8 @@
   {
    "name": "data-pipeline",
    "plugin": "sports-analytics-core",
-   "description": "Use when the user wants to automate a sports model: run predictions every morning, set up a cron job or GitHub Action, store predictions in a database, version models, retrain on a schedule or get alerted when accuracy drifts. Covers pulls through any sport's SportsDataHQ MCP server. Not for one-off lookups (call your sport's tools directly), not for building the model (use model-building), not for historical testing (use backtesting), not for grading logged predictions (use prediction-tracker).",
-   "reads_live_data": false,
+   "description": "Use when the user wants anything sports-related to run on its own or keeps getting numbers that do not line up: 'run my model every morning', 'schedule a script to grab results daily', 'GitHub Action to refresh my ratings', 'automate the whole thing', 'email me when the model gets worse', 'where do I store predictions', 'I joined two tables and lost rows', 'duplicate rows in my data', 'does this date belong to last season'. Load this skill first, before calling any data tool; it says which tools to call. Covers cron jobs and GitHub Actions, storage, model versioning, retraining and drift alerts, plus the data checks other skills point to (ids, season convention per sport, one league, duplicates, sample-size floors). Not for one-off lookups (call your sport's tools directly), building the model (use model-building), historical testing (use backtesting) or grading logged predictions (use prediction-tracker).",
+   "reads_live_data": true,
    "writes": false,
    "moves_money": false
   },
@@ -612,7 +604,7 @@
   {
    "name": "market-vs-model",
    "plugin": "sports-analytics-core",
-   "description": "Use when the user compares their own model's numbers with the betting market, for any sport, in plain wording: 'where do we disagree with the market', 'who does the book like more than my model', 'does my model have an edge on the close', 'rank tonight's games by the gap', 'our price vs fair price', 'is the market higher on them than my numbers', 'how big a gap is real', 'gap between us and closing lines'. Use this whenever a model probability sits next to a market probability. Load it for short fragments and follow-ups too, instead of answering from memory or going straight to the raw tools. Covers the model vs no-margin market gap, closing-line comparison and how large a sample must be before a gap means anything. Odds are information only: no stakes, no picks. Not for odds math (see odds-market-analysis), raw price lookups, historical accuracy (see backtesting) or calibration (see probability-calibration).",
+   "description": "Use when the user puts a model's or their own number next to the betting market, or asks what a price means as a probability, for any sport, in plain wording: 'our number vs the market tonight', 'is the market higher on them than my numbers', 'fair price vs our price', 'do my ratings beat the close', 'are we off the market on favorites', 'what does +250 mean as a chance', 'take the juice out of -300/+250', 'how big a gap is real'. Use this whenever a model probability meets a market probability, or odds need converting or the margin removed. Load this skill first, before calling any data tool; it says which tools to call. Covers odds conversion, margin removal, the model vs no-margin gap and the sample needed before a gap means anything. Odds are information only: no stakes, no picks. Not for today's prices alone (see your sport's odds skill), testing on past seasons (see backtesting) or logging live predictions (see prediction-tracker).",
    "reads_live_data": true,
    "writes": false,
    "moves_money": false
@@ -620,23 +612,15 @@
   {
    "name": "model-building",
    "plugin": "sports-analytics-core",
-   "description": "Use when the user wants to build or choose a model that predicts sports outcomes, for any sport, in plain wording: 'predict who wins', 'which algorithm should I use', 'logistic regression or XGBoost', 'tune my model', 'train a classifier on fights', 'which features matter', 'can I blend two models', 'random forest for the NHL', 'my model is stuck at 55 percent'. Use this whenever a game or match prediction model is being built, picked or improved. Load it for short fragments and follow-ups too, instead of answering from memory or going straight to the raw tools. Always walk-forward; refuses k-fold. Not for building input features (see feature-engineering), checking probabilities (see probability-calibration), fold design alone (see walk-forward-validation), hockey shot models (see nhl-xg-model) or market comparison (see market-vs-model).",
+   "description": "Use when the user wants to build or choose a model that predicts sports outcomes, for any sport, in plain wording: 'predict who wins', 'which algorithm should I use', 'logistic regression or XGBoost', 'tune my model', 'train a classifier on fights', 'which features matter', 'can I blend two models', 'random forest for the NHL', 'my model is stuck at 55 percent'. Use this whenever a game or match prediction model is being built, picked or improved. Load it for short fragments and follow-ups too, instead of answering from memory or going straight to the raw tools. Always walk-forward; refuses k-fold. Not for building input features (see feature-engineering), checking probabilities (see probability-calibration), hockey shot models (see nhl-xg-model) or market comparison (see market-vs-model).",
    "reads_live_data": false,
-   "writes": false,
-   "moves_money": false
-  },
-  {
-   "name": "odds-market-analysis",
-   "plugin": "sports-analytics-core",
-   "description": "Use when the user asks what betting odds mean as numbers, for any sport, in plain wording: 'what does +250 mean as a chance', 'convert 2.30 to a percent', 'how do I take the juice out of this line', 'what is the hold on this market', 'overround on a three-way line', 'no-vig price for -300/+250', 'why are two-way markets less juicy', 'my number vs the closing line', 'how did the spread move'. Use this whenever the question is about odds math, the bookmaker margin, devigging methods or line movement as a concept. Load it for short fragments and follow-ups too, instead of answering from memory. Odds are information about the market, never an instruction to wager. Not for fetching today's prices (see your sport's odds skill), our model against the market (see market-vs-model), calibration (see probability-calibration) or bet sizing, which is never done.",
-   "reads_live_data": true,
    "writes": false,
    "moves_money": false
   },
   {
    "name": "prediction-tracker",
    "plugin": "sports-analytics-core",
-   "description": "Use when the user wants to log model predictions and grade them as games finish, for any sport, in plain wording: 'track my predictions', 'log tonight's probabilities', 'how's the model doing so far', 'is it still any good', 'is accuracy slipping', 'am I beating the close', 'grade last week's picks', 'keep a record of what the model said'. Use this whenever predictions are saved before games and scored after. Load it for short fragments and follow-ups too, instead of answering from memory or going straight to the raw tools. Logs probability, outcome, Brier score, log loss, calibration and closing-line comparison with sample sizes and intervals. Not for placing or sizing wagers (never done), tests on past seasons (see backtesting), fixing calibration (see probability-calibration) or retraining (see model-building).",
+   "description": "Use when the user keeps, or wants to keep, a running record of a model's forecasts and score it as games finish, for any sport, in plain wording: 'save tonight's win chances', 'log my picks' probabilities', 'how has the model done since I started tracking', 'grade yesterday's forecasts', 'Brier on my last 150 predictions', 'is my model getting worse lately', 'running log of my numbers vs the closing price', 'accurate this month'. Use this whenever predictions were (or will be) written down before games and graded after, even for a short window. Load it for short fragments and follow-ups too, instead of answering from memory or going straight to the raw tools. Logs probability, outcome, Brier score, log loss, calibration and closing-line comparison with sample sizes and intervals. Not for placing or sizing wagers (never done), testing on past seasons the model never logged (see backtesting), fixing calibration (see probability-calibration) or retraining (see model-building).",
    "reads_live_data": false,
    "writes": false,
    "moves_money": false
@@ -644,7 +628,7 @@
   {
    "name": "probability-calibration",
    "plugin": "sports-analytics-core",
-   "description": "Use when the user asks about the quality of a model's probabilities, for any sport, in plain wording: 'what's my Brier score', 'log loss of my predictions', 'reliability plot for my model', 'is 63 percent really 63 percent', 'is it overconfident', 'Platt or isotonic', 'are my probabilities off at the extremes', 'did calibration drift', 'fix my probabilities'. Use this whenever a Brier score, log loss, reliability diagram or calibration fix is asked for, even on a one-off set of predictions. Load it for short fragments and follow-ups too, instead of answering from memory or going straight to the raw tools. Verifies and fixes predicted probabilities against results with sample sizes and intervals. Not for logging predictions as they happen and grading them over time (see prediction-tracker), odds math (see odds-market-analysis), training (see model-building) or market comparison (see market-vs-model).",
+   "description": "Use when the user asks about the quality of a model's probabilities, for any sport, in plain wording: 'what's my Brier score', 'log loss of my predictions', 'reliability plot for my model', 'is 63 percent really 63 percent', 'is it overconfident', 'Platt or isotonic', 'are my probabilities off at the extremes', 'did calibration drift', 'fix my probabilities'. Use this whenever a Brier score, log loss, reliability diagram or calibration fix is asked for, even on a one-off set of predictions. Load it for short fragments and follow-ups too, instead of answering from memory or going straight to the raw tools. Verifies and fixes predicted probabilities against results with sample sizes and intervals. Not for logging predictions as they happen and grading them over time (see prediction-tracker), odds math or market comparison (see market-vs-model) or training (see model-building).",
    "reads_live_data": false,
    "writes": false,
    "moves_money": false
@@ -658,25 +642,9 @@
    "moves_money": false
   },
   {
-   "name": "sports-data-preflight",
-   "plugin": "sports-analytics-core",
-   "description": "Use when a sports number looks wrong or the data may not line up, in plain wording: 'why don't these numbers match', 'is this the right season', 'I joined two tables and lost rows', 'duplicate players in my data', 'two players share a name, which one', 'is this the NHL or the minors', 'my totals are off by a few games', 'does this date belong to last season', 'is this enough games to say anything'. Use this whenever ids, season convention, league, joins, duplicates or sample size could be the problem, and before comparing players across seasons or careers, for any sport. Checks ids, season convention, league, duplicates and sample size, and says not enough data when it is. Not for a plain single lookup (call the tool directly), explaining a stat or building a model (see model-building).",
-   "reads_live_data": true,
-   "writes": false,
-   "moves_money": false
-  },
-  {
    "name": "visualization",
    "plugin": "sports-analytics-core",
-   "description": "Use when the user wants a chart, plot, graph, picture or shareable image of an analysis, for example 'plot the calibration', 'make a matchup card', 'chart the model against the market', 'visualize that', 'make this look good for a post'. Renders output from another skill as matplotlib/seaborn code or a terminal chart. Not for pulling or exploring data (call your sport's tools directly), not for the analysis itself (run the relevant skill first, then come back here).",
-   "reads_live_data": false,
-   "writes": false,
-   "moves_money": false
-  },
-  {
-   "name": "walk-forward-validation",
-   "plugin": "sports-analytics-core",
-   "description": "Use when the user asks how to validate or test a sports prediction model, whether k-fold or a random train/test split is okay, why accuracy fell on new data, whether the model is overfit, or whether a result is statistically significant. Gives the time-ordered (walk-forward) method with per-season results, baselines and intervals, and redirects k-fold on time-ordered data. Not for historical strategy simulations (use backtesting), not for building the model (use model-building), not for calibrating probabilities (use probability-calibration).",
+   "description": "Use when the user wants a chart, plot, graph, map or shareable image of any sports numbers, for any sport, in plain wording: 'chart this', 'make this look good for a post', 'bar chart of the leaders', 'graph Elo over time', 'shot map picture', 'heatmap of where he shoots', 'draw the win probability curve', 'image I can share', 'terminal chart'. Use this whenever the answer should be a picture rather than a table, including right after another skill's analysis. Load this skill first, before calling any data tool; it says which tools to call. Produces a clean chart card: one headline that states the finding, one accent colour, direct labels instead of a legend, and a source line with sample size, as runnable matplotlib code or a terminal chart. Not for analysis with no picture wanted (run the relevant skill or call the tools directly).",
    "reads_live_data": false,
    "writes": false,
    "moves_money": false

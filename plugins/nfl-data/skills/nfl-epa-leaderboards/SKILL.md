@@ -11,7 +11,7 @@ metadata:
 EPA per play is the standard efficiency measure for football. This skill ranks players or teams on it, with the filters and the minimum sample stated so the list can be reproduced.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the EndzoneAPI MCP server (`https://mcp.endzoneapi.com/mcp`). Call them; never fill in a number from memory.
 - `season` is the year the regular season starts (2025 = the 2025-26 season). Team codes are standard abbreviations (LA, WAS, LV, LAC, JAX); `list_teams` (1 cr) if unsure.
 - Player rankings use `get_player_leaders(stat, ...)` with stats such as `passing_epa`, `rushing_epa` and `receiving_epa`. These are weekly stat columns: counting stats are summed and rate stats averaged, so check what the column is before calling it per play.

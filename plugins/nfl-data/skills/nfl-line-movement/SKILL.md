@@ -11,7 +11,7 @@ metadata:
 How an NFL game's spread, total and moneyline changed over the week, by sportsbook, and what the alternate-line ladders look like. Information about the market only. The NFL only; college games are not available through these tools, so say so if asked.
 
 ## Before you start
-- For anything across games, seasons or books, apply the sports-data-preflight checks first (ids from lookups, the season convention, one league, enough data).
+- For anything across games, seasons or books, apply the data checks in data-pipeline first (ids from lookups, the season convention, one league, enough data).
 - Tools come from the EndzoneAPI MCP server. Lines move all week; always call, never recall.
 - `season` is the year the regular season starts (2025 = 2025-26). Game ids look like `2025_12_BUF_KC` (season, week, away, home); get them from `get_schedule` or `get_games`.
 - Snapshots are hourly captures where a line changed, plus the latest; `all_snapshots: true` returns every capture. Per-book snapshots begin with recent seasons; earlier seasons hold the consensus closing line only, so say what coverage a past game has.

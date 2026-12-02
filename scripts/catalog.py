@@ -6,6 +6,6 @@ rows = []
 for f in sorted(ROOT.glob("plugins/*/skills/*/SKILL.md")):
     plugin, name = f.parts[-4], f.parent.name
     d = re.search(r'^description:\s*"?(.*?)"?\s*$', f.read_text().split("---")[1], re.M).group(1)
-    rows.append({"name": name, "plugin": plugin, "description": d, "reads_live_data": plugin != "sports-analytics-core" or name in ("sports-data-preflight", "market-vs-model", "odds-market-analysis"), "writes": False, "moves_money": False})
+    rows.append({"name": name, "plugin": plugin, "description": d, "reads_live_data": plugin != "sports-analytics-core" or name in ("data-pipeline", "market-vs-model"), "writes": False, "moves_money": False})
 (ROOT / "catalog.json").write_text(json.dumps({"generated_from": "plugins/*/skills/*/SKILL.md", "skills": rows}, indent=1))
 print(len(rows), "skills in catalog.json")

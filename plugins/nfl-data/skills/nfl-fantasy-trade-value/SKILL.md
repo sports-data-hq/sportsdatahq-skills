@@ -11,7 +11,7 @@ metadata:
 A trade is fair when the points you add to your lineup exceed the points you lose. That depends on the rest of the schedule, the byes and the replacement player you would start instead. This skill prices both sides in rest-of-season points above replacement and says who gains.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the EndzoneAPI MCP server. `season` is the year the season starts; `week` is the NFL week. Player ids are GSIS ids from `search_players`; snap counts use the PFR id that `search_players` also returns.
 - Ask for league scoring, starters, and the user's roster at the positions involved (names are enough). Without them, price the players alone and say the roster fit is unknown.
 - Dynasty picks, contract years and rookie value are not in the data; say a dynasty trade cannot be fully priced.
