@@ -2,6 +2,10 @@
 
 What changed in the SportsDataHQ skills, newest first. Every sport's own repo carries the same skills, synced from here.
 
+## 2.3.1 (2026-12-01)
+
+40 skills now tell the agent to load them before calling any data tool, so questions reach the skill instead of going straight to the raw tools. `nhl-daily-slate` treats "the board" and "the full card" as hockey, and `ufc-fight-preview` loads on "who wins this fight" with no name given, then asks which bout.
+
 ## 2.3.0 (2026-12-01)
 
 Fewer, sharper skills: 89 down to 85, so overlapping skills stop competing for the same questions.
