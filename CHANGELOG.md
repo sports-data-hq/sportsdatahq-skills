@@ -2,6 +2,10 @@
 
 What changed in the SportsDataHQ skills, newest first. Every sport's own repo carries the same skills, synced from here.
 
+## 2.4.2 (2026-12-03)
+
+`nba-season-odds` now shows a live example from the Dec 3 season projections (San Antonio) in place of the example from the tool docs.
+
 ## 2.4.1 (2026-12-03)
 
 Every skill now ends its credits rules with one free-key line, and every link from a skill to a SportsDataHQ site carries `utm_source=skills`, the plugin and the skill name, so signups can be traced to the skill that sent them. `scripts/add_utm.py` adds both; `scripts/validate.py` fails on an untagged link. The README opens with the install command.
