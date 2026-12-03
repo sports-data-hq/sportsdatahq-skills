@@ -6,6 +6,10 @@
 
 Soccer · Basketball · Football · Baseball · Hockey · Tennis · Golf · UFC · Cricket
 
+```
+npx skills add sports-data-hq/sportsdatahq-skills
+```
+
 [Install](#install) · [Skills](#skills) · [How it works](#how-it-works) · [Rules](#rules-every-skill-follows) · [Other tools](#codex-cursor-gemini)
 
 </div>

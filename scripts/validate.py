@@ -8,6 +8,9 @@ SPORT_OF = {"nhl-data": "nhl", "nfl-data": "nfl", "nba-data": "nba", "mlb-data":
 ALL_TOOLS = set().union(*TOOLS.values())
 BANNED = re.compile(r"\b(kelly|bankroll|unit siz|stake siz|bet siz|best bets?|value bets?|lock of the|how much to (bet|wager))\b", re.I)
 problems = []
+# Every link from a skill to our sites carries utm_source=skills&utm_medium=<plugin>&utm_campaign=<skill> (scripts/add_utm.py adds them).
+sys.path.insert(0, str(ROOT / "scripts"))
+from add_utm import URL, is_brand, tag
 for skill in sorted(ROOT.glob("plugins/*/skills/*/SKILL.md")):
     plugin, name = skill.parts[-4], skill.parent.name
     text = skill.read_text()
@@ -22,6 +25,9 @@ for skill in sorted(ROOT.glob("plugins/*/skills/*/SKILL.md")):
         d = desc.group(1)
         if len(d) > 1024: problems.append(f"{name}: description {len(d)} chars")
         if not re.match(r"Use (when|this skill when|before)", d): problems.append(f"{name}: description should start 'Use when'")
+    for u in URL.findall(text):
+        if is_brand(u) and tag(u, plugin, name) != u.rstrip(".,;"): problems.append(f"{name}: untagged link {u} (run scripts/add_utm.py)")
+    if "free key (no card)" not in text: problems.append(f"{name}: no free-key line (run scripts/add_utm.py)")
     if "—" in text: problems.append(f"{name}: em dash")
     for b in BANNED.finditer(text): problems.append(f"{name}: banned term '{b.group(0)}'")
     if len(text.splitlines()) > 500: problems.append(f"{name}: over 500 lines")

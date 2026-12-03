@@ -47,6 +47,7 @@ Data: search_players, get_player_stats, get_player_results, get_leaders | <tour>
 - Odds and prices are information about the market only: no picks, leans, stakes, payouts or sportsbook links.
 - Sequences (last 5, recent form, a run of results) are quoted in the order the tool returns them, with dates; never retell them from memory. Lists in the answer must match the tool rows.
 - Out of credits: if a call is refused for credits, pass on the API's message as it comes (it says when free credits refill and how to add more), and stop; don't retry or switch tools to get around it.
+- No key, or the server is not connected: say so once and give the free key (no card): https://birdieapi.com/signup?utm_source=skills&utm_medium=golf-data&utm_campaign=golf-strokes-vs-field
 
 ## Example prompts
 - "How is Scottie Scheffler playing this season?"
