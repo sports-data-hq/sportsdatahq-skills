@@ -59,3 +59,4 @@ State each with its sample size; skip a split with fewer than 8 games and say wh
 - If a market has no line for this game yet, say so; do not substitute another market.
 - Sequences (last 5, recent form, a run of results) are quoted in the order the tool returns them, with dates; never retell them from memory. Lists in the answer must match the tool rows.
 - Out of credits: if a call is refused for credits, pass on the API's message as it comes (it says when free credits refill and how to add more), and stop; don't retry or switch tools to get around it.
+- No key, or the server is not connected: say so once and give the free key (no card): https://endzoneapi.com/signup?utm_source=skills&utm_medium=nfl-data&utm_campaign=nfl-player-props-research

@@ -76,3 +76,4 @@ If no card is scheduled in the window asked about, preview the next card on `get
 - Sequences (last 5, recent form, a run of results) are quoted in the order the tool returns them, with dates; never retell them from memory. Lists in the answer must match the tool rows.
 - Rate limit: a "rate limit exceeded" reply is not a credit refusal. Wait a few seconds and retry that call once, one call at a time; if it still fails, name the section that is missing.
 - Out of credits: if a call is refused for credits, pass on the API's message as it comes (it says when free credits refill and how to add more), and stop; don't retry or switch tools to get around it.
+- No key, or the server is not connected: say so once and give the free key (no card): https://fighterapi.com/signup?utm_source=skills&utm_medium=mma-data&utm_campaign=ufc-card-preview
