@@ -71,7 +71,7 @@ Just one skill: `npx skills add sports-data-hq/sportsdatahq-skills --skill nfl-g
 | Sport | Skills |
 |---|---|
 | Soccer | `soccer-match-preview`, `soccer-xg-breakdown`, `soccer-season-simulation`, `soccer-team-style-profile`, `soccer-set-pieces` |
-| Basketball | `nba-game-preview`, `nba-player-props-research`, `nba-minutes-usage-redistribution`, `nba-shot-quality`, `nba-pace-efficiency-matchup` |
+| Basketball | `nba-game-preview`, `nba-player-props-research`, `nba-minutes-usage-redistribution`, `nba-shot-quality`, `nba-pace-efficiency-matchup`, `nba-season-odds`, `ncaam-bracket-research` |
 | Football | `nfl-game-preview`, `nfl-player-props-research`, `nfl-weekly-usage-report`, `nfl-fourth-down-review`, `nfl-epa-leaderboards`, `nfl-qb-efficiency`, `nfl-injury-impact` |
 | Baseball | `mlb-game-preview`, `mlb-regression-candidates`, `mlb-pitcher-skill-change`, `mlb-streaming-planner`, `mlb-batter-spray-profile`, `mlb-win-prob-swings` |
 | Hockey | `nhl-game-preview`, `nhl-player-props-research`, `nhl-daily-slate`, `nhl-advanced-stats`, `nhl-xg-model`, `nhl-war-gar`, `nhl-player-scouting`, `nhl-playoff-simulation`, `nhl-totals-model`, `nhl-odds-explorer`, `nhl-puckapi-tools`, `nhl-goalie-gsax-report`, `nhl-xg-report` |
