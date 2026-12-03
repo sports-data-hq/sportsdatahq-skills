@@ -2,6 +2,13 @@
 
 What changed in the SportsDataHQ skills, newest first. Every sport's own repo carries the same skills, synced from here.
 
+## 2.4.0 (2026-12-03)
+
+Season odds for the NBA and a projected tournament field for college basketball, 86 skills in all.
+
+- `nba-season-odds` (new): each NBA team's chance of every conference seed, a top-6 seed, the play-in, the playoffs, each playoff round and the title, with expected wins and draft lottery odds (first pick, top 4, average pick), from DunkAPI's new `get_season_projections` (5 credits), our simulation of the rest of the season run daily. Title odds are reported as a rough ranking, traded picks are not counted, and there are no futures prices to compare with.
+- `ncaam-bracket-research` reads DunkAPI's new `get_projected_field` (5 credits) before selection day: each men's or women's team's chance of making the field by automatic bid or at large, and of each seed line, refreshed daily from December 1. After the bracket is out it keeps building team profiles from ratings and efficiency. It still makes no picks.
+
 ## 2.3.3 (2026-12-02)
 
 `tennis-head-to-head` takes every meeting and "won N of the last M" from the head-to-head list it fetched, never from memory. `ufc-card-preview` keeps to its default budget (two fighter profiles, at most one line-movement call) unless asked to go deeper.
