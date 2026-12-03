@@ -2,6 +2,8 @@
 
 # SportsDataHQ skills
 
+Independent: SportsDataHQ and its sport brands (PuckAPI, DunkAPI, EndzoneAPI, FastballAPI, StrikerAPI, AcesAPI, BirdieAPI, FighterAPI, YorkerAPI) are not affiliated with or endorsed by the NHL, NBA, NFL, MLB, the NCAA or any other league, team or governing body. League and team names describe the data only.
+
 **Claude skills for nine sports.** Game previews, player and team research, and each sport's standard metrics, with every number pulled live from the SportsDataHQ APIs.
 
 Soccer · Basketball · Football · Baseball · Hockey · Tennis · Golf · UFC · Cricket
