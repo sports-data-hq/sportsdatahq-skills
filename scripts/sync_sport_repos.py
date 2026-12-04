@@ -18,14 +18,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CORE = "sports-analytics-core"
-SPORT_DIR = {"hockey-data": "nhl", "football-data": "nfl", "basketball-data": "nba", "baseball-data": "mlb", "soccer-data": "soccer",
+SPORT_DIR = {"hockey-data": "nhl", "american-football-data": "nfl", "basketball-data": "nba", "baseball-data": "mlb", "soccer-data": "soccer",
              "tennis-data": "tennis", "golf-data": "golf", "mma-data": "mma", "cricket-data": "cricket"}
 
 # plugin -> (repo, marketplace name, brand, domain, sport words, repo description lead, topics)
 SPORTS = {
     "hockey-data": ("PuckAPI/mcp", "puckapi", "PuckAPI", "puckapi.com", "hockey",
                  "PuckAPI: NHL and minor-league hockey data for AI agents", ["nhl", "hockey", "expected-goals"]),
-    "football-data": ("sports-data-hq/endzoneapi-mcp", "endzoneapi", "EndzoneAPI", "endzoneapi.com", "football",
+    "american-football-data": ("sports-data-hq/endzoneapi-mcp", "endzoneapi", "EndzoneAPI", "endzoneapi.com", "football",
                  "EndzoneAPI: NFL and college football data for AI agents", ["nfl", "football", "epa"]),
     "basketball-data": ("sports-data-hq/dunkapi-mcp", "dunkapi", "DunkAPI", "dunkapi.com", "basketball",
                  "DunkAPI: NBA, WNBA and college basketball data for AI agents", ["nba", "basketball", "shot-chart"]),

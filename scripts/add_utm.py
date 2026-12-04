@@ -7,7 +7,7 @@ from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SIGNUP = {
-    "hockey-data": "puckapi.com", "football-data": "endzoneapi.com", "basketball-data": "dunkapi.com", "baseball-data": "fastballapi.com",
+    "hockey-data": "puckapi.com", "american-football-data": "endzoneapi.com", "basketball-data": "dunkapi.com", "baseball-data": "fastballapi.com",
     "soccer-data": "strikerapi.com", "tennis-data": "acesapi.com", "golf-data": "birdieapi.com", "mma-data": "fighterapi.com",
     "cricket-data": "yorkerapi.com", "sports-analytics-core": "app.sportsdatahq.com",
 }

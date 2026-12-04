@@ -22,7 +22,7 @@ Football analysis skills on EndzoneAPI: game previews, player and team research,
 
 ## Data it sends
 
-The skills call the EndzoneAPI MCP server at `mcp.endzoneapi.com`. Each call sends the tool name and its inputs (teams, players, dates, seasons) with your EndzoneAPI API key, and returns data. Nothing from your files or conversation is sent beyond what a tool call needs. Calls use credits on your EndzoneAPI account; a free key at https://endzoneapi.com/signup?utm_source=github&utm_medium=plugin-readme&utm_campaign=football-data includes monthly credits.
+The skills call the EndzoneAPI MCP server at `mcp.endzoneapi.com`. Each call sends the tool name and its inputs (teams, players, dates, seasons) with your EndzoneAPI API key, and returns data. Nothing from your files or conversation is sent beyond what a tool call needs. Calls use credits on your EndzoneAPI account; a free key at https://endzoneapi.com/signup?utm_source=github&utm_medium=plugin-readme&utm_campaign=american-football-data includes monthly credits.
 
 Privacy policy: https://endzoneapi.com/privacy
 
@@ -30,7 +30,7 @@ Privacy policy: https://endzoneapi.com/privacy
 
 ```
 /plugin marketplace add sports-data-hq/sportsdatahq-skills
-/plugin install football-data@sportsdatahq
+/plugin install american-football-data@sportsdatahq
 ```
 
 More: https://endzoneapi.com/skills. Licence: MIT (see LICENSE).

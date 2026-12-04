@@ -4,7 +4,7 @@ What changed in the SportsDataHQ skills, newest first. Every sport's own repo ca
 
 ## 2.5.0 (2026-12-03)
 
-Four plugins are renamed after their sport instead of a league: `nhl-data` is now `hockey-data`, `nfl-data` is now `football-data`, `nba-data` is now `basketball-data` and `mlb-data` is now `baseball-data`. The skills inside are unchanged. If you installed an old name, uninstall it and install the new one (see the README).
+Four plugins are renamed after their sport instead of a league: `nhl-data` is now `hockey-data`, `nfl-data` is now `american-football-data`, `nba-data` is now `basketball-data` and `mlb-data` is now `baseball-data`. The skills inside are unchanged. If you installed an old name, uninstall it and install the new one (see the README).
 
 ## 2.4.1 (2026-12-03)
 

@@ -1,5 +1,5 @@
 {
-  "name": "football-data",
+  "name": "american-football-data",
   "displayName": "EndzoneAPI: football skills",
   "version": "2.5.0",
   "description": "Football analysis skills on EndzoneAPI: game previews, player and team research, and the community's standard metrics, with every number pulled live from the EndzoneAPI MCP server.",

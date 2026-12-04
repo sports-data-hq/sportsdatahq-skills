@@ -15,8 +15,8 @@
       "description": "Hockey analysis skills on PuckAPI: game previews, player and team research, and the community's standard metrics, with every number pulled live from the PuckAPI MCP server."
     },
     {
-      "name": "football-data",
-      "source": "./plugins/football-data",
+      "name": "american-football-data",
+      "source": "./plugins/american-football-data",
       "description": "Football analysis skills on EndzoneAPI: game previews, player and team research, and the community's standard metrics, with every number pulled live from the EndzoneAPI MCP server."
     },
     {

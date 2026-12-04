@@ -29,10 +29,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "football-data",
+      "name": "american-football-data",
       "source": {
         "source": "local",
-        "path": "./plugins/football-data"
+        "path": "./plugins/american-football-data"
       },
       "policy": {
         "installation": "AVAILABLE",
