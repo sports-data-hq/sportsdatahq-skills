@@ -45,13 +45,13 @@ Data: get_season_projections, get_standings, get_ratings | season <yyyy>, model 
 ```
 For a race (the play-in, the lottery, a conference), use one row per team: record, expected wins, the chance being asked about, and games left, ordered by that chance.
 
-## Worked example (example from the tool docs, Dec 3, 2026)
-`get_season_projections(team: "BOS")`, as of 2026-12-03, 20,000 runs, season 2027:
-- Boston is 13-8 with 61 games left; expected wins 54.
-- Playoffs 97.9%: top 6 94.4%, play-in 5.5%. Most likely seeds: 1 (31.3%), 2 (21.7%), 3 (15.6%).
-- Conference finals 39.4%, Finals 22.2%, title 10.9%: the model ranks Boston among the contenders, a rough figure.
-- Lottery 2.2%; first pick and top 4 both "under 1%"; average pick 11.8 in the runs where it misses.
-Wording: "Our simulation has Boston in the playoffs about 98% of the time, most often as the 1 or 2 seed, with about an 11% title chance as a rough ranking. Injuries and trades are not in it."
+## Worked example (live data, Dec 3 2026)
+`get_season_projections(team: "SA")`, as of 2026-12-03, 20,000 runs, season 2027:
+- San Antonio is 18-5 with 59 games left; expected wins 59.7.
+- Playoffs 99%: top 6 98.6%, play-in 1.4%. Most likely seeds: 1 (45%), 2 (24.2%), 3 (14.3%).
+- Conference finals 46.4%, Finals 27.2%, title 17.4%: the model ranks San Antonio among the leading contenders, a rough figure.
+- Lottery shows as 0 (under 0.5%), so there is no pick distribution.
+Wording: "Our simulation has San Antonio in the playoffs about 99% of the time, most often as the 1 seed (about 45%), with about a 17% title chance as a rough ranking. Injuries and trades are not in it."
 
 ## Not enough data
 - The tool says projections are not available yet (the daily run has not happened): say so; do not build odds from standings yourself unless the user asks for a simulation (then use model-building).
