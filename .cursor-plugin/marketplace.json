@@ -10,23 +10,23 @@
       "description": "Sport-agnostic skills: model building, feature engineering, backtesting, walk-forward validation, calibration, Elo, visualization, data pipelines, and comparing a model with the market as information."
     },
     {
-      "name": "nhl-data",
-      "source": "./plugins/nhl-data",
+      "name": "hockey-data",
+      "source": "./plugins/hockey-data",
       "description": "Hockey analysis skills on PuckAPI: game previews, player and team research, and the community's standard metrics, with every number pulled live from the PuckAPI MCP server."
     },
     {
-      "name": "nfl-data",
-      "source": "./plugins/nfl-data",
+      "name": "american-football-data",
+      "source": "./plugins/american-football-data",
       "description": "Football analysis skills on EndzoneAPI: game previews, player and team research, and the community's standard metrics, with every number pulled live from the EndzoneAPI MCP server."
     },
     {
-      "name": "nba-data",
-      "source": "./plugins/nba-data",
+      "name": "basketball-data",
+      "source": "./plugins/basketball-data",
       "description": "Basketball analysis skills on DunkAPI: game previews, player and team research, and the community's standard metrics, with every number pulled live from the DunkAPI MCP server."
     },
     {
-      "name": "mlb-data",
-      "source": "./plugins/mlb-data",
+      "name": "baseball-data",
+      "source": "./plugins/baseball-data",
       "description": "Baseball analysis skills on FastballAPI: game previews, player and team research, and the community's standard metrics, with every number pulled live from the FastballAPI MCP server."
     },
     {

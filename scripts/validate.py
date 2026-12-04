@@ -4,7 +4,7 @@ tool it names exists on its sport's API (scripts/tools.json, refreshed from the 
 import json, re, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 TOOLS = json.loads((ROOT / "scripts/tools.json").read_text())
-SPORT_OF = {"nhl-data": "nhl", "nfl-data": "nfl", "nba-data": "nba", "mlb-data": "mlb", "soccer-data": "soccer", "tennis-data": "tennis", "golf-data": "golf", "mma-data": "mma", "cricket-data": "cricket"}
+SPORT_OF = {"hockey-data": "nhl", "american-football-data": "nfl", "basketball-data": "nba", "baseball-data": "mlb", "soccer-data": "soccer", "tennis-data": "tennis", "golf-data": "golf", "mma-data": "mma", "cricket-data": "cricket"}
 ALL_TOOLS = set().union(*TOOLS.values())
 BANNED = re.compile(r"\b(kelly|bankroll|unit siz|stake siz|bet siz|best bets?|value bets?|lock of the|how much to (bet|wager))\b", re.I)
 problems = []

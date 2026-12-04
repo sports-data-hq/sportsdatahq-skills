@@ -43,24 +43,31 @@ Or in Claude Code, add the marketplace once, then install the sports you want:
 
 ```
 /plugin marketplace add sports-data-hq/sportsdatahq-skills
-/plugin install nfl-data@sportsdatahq
+/plugin install american-football-data@sportsdatahq
 /plugin install sports-analytics-core@sportsdatahq
+```
+
+**Renamed Dec 2026:** `nhl-data` is now `hockey-data`, `nfl-data` is now `american-football-data`, `nba-data` is now `basketball-data` and `mlb-data` is now `baseball-data`. If you installed an old name, swap it for the new one, for example:
+
+```
+/plugin uninstall nhl-data@sportsdatahq
+/plugin install hockey-data@sportsdatahq
 ```
 
 | Plugin | Sport | Data API (MCP server) |
 |---|---|---|
 | `soccer-data` | Soccer (17 leagues and cups) | StrikerAPI |
-| `nba-data` | Basketball (NBA, WNBA, college, NBL) | DunkAPI |
-| `nfl-data` | Football (NFL, college, FCS) | EndzoneAPI |
-| `mlb-data` | Baseball (MLB, college) | FastballAPI |
-| `nhl-data` | Hockey (NHL, PWHL, junior and minor leagues) | PuckAPI |
+| `basketball-data` | Basketball (NBA, WNBA, college, NBL) | DunkAPI |
+| `american-football-data` | Football (NFL, college, FCS) | EndzoneAPI |
+| `baseball-data` | Baseball (MLB, college) | FastballAPI |
+| `hockey-data` | Hockey (NHL, PWHL, junior and minor leagues) | PuckAPI |
 | `tennis-data` | Tennis (ATP, WTA) | AcesAPI |
 | `golf-data` | Golf (PGA Tour, LPGA, LIV, DP World, Korn Ferry) | BirdieAPI |
 | `mma-data` | UFC, PFL, Bellator | FighterAPI |
 | `cricket-data` | Cricket (Tests, ODIs, T20s, IPL, BBL and more) | YorkerAPI |
 | `sports-analytics-core` | Any sport: modeling, backtesting, calibration, Elo, charts | (uses the sport's server) |
 
-**Keys (free, no card):** each sport plugin connects that sport's API and signs you in on the first call, with 500 free credits a month; nothing to set up first. Prices from $19 a month: [sportsdatahq.com/pricing](https://sportsdatahq.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=core). Or create the account first: [PuckAPI](https://puckapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=nhl-data), [EndzoneAPI](https://endzoneapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=nfl-data), [DunkAPI](https://dunkapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=nba-data), [FastballAPI](https://fastballapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=mlb-data), [StrikerAPI](https://strikerapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=soccer-data), [AcesAPI](https://acesapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=tennis-data), [BirdieAPI](https://birdieapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=golf-data), [FighterAPI](https://fighterapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=mma-data), [YorkerAPI](https://yorkerapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=cricket-data).
+**Keys (free, no card):** each sport plugin connects that sport's API and signs you in on the first call, with 500 free credits a month; nothing to set up first. Prices from $19 a month: [sportsdatahq.com/pricing](https://sportsdatahq.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=core). Or create the account first: [PuckAPI](https://puckapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=hockey-data), [EndzoneAPI](https://endzoneapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=american-football-data), [DunkAPI](https://dunkapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=basketball-data), [FastballAPI](https://fastballapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=baseball-data), [StrikerAPI](https://strikerapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=soccer-data), [AcesAPI](https://acesapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=tennis-data), [BirdieAPI](https://birdieapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=golf-data), [FighterAPI](https://fighterapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=mma-data), [YorkerAPI](https://yorkerapi.com/signup?utm_source=github&utm_medium=skills&utm_campaign=cricket-data).
 
 **Working across sports?** Use [one SportsDataHQ key for all nine](https://app.sportsdatahq.com/signup?utm_source=github&utm_medium=skills&utm_campaign=core), with 1,000 free credits a month: point each sport at `https://mcp.sportsdatahq.com/mcp/<sport>` (nhl, nfl, nba, mlb, soccer, tennis, golf, mma, cricket). Those servers have the same tools the skills call.
 

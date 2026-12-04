@@ -17,10 +17,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "nhl-data",
+      "name": "hockey-data",
       "source": {
         "source": "local",
-        "path": "./plugins/nhl-data"
+        "path": "./plugins/hockey-data"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -29,10 +29,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "nfl-data",
+      "name": "american-football-data",
       "source": {
         "source": "local",
-        "path": "./plugins/nfl-data"
+        "path": "./plugins/american-football-data"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -41,10 +41,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "nba-data",
+      "name": "basketball-data",
       "source": {
         "source": "local",
-        "path": "./plugins/nba-data"
+        "path": "./plugins/basketball-data"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -53,10 +53,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "mlb-data",
+      "name": "baseball-data",
       "source": {
         "source": "local",
-        "path": "./plugins/mlb-data"
+        "path": "./plugins/baseball-data"
       },
       "policy": {
         "installation": "AVAILABLE",

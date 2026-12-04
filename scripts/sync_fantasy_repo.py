@@ -19,8 +19,8 @@ ROOT = Path(__file__).resolve().parent.parent
 REPO = "sports-data-hq/fantasy-sports-skills"
 PLUGIN = "fantasy-sports"
 MARKET = "sportsdatahq-fantasy"
-SPORTS = {"nfl-data": ("nfl", "NFL"), "nba-data": ("nba", "NBA"), "mlb-data": ("mlb", "MLB"),
-          "nhl-data": ("nhl", "NHL"), "soccer-data": ("soccer", "Fantasy Premier League")}
+SPORTS = {"american-football-data": ("nfl", "NFL"), "basketball-data": ("nba", "NBA"), "baseball-data": ("mlb", "MLB"),
+          "hockey-data": ("nhl", "NHL"), "soccer-data": ("soccer", "Fantasy Premier League")}
 IS_FANTASY = re.compile(r"(fantasy|dfs|fpl)")
 SUMMARIES = json.loads((ROOT / "scripts" / "summaries.json").read_text())
 VERSION = json.loads((ROOT / ".claude-plugin" / "marketplace.json").read_text())["metadata"]["version"]

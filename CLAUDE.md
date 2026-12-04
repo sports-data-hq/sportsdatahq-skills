@@ -44,7 +44,7 @@ New skills: name them `<league>-<task>`, use only tools that exist on that sport
 ## Key Facts
 
 - Ten plugins: `sports-analytics-core` plus one per sport, each wired to its API's MCP server (mcp.<brand>.com/mcp)
-- Hockey facts below apply to `nhl-data`
+- Hockey facts below apply to `hockey-data`
 - Data starts from the 2010-11 season. 16 completed seasons plus the one in progress. Do not claim 2008-09; it is not there
 - 32 active NHL teams (includes Utah Hockey Club, not Arizona Coyotes)
 - Odds are information only. Skills show prices, implied and fair probability, line movement
