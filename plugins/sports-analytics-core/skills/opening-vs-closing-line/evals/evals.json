@@ -1,0 +1,55 @@
+{
+  "skill": "opening-vs-closing-line",
+  "tasks": [
+    {
+      "prompt": "Where did every NFL spread open and close in Week 13, and how often did the line move toward the result?",
+      "expect": [
+        "calls get_line_vs_close with market spread and a date range",
+        "reports moved toward result as a count of graded games",
+        "no pick or wagering advice"
+      ]
+    },
+    {
+      "prompt": "Opening vs closing total for the Celtics game last night at DraftKings",
+      "expect": [
+        "calls get_line_vs_close with game_id, market total and bookmaker",
+        "open and close line with capture times",
+        "result against the closing total"
+      ]
+    },
+    {
+      "prompt": "How much did NHL moneylines move this month?",
+      "expect": [
+        "uses fair probability change for the moneyline",
+        "pages with next_offset when more games follow",
+        "states the sample size"
+      ]
+    }
+  ],
+  "triggers": {
+    "should": [
+      "opening vs closing spread for every game this week",
+      "how much did NBA totals move from open to close in November",
+      "how often does the line move toward the final result",
+      "closing line vs final score for the Bills this season",
+      "average open to close move on NHL puck lines",
+      "did the Lakers spread move between open and close",
+      "which games had the biggest line moves last weekend",
+      "college basketball totals open and close yesterday",
+      "how did WNBA spreads settle against the close",
+      "open, close and result for every Sunday game"
+    ],
+    "should_not": [
+      "what was the spread six hours before tip-off",
+      "show every capture of tonight's Knicks line",
+      "should I take the over",
+      "is my model better than the market",
+      "who won the Rams game",
+      "player prop line history for Jokic",
+      "convert -150 to a probability",
+      "build an Elo model",
+      "Premier League odds tonight",
+      "plot line movement for one game"
+    ]
+  }
+}

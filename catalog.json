@@ -626,6 +626,14 @@
    "moves_money": false
   },
   {
+   "name": "opening-vs-closing-line",
+   "plugin": "sports-analytics-core",
+   "description": "Use when the user asks where a game's line opened versus where it closed, or how lines moved and settled across many games, for the NFL, NBA, WNBA, college basketball or NHL: 'opening vs closing spread for every Week 13 game', 'how much did NBA totals move this month', 'how often does the line move toward the result', 'closing line vs final score for the Bills season', 'did the puck line move before the game', 'average open to close move'. Calls get_line_vs_close for one game or a date range and reports open, close, the move in points and fair probability, and the result against the close. Market data only: no picks, stakes or payouts. Not for one book's line at a chosen time (get_line_at_time in your sport's line-movement skill), every capture of one game (your sport's line-movement skill) or comparing a model to the market (see market-vs-model).",
+   "reads_live_data": false,
+   "writes": false,
+   "moves_money": false
+  },
+  {
    "name": "prediction-tracker",
    "plugin": "sports-analytics-core",
    "description": "Use when the user keeps, or wants to keep, a running record of a model's forecasts and score it as games finish, for any sport, in plain wording: 'save tonight's win chances', 'log my picks' probabilities', 'how has the model done since I started tracking', 'grade yesterday's forecasts', 'Brier on my last 150 predictions', 'is my model getting worse lately', 'running log of my numbers vs the closing price', 'accurate this month'. Use this whenever predictions were (or will be) written down before games and graded after, even for a short window. Load it for short fragments and follow-ups too, instead of answering from memory or going straight to the raw tools. Logs probability, outcome, Brier score, log loss, calibration and closing-line comparison with sample sizes and intervals. Not for placing or sizing wagers (never done), testing on past seasons the model never logged (see backtesting), fixing calibration (see probability-calibration) or retraining (see model-building).",
