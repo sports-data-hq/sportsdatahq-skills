@@ -79,7 +79,7 @@ Just one skill: `npx skills add sports-data-hq/sportsdatahq-skills --skill nfl-g
 
 ## Skills
 
-**Shared:** `market-vs-model` (odds as probabilities, and the market's no-margin probability beside a model's, as information), `prediction-tracker`, `model-building`, `feature-engineering`, `backtesting` (walk-forward folds included), `probability-calibration`, `elo-engineering`, `visualization`, `data-pipeline` (also the data checks: ids, season conventions, duplicates, enough data).
+**Shared:** `market-vs-model` (odds as probabilities, and the market's no-margin probability beside a model's, as information), `opening-vs-closing-line` (where lines opened and closed and how games settled against the close, one game or a date range, NFL, NBA and NHL), `prediction-tracker`, `model-building`, `feature-engineering`, `backtesting` (walk-forward folds included), `probability-calibration`, `elo-engineering`, `visualization`, `data-pipeline` (also the data checks: ids, season conventions, duplicates, enough data).
 
 | Sport | Skills |
 |---|---|

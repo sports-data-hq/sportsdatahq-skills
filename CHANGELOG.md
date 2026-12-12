@@ -2,6 +2,10 @@
 
 What changed in the SportsDataHQ skills, newest first. Every sport's own repo carries the same skills, synced from here.
 
+## Unreleased
+
+New shared skill `opening-vs-closing-line`: where each game's moneyline, spread or total opened and closed, the move in points and fair probability, and the result against the closing line, for one game or every game in a date range (NFL, NBA, WNBA, college basketball, NHL). It uses the new `get_line_vs_close` tool.
+
 ## 2.5.0 (2026-12-03)
 
 Four plugins are renamed after their sport instead of a league: `nhl-data` is now `hockey-data`, `nfl-data` is now `american-football-data`, `nba-data` is now `basketball-data` and `mlb-data` is now `baseball-data`. The skills inside are unchanged. If you installed an old name, uninstall it and install the new one (see the README).
