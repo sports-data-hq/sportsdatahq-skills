@@ -1,37 +1,93 @@
 <div align="center">
 
-# SportsDataHQ skills
+<img src="assets/banner.png" alt="87 agent skills for nine sports: soccer, basketball, football, baseball, hockey, tennis, golf, UFC and cricket" width="100%">
 
-Independent: SportsDataHQ and its sport brands (PuckAPI, DunkAPI, EndzoneAPI, FastballAPI, StrikerAPI, AcesAPI, BirdieAPI, FighterAPI, YorkerAPI) are not affiliated with or endorsed by the NHL, NBA, NFL, MLB, the NCAA or any other league, team or governing body. League and team names describe the data only.
-
-**Claude skills for nine sports.** Game previews, player and team research, and each sport's standard metrics, with every number pulled live from the SportsDataHQ APIs.
-
-Soccer · Basketball · Football · Baseball · Hockey · Tennis · Golf · UFC · Cricket
-
-```
-npx skills add sports-data-hq/sportsdatahq-skills
-```
-
-[Install](#install) · [Skills](#skills) · [How it works](#how-it-works) · [Rules](#rules-every-skill-follows) · [Other tools](#codex-cursor-gemini)
+<a href="LICENSE"><img src="https://img.shields.io/github/license/sports-data-hq/sportsdatahq-skills?color=1f5f4a" alt="License: MIT"></a>
+<a href="docs/skills.md"><img src="https://img.shields.io/badge/skills-87-1f5f4a" alt="Skills: 87"></a>
+<a href="https://github.com/sports-data-hq/sportsdatahq-skills/releases"><img src="https://img.shields.io/github/v/release/sports-data-hq/sportsdatahq-skills?color=1f5f4a" alt="Release"></a>
 
 </div>
 
-```
-You:    "Preview Bills at Chiefs this Sunday"
-Claude: [nfl-game-preview] records and form, EPA and success rate, injuries,
-        the line and the market's no-margin probability, one page,
-        every number tied to the call that produced it
-```
+# SportsDataHQ skills
+
+87 agent skills for nine sports. Ask "preview Bills at Chiefs", "who should I captain this week" or "is this shot profile sustainable" and the skill pulls live data, shows the calls it made and reports sample sizes. Works in Claude Code, Codex, Cursor and Gemini CLI.
+
+Soccer · Basketball · Football · Baseball · Hockey · Tennis · Golf · UFC · Cricket
 
 ## Install
 
-Any agent (Claude Code, Cursor, Codex, Gemini CLI and others), one line:
+One line, any agent that reads skills:
 
 ```
 npx skills add sports-data-hq/sportsdatahq-skills
 ```
 
-**Which setup?**
+| Your agent | Install |
+|---|---|
+| Any agent (Claude Code, Cursor, Codex, Gemini CLI and others) | `npx skills add sports-data-hq/sportsdatahq-skills` |
+| Claude Code plugins | `/plugin marketplace add sports-data-hq/sportsdatahq-skills`, then `/plugin install soccer-data@sportsdatahq` |
+| Gemini CLI (MCP servers for all nine sports) | `gemini extensions install https://github.com/sports-data-hq/sportsdatahq-skills` |
+| Codex, Cursor | Add this repo as a plugin marketplace. It ships `.agents/plugins/marketplace.json` for Codex and `.cursor-plugin/marketplace.json` for Cursor. |
+
+Just one skill: `npx skills add sports-data-hq/sportsdatahq-skills --skill nfl-game-preview`.
+
+Free to try: 500 credits a month per sport, signed in on the first call. No key yet? `season-pack-offline` answers from a free season of data.
+
+## See it work
+
+You ask a plain question. The skill loads, calls the sport's tools, and reports the sample sizes.
+
+![Claude Code answering which quarterbacks lead in EPA per dropback, with a table and sample sizes](assets/example-answer.png)
+
+```
+You:    Which quarterbacks lead in EPA per dropback this season?
+Claude: [nfl-epa-leaderboards] calls get_player_leaders (about 15 credits)
+
+        Brock Purdy leads at about 0.33 EPA per dropback, ahead of Joe Burrow
+        at 0.24. The data has no per-dropback column, so I computed the rate.
+
+        1  Brock Purdy, SF       0.33   304 dropbacks   10 games
+        2  Joe Burrow, CIN       0.24   420 dropbacks   11 games
+        3  Trevor Lawrence, JAX  0.21   355 dropbacks   11 games
+
+        Goff and Prescott are essentially tied. Purdy's lead rests on 304
+        dropbacks. Nothing is opponent-adjusted.
+```
+
+Run on Dec 1, 2026. Answers change as games are played. [Full answer](docs/examples/nfl/03-which-quarterbacks-lead-in-epa-per-dropback-this-season.md) and [examples from every sport](docs/examples/README.md), each with the skill, the tools it called and the credits it used.
+
+## Featured skills
+
+| Sport | Skill | What you get |
+|---|---|---|
+| Soccer | [`soccer-xg-breakdown`](plugins/soccer-data/skills/soccer-xg-breakdown/SKILL.md) | A match or season in xG: shot maps, the xG race, big chances, finishing against expected |
+| Soccer | [`soccer-fpl-captain`](plugins/soccer-data/skills/soccer-fpl-captain/SKILL.md) | Fantasy Premier League captain options ranked by expected points |
+| Football | [`nfl-fantasy-draft-board`](plugins/american-football-data/skills/nfl-fantasy-draft-board/SKILL.md) | Tiered fantasy draft board built against the ADP you paste |
+| Football | [`nfl-fourth-down-review`](plugins/american-football-data/skills/nfl-fourth-down-review/SKILL.md) | Fourth-down decisions: what teams did in each situation and what the numbers say |
+| Basketball | [`nba-shot-quality`](plugins/basketball-data/skills/nba-shot-quality/SKILL.md) | Shot quality by zone: expected points per shot against actual results |
+| Hockey | [`nhl-xg-model`](plugins/hockey-data/skills/nhl-xg-model/SKILL.md) | Train an expected-goals model on shot locations, with walk-forward validation |
+| Any sport | [`elo-engineering`](plugins/sports-analytics-core/skills/elo-engineering/SKILL.md) | Build and tune Elo ratings for teams, players or fighters |
+| Any sport | [`season-pack-offline`](plugins/sports-analytics-core/skills/season-pack-offline/SKILL.md) | Answers from a free season of data, no key needed |
+
+Every skill, with what it does and a sample question: [docs/skills.md](docs/skills.md).
+
+If it saved you time, a star helps others find it.
+
+## FAQ
+
+**What data do the skills use?** Live data from the SportsDataHQ APIs, one per sport, reached through MCP servers. A skill is a short playbook (when to use it, the calls to make, the output format, the rules). Nothing runs on your machine.
+
+**What does it cost?** Free to start: 500 credits a month per sport, or 1,000 on one SportsDataHQ key for all nine. The credit cost of each call is listed in the skill. Paid plans start at $19 a month ([pricing](https://sportsdatahq.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=core)).
+
+**Which clients work?** Claude Code, Codex, Cursor and Gemini CLI, plus any agent that reads `SKILL.md` files through `npx skills`.
+
+**Can I use it offline or without a key?** The `season-pack-offline` skill answers from the last completed season as CSV, with no key and no server. Live questions need the API.
+
+**Are the skills read-only?** Yes. Every skill only reads data; none moves money. `catalog.json` lists each one with its plugin and flags.
+
+## Install details
+
+Which setup?
 
 | You want | Do this | Free each month |
 |---|---|---|
@@ -39,7 +95,7 @@ npx skills add sports-data-hq/sportsdatahq-skills
 | Several sports, one key | A [SportsDataHQ key](https://app.sportsdatahq.com/signup?utm_source=github&utm_medium=skills&utm_campaign=core), with each sport pointed at `https://mcp.sportsdatahq.com/mcp/<sport>` | 1,000 credits |
 | Data to build your own model | [A free season of CSVs per sport](https://sportsdatahq.com/data?utm_source=github&utm_medium=skills&utm_campaign=free-data), each with a Colab notebook. No key | unlimited |
 
-Or in Claude Code, add the marketplace once, then install the sports you want:
+In Claude Code, add the marketplace once, then install the sports you want:
 
 ```
 /plugin marketplace add sports-data-hq/sportsdatahq-skills
@@ -71,33 +127,14 @@ Or in Claude Code, add the marketplace once, then install the sports you want:
 
 **Working across sports?** Use [one SportsDataHQ key for all nine](https://app.sportsdatahq.com/signup?utm_source=github&utm_medium=skills&utm_campaign=core), with 1,000 free credits a month: point each sport at `https://mcp.sportsdatahq.com/mcp/<sport>` (nhl, nfl, nba, mlb, soccer, tennis, golf, mma, cricket). Those servers have the same tools the skills call.
 
-**No key yet?** The `season-pack-offline` skill answers from a free season of data first, so you can try any sport before signing up.
-
 **See them work:** [example answers](docs/examples/README.md) from every sport on live data, each with the skill, the tools it called and the credits it used. What's new: [CHANGELOG](CHANGELOG.md). Fantasy and DFS skills also have their own repo: [sports-data-hq/fantasy-sports-skills](https://github.com/sports-data-hq/fantasy-sports-skills).
 
-Just one skill: `npx skills add sports-data-hq/sportsdatahq-skills --skill nfl-game-preview`.
 
-## Skills
+### Codex, Cursor, Gemini
 
-**Shared:** `market-vs-model` (odds as probabilities, and the market's no-margin probability beside a model's, as information), `opening-vs-closing-line` (where lines opened and closed and how games settled against the close, one game or a date range, NFL, NBA and NHL), `prediction-tracker`, `model-building`, `feature-engineering`, `backtesting` (walk-forward folds included), `probability-calibration`, `elo-engineering`, `visualization`, `data-pipeline` (also the data checks: ids, season conventions, duplicates, enough data).
-
-| Sport | Skills |
-|---|---|
-| Soccer | `soccer-match-preview`, `soccer-xg-breakdown`, `soccer-season-simulation`, `soccer-team-style-profile`, `soccer-set-pieces` |
-| Basketball | `nba-game-preview`, `nba-player-props-research`, `nba-minutes-usage-redistribution`, `nba-shot-quality`, `nba-pace-efficiency-matchup`, `nba-season-odds`, `ncaam-bracket-research` |
-| Football | `nfl-game-preview`, `nfl-player-props-research`, `nfl-weekly-usage-report`, `nfl-fourth-down-review`, `nfl-epa-leaderboards`, `nfl-qb-efficiency`, `nfl-injury-impact` |
-| Baseball | `mlb-game-preview`, `mlb-regression-candidates`, `mlb-pitcher-skill-change`, `mlb-streaming-planner`, `mlb-batter-spray-profile`, `mlb-win-prob-swings` |
-| Hockey | `nhl-game-preview`, `nhl-player-props-research`, `nhl-daily-slate`, `nhl-advanced-stats`, `nhl-xg-model`, `nhl-war-gar`, `nhl-player-scouting`, `nhl-playoff-simulation`, `nhl-totals-model`, `nhl-odds-explorer`, `nhl-puckapi-tools`, `nhl-goalie-gsax-report`, `nhl-xg-report` |
-| Tennis | `tennis-match-preview`, `tennis-head-to-head`, `tennis-tournament-simulation`, `tennis-surface-form` |
-| Golf | `golf-tournament-preview`, `golf-strokes-vs-field`, `golf-course-history`, `golf-finish-simulation`, `golf-leaderboard-story` |
-| UFC | `ufc-fight-preview`, `ufc-elo-baseline`, `ufc-fighter-profile` |
-| Cricket | `cricket-match-preview`, `cricket-phase-analysis`, `cricket-chase-win-probability`, `cricket-venue-effects`, `cricket-batter-vs-bowler` |
-
-`catalog.json` lists every skill with its plugin and flags (all read-only; none move money).
-
-## How it works
-
-A skill is a short playbook: when to use it, the default sequence of tool calls (with their credit costs), the output format, and the rules. Claude loads it when your request matches, then calls the sport's MCP tools for live data. No code to install; nothing runs on your machine.
+- **Codex** reads `.agents/plugins/marketplace.json` (one plugin per sport).
+- **Cursor** reads `.cursor-plugin/marketplace.json`.
+- **Gemini CLI**: `gemini extensions install https://github.com/sports-data-hq/sportsdatahq-skills` adds all nine MCP servers (set each `<BRAND>_API_KEY`).
 
 ## Rules every skill follows
 
@@ -105,18 +142,17 @@ A skill is a short playbook: when to use it, the default sequence of tool calls 
 - Name the tool call behind each number and the sample size behind each rate.
 - State the season convention (it differs by sport).
 - Say "not enough data" instead of guessing.
-- Sportsbook prices are information about the market. No picks, no stake sizing, no bet links.
-
-## Codex, Cursor, Gemini
-
-- **Codex** reads `.agents/plugins/marketplace.json` (one plugin per sport).
-- **Cursor** reads `.cursor-plugin/marketplace.json`.
-- **Gemini CLI**: `gemini extensions install https://github.com/sports-data-hq/sportsdatahq-skills` adds all nine MCP servers (set each `<BRAND>_API_KEY`).
+- Market prices are shown as information only. Skills do not recommend wagers.
 
 ## Contributing
 
-Each skill lives in `plugins/<plugin>/skills/<name>/` with a `SKILL.md` and `evals/evals.json` (task checks and trigger queries with near-miss negatives). Run `python scripts/validate.py` before a pull request; CI runs it and Claude Code's plugin validator.
+Each skill lives in `plugins/<plugin>/skills/<name>/` with a `SKILL.md` and `evals/evals.json` (task checks and trigger queries with near-miss negatives). Run `python scripts/validate.py` before a pull request; CI runs it and Claude Code's plugin validator. After adding or renaming a skill, run `python scripts/catalog.py` and `python scripts/gen_skills_index.py` to refresh `catalog.json` and [docs/skills.md](docs/skills.md).
 
 ## License
 
 MIT
+
+## Independence
+
+Independent: SportsDataHQ and its sport brands (PuckAPI, DunkAPI, EndzoneAPI, FastballAPI, StrikerAPI, AcesAPI, BirdieAPI, FighterAPI, YorkerAPI) are not affiliated with or endorsed by the NHL, NBA, NFL, MLB, the NCAA or any other league, team or governing body. League and team names describe the data only.
+
