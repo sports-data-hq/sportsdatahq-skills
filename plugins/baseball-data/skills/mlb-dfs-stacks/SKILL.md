@@ -1,6 +1,6 @@
 ---
 name: mlb-dfs-stacks
-description: "Use when someone has an MLB daily fantasy slate: 'build my MLB DraftKings lineup', 'best stacks tonight', 'which team has the highest implied total', 'who do I pair with this pitcher', 'one-off hitters to fill out the stack', 'cheap pitcher plays', '5-3 stack', 'Coors stack', 'salary file for tonight, make a lineup'. Ranks teams by the market's implied run total, projects hitters and starting pitchers from prop medians in fantasy points and builds lineups under the cap from the user's salary file. Also for bare follow-ups with no names: load this skill first, then ask for what is missing, rather than answering from memory. Not for entry fees, contest choice or how much to play, which it will not advise; not for a week of pitching matchups (see mlb-streaming-planner), season-long waivers (see mlb-fantasy-waivers) or prop research."
+description: "Use when someone has an MLB daily fantasy slate: 'build my MLB daily fantasy lineup', 'best stacks tonight', 'which team has the highest implied total', 'who do I pair with this pitcher', 'one-off hitters to fill out the stack', 'cheap pitcher plays', '5-3 stack', 'Coors stack', 'salary file for tonight, make a lineup'. Ranks teams by the market's implied run total, projects hitters and starting pitchers from prop medians in fantasy points and builds lineups under the cap from the user's salary file. Also for bare follow-ups with no names: load this skill first, then ask for what is missing, rather than answering from memory. Not for entry fees, contest choice or how much to play, which it will not advise; not for a week of pitching matchups (see mlb-streaming-planner), season-long waivers (see mlb-fantasy-waivers) or prop research."
 metadata:
   version: 1.0.0
   author: SportsDataHQ
@@ -13,7 +13,7 @@ MLB DFS is stack-driven: runs come in clusters, so hitters from one lineup share
 ## Before you start
 - For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the FastballAPI MCP server. `season` is the calendar year. Player ids come from `search_players(name)` (1 cr).
-- Required from the user: the salary file with positions and, if available, batting order and the opposing starter; the cap, the roster slots and the scoring (DraftKings classic is usually 2 P, C, 1B, 2B, 3B, SS, 3 OF at 50,000). Confirm what the site uses.
+- Required from the user: the salary file with positions and, if available, batting order and the opposing starter; the cap, the roster slots and the scoring (classic daily fantasy is usually 2 P, C, 1B, 2B, 3B, SS, 3 OF at 50,000). Confirm what the site uses.
 - Batting orders and probable pitchers are not in the data. Never state a lineup spot or a starter unless the user's file or message gives it; ask them to paste lineups once posted.
 - Park factors and weather are not in the data; do not quote them.
 
@@ -29,11 +29,11 @@ Implied team totals (derive, do not look up):
 - Take the median moneylines from `get_schedule`, convert each to implied probability, divide by their sum to remove the margin (fair win probability p for the home side).
 - Expected margin = 10 x (p - 0.5) runs (rule of thumb: about 10 percentage points of win probability per run; say it is approximate).
 - Home team total = total / 2 + margin / 2; away team total = total / 2 - margin / 2. Rank teams by implied total. Say these are the market's numbers, not ours.
-Hitter points (DraftKings-style: single 3, double 5, triple 8, home run 10, RBI 2, run 2, walk 2, stolen base 5; confirm the site):
+Hitter points (typical daily fantasy scoring: single 3, double 5, triple 8, home run 10, RBI 2, run 2, walk 2, stolen base 5; confirm the site):
 - points = 3 x H + 2 x (TB - H) + 1 x HR + 2 x RBI + 2 x (R + BB), using the median line for hits (H), total bases (TB), home runs (HR) and RBI. The total-bases term gives a single 3, double 5 and home run 9, plus 1 for the HR; triples are rare and ignored.
 - R + BB per game: average of the last 20 games (n shown), since there is no line for them; stolen bases are left out and said so.
 - Hitters with no line (not posted for most lineup spots 6 to 9): estimate from lineup-spot plate appearances only if the user gave the order; otherwise mark 'no line' and exclude from the optimizer unless the user wants them.
-Starting pitcher points (DraftKings-style: out 0.75, strikeout 2, win 4, earned run -2, hit or walk allowed -0.6):
+Starting pitcher points (typical daily fantasy scoring: out 0.75, strikeout 2, win 4, earned run -2, hit or walk allowed -0.6):
 - 0.75 x outs line + 2 x strikeouts line - 2 x ER - 0.6 x (hits + walks allowed).
 - ER = opponent implied team total x outs / 27 (the starter's share of innings; bullpen runs excluded); hits + walks = season WHIP x outs / 3.
 - Win points are left out of the number; report the team's fair win probability beside it.

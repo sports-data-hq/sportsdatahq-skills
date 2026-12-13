@@ -1,6 +1,6 @@
 ---
 name: nba-dfs-lineup
-description: "Use when someone has an NBA daily fantasy slate and wants lineups built: 'build my NBA DraftKings lineup', 'salary file for tonight, make a lineup', 'FanDuel lineup under the cap', 'value plays tonight', 'who is the cheap play with the starter out', 'stars and scrubs build', 'project the slate in fantasy points', 'late swap options'. Builds lineups under the cap from the user's salary file using the market's per-player projection (points, rebounds, assists, threes, steals, blocks medians as fantasy points). Also for bare follow-ups with no names: load this skill first, then ask for what is missing, rather than answering from memory. Not for entry fees, contest choice or how much to play, which it will not advise, and not for weekly streaming (see nba-fantasy-streaming) or prop research (see nba-player-props-research)."
+description: "Use when someone has an NBA daily fantasy slate and wants lineups built: 'build my NBA daily fantasy lineup', 'salary file for tonight, make a lineup', 'lineup under the cap', 'value plays tonight', 'who is the cheap play with the starter out', 'stars and scrubs build', 'project the slate in fantasy points', 'late swap options'. Builds lineups under the cap from the user's salary file using the market's per-player projection (points, rebounds, assists, threes, steals, blocks medians as fantasy points). Also for bare follow-ups with no names: load this skill first, then ask for what is missing, rather than answering from memory. Not for entry fees, contest choice or how much to play, which it will not advise, and not for weekly streaming (see nba-fantasy-streaming) or prop research (see nba-player-props-research)."
 metadata:
   version: 1.0.0
   author: SportsDataHQ
@@ -13,7 +13,7 @@ NBA DFS is a cap puzzle where the edge is minutes. The market's median for each 
 ## Before you start
 - For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the DunkAPI MCP server. `season` is the year the season ends (2026 = 2025-26). Player ids come from `search_players(name)` (1 cr).
-- Required from the user: the salary file (name, position, team, salary), the cap, the roster slots and the scoring. DraftKings classic is usually PG, SG, SF, PF, C, G, F, UTIL at 50,000; FanDuel differs. Confirm what the site uses.
+- Required from the user: the salary file (name, position, team, salary), the cap, the roster slots and the scoring. Classic daily fantasy is usually PG, SG, SF, PF, C, G, F, UTIL at 50,000; other sites differ. Confirm what the site uses.
 - Late scratches happen; the data is as of the last pull. Tell the user to recheck the injury list near tip-off.
 
 ## Default path (a slate of 4 to 10 games is 50 to 120 credits; ask before pulling more than 100)
@@ -25,7 +25,7 @@ NBA DFS is a cap puzzle where the edge is minutes. The market's median for each 
 
 ## Projection method
 Projection per player, each stat from the market's median line:
-- fantasy points = 1 x points + 0.5 x threes made + 1.25 x rebounds + 1.5 x assists + 2 x steals + 2 x blocks - 0.5 x turnovers (DraftKings-style; the user's site and scoring decide, so confirm), plus 1.5 for a double-double and 3 for a triple-double when the site pays them.
+- fantasy points = 1 x points + 0.5 x threes made + 1.25 x rebounds + 1.5 x assists + 2 x steals + 2 x blocks - 0.5 x turnovers (typical daily fantasy scoring; the user's site and scoring decide, so confirm), plus 1.5 for a double-double and 3 for a triple-double when the site pays them.
 - Turnovers have no line: use the average of the last 10 games (n shown) and say so.
 - Double-double and triple-double bonus: add the bonus only when the market posts a double-double line and its fair probability is above 0.5, scaled by that probability (bonus x probability); say it is approximate.
 - Players with no line (deep bench, a player whose line is not up yet): last-10 average per minute times the minutes expected (average of the last 5 games, up only if a rotation player ahead is out), marked 'no market line'.

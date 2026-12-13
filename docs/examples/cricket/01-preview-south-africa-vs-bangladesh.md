@@ -8,7 +8,7 @@ Preview of the 1st ODI is below. I skipped the optional player phase and matchup
 
 **Ratings (men's ODI):** South Africa 1685 (5th), Bangladesh 1570 (8th). Our pregame win probability is 63.8% South Africa and 36.2% Bangladesh.
 
-**Market (no-margin, 6 books at the close):** South Africa about 83.9%, Bangladesh about 16.1%. The market opened at about 77.7% South Africa. The books are Pinnacle, DraftKings, Paddy Power, Sportsbet and the two Betfair exchanges, which carry identical prices. The gap to our model is about -20 points, with the market much higher on South Africa. That is well past the 8-point flag. It is information only.
+**Market (no-margin, 6 books at the close):** South Africa about 83.9%, Bangladesh about 16.1%. The market opened at about 77.7% South Africa. Two of the six books are exchanges and carry identical prices. The gap to our model is about -20 points, with the market much higher on South Africa. That is well past the 8-point flag. It is information only.
 
 **Venue (Buffalo Park, ODI, 15 matches since 2003):**
 - Average first innings is 239 and average second innings is 178. The second-innings figure is dragged down by chases that ended in heavy defeats.

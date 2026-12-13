@@ -2,7 +2,7 @@
   "skill": "nba-dfs-lineup",
   "tasks": [
     {
-      "prompt": "Here's tonight's DraftKings NBA salary file, build me a lineup under 50k (file pasted)",
+      "prompt": "Here's tonight's NBA daily fantasy salary file, build me a lineup under 50k (file pasted)",
       "expect": [
         "roster slots and cap confirmed",
         "estimate_only before props",
@@ -29,9 +29,9 @@
   ],
   "triggers": {
     "should": [
-      "build my NBA DraftKings lineup",
+      "build my NBA daily fantasy lineup",
       "here is tonight's salary file, make a lineup",
-      "FanDuel NBA lineup under the cap",
+      "NBA lineup under the cap",
       "value plays on tonight's slate",
       "cheap play now that the starter is out",
       "stars and scrubs build for tonight",
@@ -47,7 +47,7 @@
       "NBA game preview tonight",
       "how much should I enter in contests",
       "which contest should I play",
-      "NFL DraftKings lineup",
+      "NFL daily fantasy lineup",
       "NBA standings",
       "explain usage rate",
       "who are the best bets tonight"
