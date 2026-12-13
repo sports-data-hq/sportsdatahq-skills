@@ -43,6 +43,9 @@ for skill in sorted(ROOT.glob("plugins/*/skills/*/SKILL.md")):
             continue
         for t in set(re.findall(r"`((?:get|list|search)_[a-z_]+)", line)):
             if t not in known: problems.append(f"{name}: tool {t} not on {sport or 'any'} API")
+import subprocess
+if subprocess.run([sys.executable, str(ROOT / "scripts" / "gen_skills_index.py"), "--check"]).returncode:
+    problems.append("docs/skills.md is out of date")
 print(f"{len(list(ROOT.glob('plugins/*/skills/*/SKILL.md')))} skills checked")
 for p in problems: print("PROBLEM", p)
 sys.exit(1 if problems else 0)

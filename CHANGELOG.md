@@ -2,9 +2,15 @@
 
 What changed in the SportsDataHQ skills, newest first. Every sport's own repo carries the same skills, synced from here.
 
-## Unreleased
+## 2.6.0 (2026-12-13)
 
-New shared skill `opening-vs-closing-line`: where each game's moneyline, spread or total opened and closed, the move in points and fair probability, and the result against the closing line, for one game or every game in a date range (NFL, NBA, WNBA, college basketball, NHL). It uses the new `get_line_vs_close` tool.
+A new first screen and a full skills index.
+
+- New shared skill `opening-vs-closing-line`: where each game's moneyline, spread or total opened and closed, the move in points and fair probability, and the result against the closing line, for one game or every game in a date range (NFL, NBA, WNBA, college basketball, NHL). It uses the new `get_line_vs_close` tool.
+- The README now opens with the install table for every client, one worked answer from the NFL skills, eight featured skills and a short FAQ. All earlier install, plugin and key details are kept further down.
+- New `docs/skills.md` lists all 87 skills by sport with what each does and a sample question. `scripts/gen_skills_index.py` builds it from `catalog.json`, and `scripts/validate.py` fails if it is out of date.
+- Skill copy no longer names sportsbook or DFS sites.
+- New banner and social preview images.
 
 ## 2.5.0 (2026-12-03)
 
