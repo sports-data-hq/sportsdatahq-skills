@@ -84,5 +84,6 @@
   "ufc-elo-baseline": "The Elo gap between two fighters as an expected win probability, beside the market as information",
   "ufc-fight-preview": "One-page fight preview: records by method, striking and grappling rates, Elo, opposition and the line",
   "ufc-fighter-profile": "A fighter's record by method, finish rates by method and round, career rates per 15 minutes, recent fights and ratings",
-  "visualization": "Charts for any result: shot maps, calibration plots, rating histories, as matplotlib code"
+  "visualization": "Charts for any result: shot maps, calibration plots, rating histories, as matplotlib code",
+  "opening-vs-closing-line": "Where lines opened versus closed for one game or a date range, the move in points and fair probability, and the result against the close"
 }
