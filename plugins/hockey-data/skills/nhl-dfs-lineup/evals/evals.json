@@ -2,7 +2,7 @@
   "skill": "nhl-dfs-lineup",
   "tasks": [
     {
-      "prompt": "Build my DraftKings NHL lineup from tonight's salary file (pasted)",
+      "prompt": "Build my NHL daily fantasy lineup from tonight's salary file (pasted)",
       "expect": [
         "roster slots and cap stated",
         "projection source stated",
@@ -29,12 +29,12 @@
   ],
   "triggers": {
     "should": [
-      "build my hockey DraftKings lineup",
+      "build my hockey daily fantasy lineup",
       "tonight's salary file, make a lineup",
       "which line to stack tonight",
       "cheap goalie options for tonight",
       "value defensemen on this slate",
-      "FanDuel hockey lineup under the cap",
+      "hockey lineup under the cap",
       "project tonight's NHL slate in fantasy points",
       "stack a power play unit",
       "optimize this NHL salary file",

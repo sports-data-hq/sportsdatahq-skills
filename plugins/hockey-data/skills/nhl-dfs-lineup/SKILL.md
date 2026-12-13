@@ -1,6 +1,6 @@
 ---
 name: nhl-dfs-lineup
-description: "Use when someone has an NHL daily fantasy slate: 'build my hockey DraftKings lineup', 'salary file for tonight, make a lineup', 'line stack with a power play', 'cheap goalie options', 'which line to stack', 'value defensemen', 'project the slate', 'FanDuel hockey lineup'. Builds lineups under the cap from the user's salary file using projected goals, assists, shots, blocks and saves (the model's tonight projections on paid plans, otherwise prop medians). Also for bare follow-ups with no names: load this skill first, then ask for what is missing, rather than answering from memory. Load this skill first, before calling any data tool, for short fragments and follow-ups too; it says which tools to call. Not for entry fees, contest choice or how much to play, which it will not advise; not for weekly streaming (see nhl-fantasy-streamers), game previews or prop research (see nhl-player-props-research). Needs the salary file pasted."
+description: "Use when someone has an NHL daily fantasy slate: 'build my hockey daily fantasy lineup', 'salary file for tonight, make a lineup', 'line stack with a power play', 'cheap goalie options', 'which line to stack', 'value defensemen', 'project the slate', 'hockey lineup'. Builds lineups under the cap from the user's salary file using projected goals, assists, shots, blocks and saves (the model's tonight projections on paid plans, otherwise prop medians). Also for bare follow-ups with no names: load this skill first, then ask for what is missing, rather than answering from memory. Load this skill first, before calling any data tool, for short fragments and follow-ups too; it says which tools to call. Not for entry fees, contest choice or how much to play, which it will not advise; not for weekly streaming (see nhl-fantasy-streamers), game previews or prop research (see nhl-player-props-research). Needs the salary file pasted."
 metadata:
   version: 1.0.0
   author: SportsDataHQ
@@ -13,7 +13,7 @@ NHL DFS is scored on goals, assists, shots, blocks and the goalie's saves and wi
 ## Before you start
 - For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the PuckAPI MCP server. `season` is an 8-digit id (20252026 is 2025-26). Player ids come from `search_players(name)` (2 cr).
-- Required from the user: the salary file, cap, roster slots and scoring. DraftKings classic is usually 2 C, 3 W, 2 D, UTIL, G at 50,000; scoring roughly goal 8.5, assist 5, shot 1.5, block 1.3, goalie win 6, save 0.7, goal against -3.5. Confirm what the site uses.
+- Required from the user: the salary file, cap, roster slots and scoring. Classic daily fantasy is usually 2 C, 3 W, 2 D, UTIL, G at 50,000; scoring roughly goal 8.5, assist 5, shot 1.5, block 1.3, goalie win 6, save 0.7, goal against -3.5. Confirm what the site uses.
 - Lines, power-play units and the confirmed starting goalie are not in the data. Take them from the user's file or message, or label stacks as built from the salary file's positions and the ice-time evidence.
 - `get_prop_projections` is paid plans only and covers tonight's slate; a refused call costs nothing.
 

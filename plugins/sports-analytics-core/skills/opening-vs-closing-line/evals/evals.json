@@ -10,7 +10,7 @@
       ]
     },
     {
-      "prompt": "Opening vs closing total for the Celtics game last night at DraftKings",
+      "prompt": "Opening vs closing total for the Celtics game last night at one sportsbook",
       "expect": [
         "calls get_line_vs_close with game_id, market total and bookmaker",
         "open and close line with capture times",

@@ -2,7 +2,7 @@
   "skill": "mlb-dfs-stacks",
   "tasks": [
     {
-      "prompt": "Best stacks tonight? Here's the slate salary file for DraftKings",
+      "prompt": "Best stacks tonight? Here's the slate salary file for my DFS site",
       "expect": [
         "implied team totals derived with the formula",
         "estimate_only before props",
@@ -30,7 +30,7 @@
   ],
   "triggers": {
     "should": [
-      "build my MLB DraftKings lineup",
+      "build my MLB daily fantasy lineup",
       "best stacks tonight",
       "which team has the highest implied total",
       "who do I pair with this pitcher",
