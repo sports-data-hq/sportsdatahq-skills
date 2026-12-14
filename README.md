@@ -14,6 +14,8 @@
 
 Soccer · Basketball · Football · Baseball · Hockey · Tennis · Golf · UFC · Cricket
 
+<img src="assets/example-answer.png" alt="Claude Code answering which quarterbacks lead in EPA per dropback, with a table and sample sizes" width="720">
+
 ## Install
 
 One line, any agent that reads skills:
@@ -36,8 +38,6 @@ Free to try: 500 credits a month per sport, signed in on the first call. No key 
 ## See it work
 
 You ask a plain question. The skill loads, calls the sport's tools, and reports the sample sizes.
-
-![Claude Code answering which quarterbacks lead in EPA per dropback, with a table and sample sizes](assets/example-answer.png)
 
 ```
 You:    Which quarterbacks lead in EPA per dropback this season?
