@@ -15,6 +15,8 @@ jobs:
           done
       - name: Skills (frontmatter, house rules, real tool names)
         run: python scripts/validate.py
+      - name: Evals are well formed and name real tools
+        run: python scripts/run_evals.py --check
       - name: Claude Code plugin validation
         run: |
           npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
