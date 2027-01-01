@@ -1,46 +1,25 @@
 # Sinner vs Alcaraz: head to head and who has the edge on each surface
 
-> Asked in Claude Code on 2026-12-01 with the AcesAPI MCP server connected. Skill: `tennis-head-to-head`. Tool calls: `search_players`, `get_head_to_head`, `get_ratings`. Credits: about 13. Answers change as games are played; run it yourself for today's numbers.
+> Asked in Claude Code on 2027-01-01 with the AcesAPI MCP server connected. Skill: `tennis-head-to-head`. Tool calls: `get_head_to_head`, `get_rankings`, `get_ratings`, `get_surface_splits`. Credits: about 19. Answers change as games are played; run it yourself for today's numbers.
 
-# Sinner vs Alcaraz
+I have the record, ratings and surface splits, so I'm writing it up now.
 
-**Head to head: Alcaraz leads 10-7 in 17 meetings.** The last meeting was 2026-04-12, when Sinner won the Monte-Carlo final 7-6(5) 6-3 on clay. Sets won are 26-25 to Alcaraz, so the sets are nearly level.
+**Alcaraz leads Sinner 10-7 in 17 meetings.** Sinner won the last one, 7-6(5) 6-3 on clay in the Monte-Carlo final on 12 April 2026. Sets are nearly level, 26-25 to Alcaraz. Sinner has also won the last two meetings, and Alcaraz leads 5-4 in finals.
 
-| Surface | Sinner | Alcaraz | Meetings |
-|---|---|---|---|
-| Hard | 3 | 7 | 10 |
-| Clay | 2 | 3 | 5 |
-| Grass | 2 | 0 | 2 |
-| Finals | 4 | 5 | 9 |
+One of Alcaraz's wins was Sinner retiring at 0-5 in the 2025 Cincinnati final. Without it, the record is 9-7.
 
-**Latest meetings, newest first**
-- Monte-Carlo F 2026 (clay): Sinner, 7-6(5) 6-3
-- ATP Finals F 2025 (indoor hard): Sinner, 7-6(4) 7-5
-- US Open F 2025 (hard): Alcaraz, 6-2 3-6 6-1 6-4
-- Cincinnati F 2025 (hard): Alcaraz, Sinner retired at 0-5 in the first set
-- Wimbledon F 2025 (grass): Sinner, 4-6 6-4 6-4 6-4
-- Roland Garros F 2025 (clay): Alcaraz, 4-6 6-7(4) 6-4 7-6(3) 7-6(2)
-- Rome F 2025 (clay): Alcaraz, 7-6(5) 6-1
+| Surface | Head to head | Elo (Sinner / Alcaraz) | Career win-loss (Sinner / Alcaraz) | Edge |
+|---|---|---|---|---|
+| Hard | Alcaraz 7-3 | **2367** / 2263 | 227-52 (81%) / 176-45 (80%) | **Split:** Alcaraz on meetings, Sinner on rating |
+| Clay | Alcaraz 3-2 | 2207 / **2245** | 83-25 (77%) / 102-19 (84%) | **Alcaraz**, narrowly |
+| Grass | Sinner 2-0 | 2118 / **2135** | 36-10 (78%) / 35-4 (90%) | **Close to even** |
 
-**Current strength (our Elo, from `get_ratings`; ranks from `search_players`)**
+- **Hard:** This is the biggest disagreement. Sinner's rating is 104 points higher, but Alcaraz has won most of the meetings, including that retirement. Sinner won the most recent one, 7-6(4) 7-5 at the 2025 ATP Finals. I'd give Sinner a slight edge, especially going forward.
+- **Clay:** Alcaraz has the better rating and career record. Their five matches have been competitive, including Alcaraz's five-set win in the 2025 Roland Garros final.
+- **Grass:** Sinner won both meetings (Wimbledon 2022 and 2025), but two matches are too few to settle it. Alcaraz has the better overall grass record, and the ratings are only 17 points apart.
 
-| | Sinner | Alcaraz | Edge |
-|---|---|---|---|
-| Overall | 2407 | 2331 | Sinner, +76 |
-| Hard | 2367 (277 matches) | 2265 (219 matches) | Sinner, +102 |
-| Clay | 2209 (105 matches) | 2247 (119 matches) | Alcaraz, +38 |
-| Grass | 2119 (44 matches) | 2135 (39 matches) | Alcaraz, +16 |
-| ATP rank | 2 | 3 | |
+**Overall:** the head to head is too close to say much about the next match, so I'd lean on the ratings. Sinner leads overall Elo, 2407 to 2330. They are ranked No. 2 (Sinner) and No. 3 (Alcaraz) in the 24 December 2026 list, behind Zverev.
 
-**Edge by surface**
-- **Hard:** The two measures disagree. Alcaraz leads the meetings 7-3, but Sinner has the much bigger Elo edge. Sinner has won the last two hard-court meetings, both indoors at the ATP Finals and the 2023 China Open semifinal aside, and Alcaraz took the US Open final before that.
-- **Clay:** Alcaraz has a small edge. He leads 3-2 in meetings and is slightly ahead on Elo, but Sinner won the most recent one in Monte-Carlo. This is close to even.
-- **Grass:** Too close to call. Sinner is 2-0 (Wimbledon 2022 round of 16 and the 2025 final), but Alcaraz is a touch ahead on Elo. Both grass ratings rest on fewer than 45 matches, and Djokovic is rated highest on grass.
+**Caveat:** Sinner's last match in this data is 12 July 2026, while Alcaraz played as recently as 22 November. Sinner's rating doesn't account for that gap.
 
-**Is the record informative?** Only partly. Seventeen meetings is a decent sample, but 10-7 is close, not lopsided. The record is also old in places: 8 of the 17 meetings are from 2024 or earlier. Ratings should lead, and they favour Sinner overall and on hard courts. The 7-3 Alcaraz record on hard courts is a reason to look at matchup style, not a forecast.
-
-**Caveats**
-- The Cincinnati 2025 result is a retirement. It counts as an Alcaraz win but was not played out.
-- Sinner's last match in the data is 2026-07-12, while Alcaraz played as recently as 2026-11-22. Sinner's ratings may be less current for that reason.
-
-Data: `search_players`, `get_head_to_head`, `get_ratings` (overall, hard, clay, grass) | ATP, through 2026-12-01. I took ranks from `search_players` and did not call `get_rankings`.
+Data: get_head_to_head, get_ratings, get_rankings, get_surface_splits (ATP tour-level singles; career records include qualifying).

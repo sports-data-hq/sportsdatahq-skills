@@ -1,76 +1,59 @@
 # Preview the next UFC card
 
-> Asked in Claude Code on 2026-12-01 with the FighterAPI MCP server connected. Skill: `ufc-card-preview`. Tool calls: `get_schedule`, `get_event`, `get_odds`, `get_ratings`, `get_fighter`. Credits: about 48. Answers change as games are played; run it yourself for today's numbers.
+> Asked in Claude Code on 2027-01-01 with the FighterAPI MCP server connected. Skill: `ufc-card-preview`. Tool calls: `get_schedule`, `get_event`, `get_odds`, `get_ratings`, `get_fighter`. Credits: about 50. Answers change as games are played; run it yourself for today's numbers.
 
-**UFC Fight Night: Adesanya vs Magomedov**, Sat Dec 5, 2026, ANB Arena, Riyadh. 13 bouts are live and one is canceled. The multi-book prices were captured Nov 21, and the single-book prices Nov 29–30. This is information only, not picks.
+# UFC Fight Night: Rodriguez vs. Garcia
+**Saturday, January 16, 2027, American Airlines Center, Dallas.** 14 bouts are posted, and only 2 have prices so far.
 
-| Bout (class, rounds) | Elo (UFC fights) → exp. win | Market no-margin (books) | Gap (pts) |
-|---|---|---|---|
-| **Adesanya vs Magomedov** (MW, 5) | 1614 (19) / 1581 (7) → 54.7% | 59.9% / 40.1% (5; range 58.6–61.5) | -5.2 |
-| **Machado Garry vs Amosov** (WW, 3) | 1640 (12) / 1559 (2) → 61.5% | 61.9% / 38.1% (5; range 60.9–62.5) | -0.5 (weak) |
-| Riley vs G. Santos (FW, 3) | 1561 (3) / 1511 (4) → 57.1% | 54.3% / 45.7% (1) | +2.8 (weak) |
-| Chokheli vs Dulatov (WW, 3) | 1521 (1) / 1545 (2) → 46.6% | 37.8% / 62.2% (1) | +8.8 (weak) |
-| M. Santos vs Abdullaev (LW, 3) | 1586 (4) / 1523 (1) → 59.0% | 26.7% / 73.3% (1) | +32 (weak) |
-| Tuchalov vs Cutelaba (LHW, 3) | 1519 (1) / 1510 (21) → 51.3% | 62.2% / 37.8% (1) | -10.9 (weak) |
-| Satybaldiev vs Gnizditskiy (LHW, 3) | 1509 (2) / unrated | 56.4% / 43.6% (1) | n/a |
-| Hussein vs Sosa (BW, 3) | 1521 (1) / 1538 (2) → 47.6% | 61.4% / 38.6% (1) | -13.8 (weak) |
-| Rębecki vs Brener (LW, 3) | 1546 (10) / 1524 (7) → 53.2% | 54.3% / 45.7% (1) | -1.1 |
-| Rodrigues vs Letho Duclos (MW, 3) | 1521 (1) / 1506 (2) → 52.2% | 45.7% / 54.3% (1) | +6.5 (weak) |
-| Silva vs Filho (FLW, 3) | 1499 (12) / 1524 (7) → 46.4% | Silva price not posted | n/a |
-| Andrusca vs Osmanli (BW, 3) | 1526 (1) / 1480 (1) → 56.6% | 56.4% / 43.6% (1) | +0.2 (weak) |
-| Tulio vs Park (MW, 3) | 1543 (6) / 1561 (13) → 47.4% | line not posted | n/a |
+The main event is about even on the market. The co-main has a heavy market favorite that our plain Elo rating can't yet judge.
 
-Spivac vs Pinto (HW) is listed as canceled. A stale single-book price is still attached to it.
+## Main event: Yair Rodriguez vs. Steve Garcia (featherweight, 5 rounds)
 
-**Closest by market**
-- Three bouts tie at 54.3%, each on a single book: Riley–Santos, Rębecki–Brener and Rodrigues–Duclos.
-- Satybaldiev–Gnizditskiy and Andrusca–Osmanli follow at 56.4%, also on one book each.
-- The main event (59.9%) is the closest bout with a real market behind it.
-- Next come Hussein–Sosa (61.4%), Machado Garry–Amosov (61.9%), then Tuchalov–Cutelaba and Chokheli–Dulatov (62.2% each).
-- Santos–Abdullaev is lopsided at 73.3%.
+| | Rodriguez | Garcia |
+|---|---|---|
+| UFC record | 11-4, 1 no contest | 9-3 |
+| Wins by KO / sub / decision | 4 / 1 / 6 | 8 / 0 / 1 |
+| Age, reach, stance | 34, 71", orthodox | 34, 75", southpaw |
+| Sig. strikes landed / absorbed per 15 min | 69.7 / 56.8 | 81.1 / 32.8 |
+| Takedown defense | 59% | 86% |
+| Elo (UFC fights) | 1616 (15) | 1585 (12) |
+| Market, margin removed (4 books) | 48.1% | 51.9% |
+| Plain Elo win chance | 54.4% | 45.6% |
+| Our fuller model | 32.5% | 67.5% |
 
-**Rating vs market gaps of 8+ points**
-Every gap of 8 points or more rests on at least one Elo built on fewer than 5 UFC fights, so I'm not flagging any. The largest is Santos–Abdullaev: Elo leans Santos at 59%, while the market has Abdullaev at 73%. Abdullaev's rating comes from 1 fight and Santos's from 4. Santos's last fight was Dec 6, 2025, 364 days before this card. The schedule's separate pregame model (it adds age, reach and other inputs, with no market input) also has Santos at 75%.
+- **Rodriguez:** out 644 days. His last three: decision win over Patricio Pitbull (Apr 2025), submission loss to Brian Ortega (Feb 2024), KO loss to Alexander Volkanovski (Jul 2023).
+- **Garcia:** out 216 days. His last three: KO loss to Diego Lopes (Jun 2026), KO win over David Onama (Nov 2025), decision win over Calvin Kattar (Jul 2025).
+- **What stands out:** Garcia has the 4-inch reach edge and the better striking numbers, on 73 minutes of cage time to Rodriguez's 212. Our fuller model, which adds things like age, reach and striking differential to Elo, is far higher on Garcia than the market is.
+- **Price age:** these lines were captured December 20, so check them again nearer the fight.
 
-**Main event: Adesanya vs Magomedov**
-- **Adesanya (37):** he is 13-6 in the UFC with 5 KO/TKO wins. He last fought 252 days ago and is coming off three straight losses:
-  - Mar 28, 2026: lost by KO/TKO, round 2, to Pyfer
-  - Feb 1, 2025: lost by KO/TKO, round 2, to Imavov
-  - Aug 17, 2024: lost by submission, round 4, to Du Plessis
-- **Adesanya's rates:** he lands 60.5 significant strikes per 15 minutes at 48.4% accuracy, with 55.8% defense and 48.3 absorbed. He is switch-stance, with an 80-inch reach to Magomedov's 73 and a 2-inch height edge.
-- **Magomedov (32):** he is 6-1 in the UFC and last fought 161 days ago:
-  - Jun 27, 2026: beat Pereira by unanimous decision
-  - Jul 26, 2025: beat Barriault by unanimous decision
-  - Feb 1, 2025: lost to Page by unanimous decision
-- **Magomedov's rates:** he lands 83.2 significant strikes per 15 minutes at 62.8% accuracy, but his defense is 45.4% and he absorbs 54.3. He is orthodox, and only 2 of his 6 wins are finishes.
-- **Model view:** the schedule's pregame model has Adesanya at 36%, well below both the market (60%) and Elo (55%). Age is one input it uses that Elo doesn't.
-- **Books:** the market opened at about 58.8% and has barely moved.
-- **Length:** the model gives about a 40% chance it goes the distance. It is scheduled for five rounds.
+## Co-main: Daniel Rodriguez vs. Roberto Soldić (welterweight, 3 rounds)
 
-**Co-main: Machado Garry vs Amosov**
-- **Machado Garry (28):** he is 10-2, with 7 of his wins by decision and no KO/TKO losses. He last fought 112 days ago, a unanimous-decision loss to Makhachev in a title fight on Aug 15, 2026. Before that:
-  - Nov 22, 2025: beat Muhammad by unanimous decision
-  - Apr 26, 2025: beat Prates by unanimous decision
-- **Machado Garry's rates:** he lands 64.4 significant strikes per 15 minutes at 53.7% accuracy and attempts 0.8 takedowns per 15 minutes.
-- **Amosov (33):** he is 2-0 in the UFC, both by first- or second-round submission. He last fought 210 days ago:
-  - May 9, 2026: beat Álvarez by submission, round 2
-  - Dec 13, 2025: beat Magny by submission, round 1
-- **Amosov's rates:** he has only 9 UFC minutes, so his rates (11.1 takedowns per 15 minutes, 61% control share) are unstable. His pro record is 30-1.
-- **Model view:** the schedule model has Machado Garry at 76%, against the market's 62%.
-- **Height:** Machado Garry is 75 inches to Amosov's 72, and their reaches are about equal.
+- **Market:** Soldić 82.7%, Rodriguez 17.3%. This is one book only, captured December 31.
+- **Ratings:** plain Elo has Rodriguez at 59.2% (1589 vs. 1524), and the fuller model has it near even (Soldić 52.8%). Soldić has only **one UFC fight**, so neither number says much. He is 22-4 as a pro.
+- **Rodriguez:** turns 40 before fight night and was knocked out in 30 seconds by Uroš Medić in August. Before that he beat Kevin Holland (decision) and Santiago Ponzinibbio (KO).
+- **Soldić:** 31, won a decision over Khaos Williams in October.
 
-**Flags**
-- **Thin market:** every bout except the top two is priced by a single book.
-- **Late change likely:**
-  - Silva–Filho: Silva's price is missing and there is no open on his side.
-  - Satybaldiev–Gnizditskiy: Gnizditskiy is unrated.
-  - Tulio–Park: no line is posted.
-  - The canceled Spivac–Pinto bout.
-- **Long layoffs (over 365 days):** Gabriel Santos (664 days), Dulatov (504), Satybaldiev (469) and Park (406). Mairon Santos is at 364.
-- **Quick turnarounds (under 60 days):** none that I found.
-- **Line moves of 8+ points:** none. The largest is Satybaldiev, whose line went from even to -142 (+6.4 pts).
-- **Weak ratings:** many fighters have Elo built on only 1–2 UFC fights. Treat those columns as soft.
+## Rest of the card
+Percentages are for the first-named fighter. The number in brackets is UFC fights behind each Elo.
 
-Ratings are our Elo from UFC results alone. They don't see layoffs, age, weight cuts or style.
+| Bout | Weight | Elo (fights) | Elo win % | Fuller model % |
+|---|---|---|---|---|
+| Njokuani vs. Bahamondes | WW | 1532 (12) / 1578 (12) | 43 | 34 |
+| Neal vs. Curtis | WW | 1578 (15) / 1555 (13) | 53 | 54 |
+| Ferreira vs. Mederos | LW | 1567 (18) / 1587 (6) | 47 | 28 |
+| Zaynukov vs. Guaylupo | LW | 1539 (2) / 1520 (1) | 53* | 69 |
+| Asplund vs. Saricam | HW | 1544 (4) / 1524 (1) | 53* | 78 |
+| Urbina vs. Valentin | MW | 1462 (6) / 1495 (5) | 45 | 57 |
+| Spann vs. Sutherland | HW | 1554 (19) / 1461 (4) | 63* | 60 |
+| Coria vs. Aljarouj | FLW | 1533 (4) / 1480 (1) | 58* | 70 |
+| Nzechukwu vs. Ellison | HW | 1540 (18) / 1456 (2) | 62* | 69 |
+| Hughes vs. Kowalkiewicz | W-SW | 1514 (12) / not listed | n/a | 73 |
+| Garza vs. Kazama | BW | 1487 (1) / not listed | n/a | 77 |
+| da Lapa vs. McVey | MW | 1523 (1) / 1510 (4) | 52* | 52 |
 
-Data: get_schedule, get_event, get_odds, get_ratings, get_fighter | UFC, 2026
+\* Weak: at least one fighter has fewer than 5 UFC fights.  
+"Not listed" means no UFC fight in 2026 or later.
+
+**Closest on our fuller model:** da Lapa vs. McVey, Daniel Rodriguez vs. Soldić, and Neal vs. Curtis.
+
+I pulled full records only for the top two fights. I can go deeper on any other bout, or rerun the prices once more books post.

@@ -1,28 +1,31 @@
 # Cole Palmer anytime scorer price and his record
 
-> Asked in Claude Code on 2026-12-01 with the StrikerAPI MCP server connected. Skill: `soccer-player-props-research`. Tool calls: `search_players`, `get_schedule`, `get_availability`, `get_player_games`, `get_player_props`, `get_prop_probabilities`, `get_prop_history`. Credits: about 33. Answers change as games are played; run it yourself for today's numbers.
+> Asked in Claude Code on 2027-01-01 with the StrikerAPI MCP server connected. Skill: `soccer-player-props-research`. Tool calls: `search_players`, `get_schedule`, `get_player_props`, `get_prop_probabilities`, `get_prop_history`, `get_availability`, `get_player_games`. Credits: about 33. Answers change as games are played; run it yourself for today's numbers.
 
-**Cole Palmer (Chelsea) | anytime goalscorer | Chelsea v Crystal Palace, Wed 2 Dec 2026, 19:30 UTC (game 401879222)**
+**There's no anytime scorer price for Cole Palmer's next match yet.** Chelsea host Newcastle on 3 January at 14:00 UTC, and the first price capture is due from 12:00 UTC on 2 January.
 
-**Prices now:** none posted yet. `get_player_props` and `get_prop_probabilities` both came back empty for this match. Lines are captured from about 30 hours before kick-off, so call again closer to the game. I haven't borrowed a price from another match, and there's no no-margin probability yet.
+**His last three closing prices** (median across books)
 
-**Availability** (`get_availability`): `in_squad`. He started all of Chelsea's last 5 league matches (450 minutes). His last appearance was 27 Nov, 4 days ago. He has 2 yellow cards and 1 red this season. The red was on 24 Oct, and he played in every match after it. The data can't say whether he starts on Wednesday. Lineups aren't out yet.
+| Match date | Opponent | Price | Implied chance (margin included) | Scored? |
+|---|---|---|---|---|
+| 30 Dec | Ipswich (away) | +180 | 36% | No |
+| 27 Dec | Coventry (away) | +188 | 35% | No |
+| 21 Dec | Aston Villa (home) | +192 | 34% | No (came on at 62') |
 
-**Record, anytime scorer** (`get_prop_history`, closing price from the median across books)
+**Premier League scoring record in priced matches**
 
-| Window | Scored / graded matches | Rate |
+| Period | Scored in | Rate |
 |---|---|---|
-| 2026-27 (24 Aug to 27 Nov) | 3/12 | 25% |
-| 2025-26 (17 Aug 2025 to 24 May 2026) | 8/26 | 31% |
-| Combined | 11/38 | 29% |
+| 2026-27, all appearances | 4 of 18 | 22% |
+| 2026-27, starts only | 4 of 17 | 24% |
+| 2026-27, home matches | 2 of 9 | 22% |
+| 2025-26 | 8 of 26 | 31% |
 
-- **Voids:** 2 matches in 2025-26 had no result because he wasn't in the squad or on the pitch. Those were 22 Aug and 30 Nov 2025.
-- **Starts:** all 12 of his 2026-27 appearances were starts, so there's no split between starts and sub appearances.
-- **Goals this season** (`get_player_games`): 3 goals in 1,071 minutes, or 0.25 per 90. The goals came against Fulham (24 Aug), Brighton (30 Aug) and Man United (31 Oct). The data doesn't show whether he takes penalties, so I can't give a non-penalty figure.
-- **Recent run, newest first:** 27 Nov NFO, 0 goals. 21 Nov LEE, 0. 8 Nov SUN, 0. 31 Oct MAN, 1. 24 Oct TOT, 0. 17 Oct EVE, 0. 10 Oct BOU, 0. So he has scored in 1 of his last 7.
-- **Closing prices this season:** they ranged from -105 (v Hull, 12 Sep) to +310 (v Arsenal, 6 Sep). The latest was +250 before Forest on 27 Nov, and he didn't score.
-- **Sample size:** 12 matches this season is thin. A past hit rate isn't a forecast, and a price isn't a prediction from our side.
+- **Scoring rate this season:** 4 goals from 4.68 xG in 1,522 minutes, or 0.24 goals and 0.28 xG per 90. I didn't separate out penalties.
+- **Last five, newest first:** no goal v Ipswich, Coventry or Villa, scored at Man City (12 Dec), no goal v Liverpool.
+- **Shots lately:** he had 4, 3 and 3 shots in the last three without scoring.
+- **Availability:** he was in the squad for all of Chelsea's last five league matches, starting four, and last played on 30 December (80 minutes). The Newcastle lineup isn't out yet.
 
-**Context for the match** (`get_schedule`): our model gives Chelsea a 58.5% chance to win, with expected goals of 1.95 for Chelsea and 1.20 for Palace. The book line has Chelsea at -175.
+These figures cover the league only, not cups or Europe. Ask again after 12:00 UTC on the 2nd and I can pull each book's price for Newcastle.
 
-**Data:** search_players, get_schedule, get_availability, get_player_games, get_player_props (empty), get_prop_probabilities (empty), get_prop_history | season 2026
+Data: search_players, get_schedule, get_player_props, get_prop_probabilities, get_prop_history, get_availability, get_player_games (2026-27 season).
