@@ -1,35 +1,33 @@
 # How did Scottie Scheffler's strokes versus the field look this season?
 
-> Asked in Claude Code on 2026-12-01 with the BirdieAPI MCP server connected. Skill: `golf-strokes-vs-field`. Tool calls: `search_players`, `get_player_stats`, `get_player_results`, `get_leaders`, `get_ratings`. Credits: about 18. Answers change as games are played; run it yourself for today's numbers.
+> Asked in Claude Code on 2027-01-01 with the BirdieAPI MCP server connected. Skill: `golf-strokes-vs-field`. Tool calls: `search_players`, `get_player_stats`, `get_player_results`, `get_leaders`. Credits: about 16. Answers change as games are played; run it yourself for today's numbers.
 
-Scottie Scheffler | PGA Tour, 2026 | 78 rounds, 20 starts
+Scottie Scheffler led the PGA Tour in 2026 at **+3.54 strokes per round versus the field**, adjusted for field strength (+2.42 raw). That was 0.90 ahead of Rory McIlroy in second (+2.64), among players with at least 40 rounds. I used 2026 because it's January 1 and that's the last completed season.
 
-**Strokes vs field per round:** +2.35 raw and +3.46 field-strength adjusted. The adjusted figure ranks 1st of the players with at least 40 rounds. Rory McIlroy is 2nd at +2.64 adjusted over 54 rounds, and Matt Fitzpatrick is 3rd at +2.39 over 78. (`get_player_stats`, `get_leaders`)
+**Season:** 82 rounds, 21 starts, 20 cuts made, 14 top tens and 4 wins (3 official). His scoring average was 67.79.
 
-**By hole type (score-based, adjusted):**
-- Par 3: +0.50
-- Par 4: +2.11
-- Par 5: +0.84
+**By hole type** (adjusted strokes vs. field per round, based on scores):
 
-Nearly all of his edge comes on par 4s. (`get_player_stats`)
+| Par 3s | Par 4s | Par 5s |
+|---|---|---|
+| +0.52 | +2.18 | +0.85 |
 
-**Season results:** 3 wins, 13 top-10s and 19 of 20 cuts made. His average finish was 6.7, and his scoring average was 67.86. (`get_player_stats`)
+**Last five starts**, newest first (adjusted, per round):
 
-**Last 5 starts, newest first** (adjusted strokes vs field per round, averaged over the four rounds; `get_player_results`):
-
-| Event | Date | Finish | Adj. per round |
+| Start date | Event | Finish | Vs. field |
 |---|---|---|---|
-| TOUR Championship | 2026-08-27 | 1 | +3.60 |
-| BMW Championship | 2026-08-20 | T12 | +2.02 |
-| FedEx St. Jude Championship | 2026-08-13 | 1 | +5.40 |
-| 3M Open | 2026-07-23 | 2 | +4.19 |
-| The Open | 2026-07-16 | T4 | +3.33 |
+| Dec 3 | Hero World Challenge (20-man field) | 1st | +5.23 |
+| Aug 27 | TOUR Championship | 1st | +3.60 |
+| Aug 20 | BMW Championship | T12 | +2.02 |
+| Aug 13 | FedEx St. Jude Championship | 1st | +5.40 |
+| Jul 23 | 3M Open | 2nd | +4.19 |
 
-**Our rating:** +3.31, 1st overall, over 133 decay-weighted rounds. McIlroy is 2nd at +2.39. The rating was last updated after the TOUR Championship on 2026-08-30. (`get_ratings`)
+**What stands out**
+- **Consistency:** only 7 of his 82 rounds were below the field average after adjustment.
+- **Majors:** no wins, but he was 2nd at the Masters (+4.58), T14 at the PGA (+2.80), T4 at the U.S. Open (+3.55) and T4 at The Open (+3.33).
+- **Slow starts in February:** his opening round was below the field at Phoenix, Pebble Beach and Genesis. He still finished T3, T4 and T12.
+- **Low point:** his only missed cut was the Genesis Scottish Open (+0.44 over two rounds).
 
-**Read:**
-- At +3.46 adjusted over 78 rounds, he was about 0.8 strokes a round clear of the next player. That's a stable sample, since it is well above the 40-round threshold.
-- His 2026 form held up through the end of the stretch. He won the TOUR Championship and the St. Jude, and the only negative round in these five starts was a 72 in round 1 of the BMW (−2.08 adjusted).
-- The hole-type splits are noisier than the total. His par-5 and par-3 numbers are modest next to par 4s, and one season of them can be luck.
+The data is score-based, so it can't split this into driving, approach or putting strokes gained.
 
-Data: search_players, get_player_stats, get_player_results, get_leaders, get_ratings | PGA Tour, 2026. All figures are score-based strokes vs field, not shot-level strokes gained.
+*Data: `search_players`, `get_player_stats`, `get_player_results`, `get_leaders` | PGA Tour, 2026. Per-event figures are my averages of the round values.*

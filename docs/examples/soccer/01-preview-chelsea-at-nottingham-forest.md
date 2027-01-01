@@ -1,38 +1,50 @@
 # Preview Chelsea at Nottingham Forest
 
-> Asked in Claude Code on 2026-12-01 with the StrikerAPI MCP server connected. Skill: `soccer-match-preview`. Tool calls: `get_schedule`, `get_standings`, `get_ratings`, `get_team_stats`, `get_head_to_head`, `get_availability`, `get_game`. Credits: about 33. Answers change as games are played; run it yourself for today's numbers.
+> Asked in Claude Code on 2027-01-01 with the StrikerAPI MCP server connected. Skill: `soccer-match-preview`. Tool calls: `get_schedule`, `get_standings`, `get_ratings`, `get_team_stats`, `get_head_to_head`, `get_availability`, `list_games`. Credits: about 32. Answers change as games are played; run it yourself for today's numbers.
 
-**Chelsea at Nottingham Forest was played on 27 Nov 2026, so there is no upcoming match to preview.** Forest won 3-2 at the City Ground. The next 30 days of Chelsea's schedule are Crystal Palace (2 Dec), Liverpool (5 Dec), Man City (12 Dec), Aston Villa, Coventry and Ipswich. The return fixture isn't in that window. Below is a review of the match that was played, with each side's position going into their next games.
+Pulled the data; writing it up now.
 
-**Forest 3-2 Chelsea | Premier League | Fri 27 Nov, City Ground**
+**Forest don't host Chelsea again this season.** That game was on 27 November and Forest won 3-2, so this previews the next meeting, **Chelsea v Nottingham Forest at Stamford Bridge.**
 
-| | Forest | Chelsea |
+## Chelsea (7th, 29 pts) v Nottingham Forest (13th, 19 pts)
+Premier League | Sat 30 January 2027, 12:30 PM ET (17:30 GMT)
+
+**Market:** no line posted yet.
+**Our model:** Chelsea 53% / draw 24% / Forest 22%, with expected goals of 1.75 to 1.18.
+**Elo:** Chelsea 1558, Forest 1511. That's a 47-point gap before home advantage.
+
+### Last five, newest first
+| Date (2026) | Chelsea | Forest |
 |---|---|---|
-| Table (12 played) | 14th, 12 pts (3W 3D 6L, GD -5) | 11th, 16 pts (5W 1D 6L, GD -1) |
-| Form (latest first) | WLWLD | LLLWL |
-| Elo | 1494.4 (14th) | 1500.3 (13th) |
-| Season xG for / against per match | 1.69 / 1.21 | 1.32 / 1.56 |
-| Season actual goals for / against per match | 1.00 / 1.42 | 1.83 / 1.92 |
+| 30 Dec | W 4-0 at Ipswich | D 2-2 at Newcastle |
+| 27 Dec | W 3-1 at Coventry | L 0-2 at Man United |
+| 21 / 20 Dec | L 0-2 v Aston Villa | W 2-1 v Everton |
+| 12 / 13 Dec | D 3-3 at Man City | D 2-2 at Sunderland |
+| 5 Dec | W 3-0 v Liverpool | D 0-0 v Brighton |
 
-- **Elo:** the 6-point gap is effectively even. Forest's home advantage is worth about 60 Elo points.
-- **Market close:** Forest were about +140 to +152 and Chelsea about +175 to +200, with the draw around +240 to +276. That makes it close to even with a slight home lean. The closing totals were 2.5 to 2.75.
+### Season per match (18 games)
+| | Chelsea | Forest |
+|---|---|---|
+| Goals scored / our xG | 2.06 / 1.51 | 1.06 / 1.68 |
+| Goals conceded / our xG against | 1.67 / 1.45 | 1.39 / 1.28 |
+| Shots for / against | 14.8 / 11.6 | 15.7 / 11.7 |
+| Possession | 54.7% | 46.2% |
+| Home (Chelsea) / away (Forest), W-D-L | 5-1-3 | 1-5-4 |
 
-**How the match went**
-- Forest scored first through Igor Jesus (5'). Gibbs-White added a penalty (51') and a second goal (72'), assisted by Schlager.
-- Emegha scored all of Chelsea's goals: 54', and 89' with a header from Pedro Neto's assist. He came on at half-time for Welbeck.
-- Our xG was Forest 1.69 and Chelsea 1.30. Forest had 10 shots (7 on target) to Chelsea's 9 (3 on target).
-- Chelsea had 64.8% possession and 582 passes. Forest had 35.2% and sent 61 long balls.
-- Chelsea picked up three yellow cards and Forest two.
+### What to watch
+- **Finishing is the big split.** Chelsea have scored about 10 more goals than our xG expects, while Forest have scored about 11 fewer. Forest have created more per match than Chelsea, so the table may understate them.
+- **Chelsea concede.** They allow 1.67 a game, though they kept a clean sheet at Ipswich last time out.
+- **Forest's away record** is one win in 10, but five draws.
+- **Recent history favours Forest.** They won the last two meetings, 3-2 in November and 3-1 at Stamford Bridge in May 2026. Across nine meetings it's three wins each and three draws, which is too small a sample to lean on.
 
-**What to watch**
-- **Forest's goals against their xG:** across the season they average 1.69 xG but only 1.00 goals per match, and they have failed to score in 6 of 12. This match was the exception. A large part of the gap may be finishing rather than chance creation, but 12 matches is a small sample.
-- **Chelsea's defence:** they concede 1.92 goals per match against 1.56 xG against. They have lost 5 of their last 6 in the league (form LLLWL), and they have 2 clean sheets all season.
-- **Chelsea's absentees:** João Pedro (last played 17 Oct), Reece James (12 Sep), Jorrel Hato and Maxence Lacroix (both 24 Oct) have all missed the last 4 or 5 matchday squads. Aaron Anselmino and Teddy Sharman-Lowe have missed the last 2. The data can't separate injury from suspension or selection. Forest's only extended absentee is Nicolás Domínguez (last played 18 Oct).
-- **Head to head:** Forest lead the 9 meetings in our data (since 2023) 3-3-3 on wins, with 14 goals for Chelsea and 13 for Forest. Forest won 3-1 at Stamford Bridge in May 2026 and Chelsea won 3-0 at the City Ground in Oct 2025. I'd treat that as weak evidence.
-- **Next game:** Chelsea host Crystal Palace on 2 Dec. Our model gives Chelsea about 58.5%, a draw 21.7% and Palace 19.7%, and the market line implies 63.6% / 22.2% / 19.4%.
+### Missing as of today
+- **Chelsea, out of at least the last two squads:** Reece James (last played 12 September), Jorrel Hato (24 October), Emmanuel Emegha and Marco Palestra (both 12 December), and Mahdi Nicoll-Jazuli (18 September).
+- **Chelsea, missed the latest squad only:** Estêvão and Danny Welbeck.
+- **Forest, missed the latest squad only:** Daniel Muñoz and Ousmane Diomande, both starters in the four games before.
+- **Forest, out of the last two or more:** Steven Benda and Grady Mcdonnell, neither of whom has played this season.
 
-I skipped lineups and market probabilities for this one, since the match is finished. Both teams' standings and team-stats figures are as of 29 Nov.
+The data doesn't say whether these are injuries, suspensions or selection. With four weeks to go, check again nearer the match. Lineups arrive about an hour before kickoff.
 
-Data: get_schedule, get_standings, get_ratings, get_team_stats, get_head_to_head, get_availability, get_game | Premier League, season 2026-27
+If you meant Forest's next home game, that's **Fulham tomorrow (2 January)**, and I can preview it.
 
-If you meant a different fixture, such as the return game at Stamford Bridge, tell me and I'll check for it.
+*Data: SportsDataHQ schedule, results, standings, ratings, team stats, head-to-head and squad availability, 2026-27. Our xG is based on shot location and doesn't account for defenders.*
